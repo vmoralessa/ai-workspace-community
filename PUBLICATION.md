@@ -1,11 +1,11 @@
 # Publication preparation / Preparación de publicación
 
-**Source preview 0.1.2. Not ready for plugin-directory submission.** [Consolidated technical readiness](READINESS.md): Basic preview accepted in bounded scope, Advanced and stable release still on HOLD.
+**Current source preview 0.1.3; private plugin updated. Not ready for plugin-directory submission.** [Consolidated technical readiness](READINESS.md): Basic preview accepted in bounded scope, Advanced and stable release still on HOLD.
 
 ## Prepared and verified
 
 - Portable skills-only package, category Productivity, English and Spanish listing metadata, starter prompts, two skills and bundled references. No new MCP server, app binding or required local executor.
-- Private account import of 0.1.2 accepted; native local Codex installation and exact installed skill discovery verified. See [VALIDATION.md](VALIDATION.md) for bounded results and unresolved runtime checks. Independent-account compatibility, authenticated Advanced model/agent execution and native automatic onboarding are not verified.
+- Private account import of 0.1.2 accepted; native local Codex installation and exact installed skill discovery verified for that baseline. Private 0.1.3 update and nine-file source readback verified; fresh-conversation behavior pending. See [VALIDATION.md](VALIDATION.md) for bounded results and unresolved runtime checks. Independent-account compatibility, authenticated Advanced model/agent execution and native automatic onboarding are not verified.
 - [Reviewer guide and eight proposed scenarios](docs/publication/REVIEW.md) prepared. Skills-only guidance does not require MCP-specific cases, recording or reviewer credentials; the public general submission page lists five positive and three negative cases, so the proposed scenarios remain available for portal checks. They are not claimed as executed.
 
 ## Listing URLs

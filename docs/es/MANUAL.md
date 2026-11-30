@@ -91,7 +91,7 @@ No incluyas secretos, nombres reales innecesarios, rutas privadas, credenciales 
 
 ## 8. Estado y validación
 
-El código fuente 0.1.2 es preliminar. Las comprobaciones estáticas y 14 pruebas sintéticas locales están registradas en [VALIDATION.md](../../VALIDATION.md); la instalación en otra cuenta, la ejecución avanzada real y la publicación oficial permanecen pendientes. No confundas estas pruebas con una auditoría de seguridad independiente.
+La versión preliminar vigente es 0.1.3; su publicación privada y relectura de nueve archivos están verificadas, pero la carga y el comportamiento en un nuevo chat siguen pendientes. Las comprobaciones estáticas y 14 pruebas sintéticas locales de la versión histórica 0.1.2 están registradas en [VALIDATION.md](../../VALIDATION.md); la instalación en otra cuenta, la ejecución avanzada real y la publicación oficial permanecen pendientes. No confundas estas pruebas con una auditoría de seguridad independiente.
 
 Fuentes de la arquitectura: [skill de entrada](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/SKILL.md), [skill de continuidad](../../plugins/ai-workspace-community/skills/aiws-continuity-audit/SKILL.md). Documentación del host: [OpenAI — Complementos](https://help.openai.com/es-es/articles/20001256-plugins-in-chatgpt).
 
