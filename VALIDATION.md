@@ -1,6 +1,6 @@
 # Validation / Validación
 
-Current source preview: 0.1.3. Package integrity and private publication are verified; fresh-conversation behavior remains pending. See [READINESS.md](READINESS.md) for the authoritative current status. Historical 0.1.2 runtime evidence is retained below.
+Current source preview: 0.1.3. Package integrity and private publication are verified; directed process/checkpoint recovery fixture passed in bounded scope; isolated fresh single-plugin behavior remains pending. See [READINESS.md](READINESS.md) for the authoritative current status. Historical 0.1.2 runtime evidence is retained below.
 
 ## Candidate acceptance plan / Plan de aceptación
 
@@ -139,3 +139,11 @@ Native explicit skill invocation reference: https://learn.chatgpt.com/docs/app-s
 - Private plugin updated to 0.1.3 using the previous release guard; all nine source files read back exactly equal to integrated Git source, private visibility and identity preserved. No account-specific identifiers in this public report.
 - Actual interruption during packaging/publication: verified the existing branch and archive instead of regenerating them; reconciled a concurrent unrelated documentation-only main change before integration. This is a bounded recovery example, not evidence of automatic conversation rotation or proof that the new skill was already loaded.
 - PENDING: fresh-conversation effective §3b load and directed positive/negative behavior tests (eligible dependency, known failure with new evidence, repair budget exhausted, uncertain claim, valid terminal, protected scope). Do not count those as executed. Earlier 0.1.2 evidence is retained and not extrapolated. No stable release or public directory approval claimed.
+
+## 0.1.3 — shared-core alignment and directed recovery fixture (2026-11-30)
+
+- Source revision reviewed: 28e73096869801577def61b27b3d865910fc65e3. Private publication version 0.1.3 and host-generated compatibility manifest version 0.1.3 confirmed by actual readback. Nine packaged source files match Git exactly; generated compatibility manifest is not a Git source file. Both installed Community skills and bundled references were readable in the coordinating conversation, including bootstrap section 3b and bounded continuity audit. This was not an isolated fresh single-plugin invocation; that gate remains pending.
+- New synthetic recovery fixture, no consumer data: first Python child exited nonzero with actual JSONDecodeError after writing terminal A, invalid B and durable checkpoint. Second child recovered checkpoint, preserved A SHA-256 and mtime (NO_WORK), backed up and reversibly repaired B, persisted terminal B with repair count 1, and retained uncertain claim C without dispatch or output. Five observed process/filesystem assertions PASS.
+- Four additional explicit policy-fixture assertions PASS: repeated cause HOLD, demonstrated new cause REPAIR, repair budget exhausted HOLD, scope denied HOLD. These are decision checks, not production runtime enforcement. Total nine assertions PASS; no independent AI agent was launched. No external consumer data or host effects.
+- Synthetic evidence hashes: checkpoint bcab2f4632f9e0492b6fc62212b01a0756c0efb257aaa682e8739c7508a49351; terminal A e73ade25f4e1b29adcf20403a9f8992fb082152a24dc14c351180717db15a51d; terminal B 9c2c582a4a40b4884ca93c790f8ffd767beacc0ed1eea7a6208295ef5bb08713. Local fixture only, not a published runtime artifact or independent security test.
+- Shared contract audit: lifecycle, bounded repairs, checkpoint, HOLD/NO_WORK, no duplicate dispatch, least privilege and native-first selection present. Runtime equivalence remains unverified for independent agents, authenticated live Advanced, cross-account onboarding, automatic conversation rotation and active-generation recovery. Preserve prior evidence and disabled adapter. No package/source-skill change or version increment for this documentation block. See [MAINTENANCE](MAINTENANCE.md).
