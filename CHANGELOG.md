@@ -1,5 +1,10 @@
 # Changelog / Historial de versiones
 
+## Product presentation and end-to-end walkthrough (documentation only)
+
+- Separate English and Spanish landing pages, with a complete fictional training-platform case covering adaptive coordination, skill lifecycle, learning, recovery and acceptance.
+- No package version change or new runtime validation claim.
+
 ## Public documentation expansion (no package version change)
 
 - Expanded bilingual introduction, onboarding, practical prompt library, architecture diagrams, Advanced preflight, FAQ and contribution guide.

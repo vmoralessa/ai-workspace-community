@@ -2,98 +2,98 @@
 
 ![AI Workspace Community](docs/publication/assets/icon.png)
 
-**Open-source adaptive project coordination | Coordinación adaptativa de proyectos**
+**Intelligent project coordination, adaptive autonomy and continuous improvement.**
 
-Free Apache-2.0 source preview **0.1.3**. A portable skills-only plugin for compatible ChatGPT and Codex environments. It helps one coordinator discover capabilities, organize a team, choose tools, validate outcomes and recover uncertain jobs. It is not a new AI model, hosted service or autonomous execution platform.
+**English** · [Español](docs/es/README.md)
 
-**[Download ZIP](downloads/ai-workspace-community-0.1.3.zip) · [SHA-256](downloads/ai-workspace-community-0.1.3.zip.sha256) · [Start here / Empieza aquí](START-HERE.md) · [Current status](READINESS.md)**
+AI Workspace Community is an open-source coordination methodology that brings technical and nontechnical projects together through a single point of entry. Packaged as portable skills for compatible ChatGPT and Codex environments, it helps the coordinator turn an objective into a structured, evidence-based workflow.
 
-## One goal, a coordinated workflow / Un objetivo, un flujo coordinado
+Starting from the desired outcome, the coordinator assesses project needs, identifies available capabilities, configures the necessary specialists, selects appropriate tools and supervises execution and validation. The aim is to reduce manual coordination, make effective use of native capabilities and improve the workspace over time while keeping permissions, security and quality under control.
 
-Instead of manually selecting a specialist for each step, describe the outcome, boundaries and acceptance criteria. Community guides the coordinator to discover existing tools, assign the minimum roles, execute eligible steps and check evidence before completion. It helps reduce repeated work and unnecessary setup; it cannot grant permissions or guarantee autonomous background execution.
+**Version 0.1.3 · Apache-2.0 · Source preview**
 
-En lugar de elegir manualmente un especialista para cada paso, indica el resultado, los límites y el criterio de aceptación. Community guía al coordinador para descubrir herramientas, asignar los roles mínimos, ejecutar pasos elegibles y verificar evidencias. No concede permisos ni garantiza ejecución desatendida.
+[Download ZIP](downloads/ai-workspace-community-0.1.3.zip) · [SHA-256](downloads/ai-workspace-community-0.1.3.zip.sha256) · [Quick start](START-HERE.md) · [Technical status](READINESS.md)
+
+## Five complementary capabilities
+
+| Capability | Purpose |
+|---|---|
+| Self-Discovery | Discover relevant tools, knowledge and capabilities; assess actual availability and project needs. |
+| Self-Configuration | Adapt the team, assign responsibilities, tools and dependencies within authorized scope. |
+| Self-Creation | Reuse existing capabilities first; create a minimal reusable skill or role when a justified gap remains. |
+| Self-Learning | Turn demonstrated improvements into versioned, tested procedures with controlled promotion and rollback. |
+| Self-Recovery | Diagnose failures, preserve checkpoints and recover eligible work without duplicate dispatch. |
+
+## Two modes, one methodology
+
+| Basic | Advanced |
+|---|---|
+| Planning, research, writing, analysis and coordination using authorized tools. No required personal repository, local PC, new server or paid API. | Optional native executors, independent agents, durable Git receipts and bounded scheduling when justified and validated for the target. |
+| Logical roles within Chat when sufficient. | Actual independent execution requires verified native identities, permissions and outputs. |
+
+## End-to-end example: a training management platform
+
+Imagine a training organization needs a platform to manage course registration, classrooms, instructors, capacity, waiting lists and reporting. The user supplies fictional data, a budget, acceptance criteria and an authorized sandbox. Community's coordination contract covers the journey from requirements and design to implementation, testing, learning and maintenance.
 
 ```mermaid
-flowchart LR
- A["Goal / Objetivo"] --> B["Discover / Descubrir"]
- B --> C["Configure / Configurar"]
- C --> D["Execute / Ejecutar"]
- D --> E["Validate / Validar"]
- E --> F["Deliver / Entregar"]
- E --> G["Recover / Recuperar"]
- G --> H["Checkpoint or HOLD"]
+flowchart TD
+ A["Project goal"] --> B["Self-Discovery"]
+ B --> C["Self-Configuration"]
+ C --> D{"Capabilities sufficient?"}
+ D -->|Yes| F["Coordinate specialists"]
+ D -->|No| E["Self-Creation"]
+ E --> F
+ F --> G["Research"]
+ F --> H["Architecture"]
+ F --> I["Planning"]
+ G --> J["Authorized implementation"]
+ H --> J
+ I --> J
+ J --> K["QA and security"]
+ K --> V{"Acceptance gate"}
+ V -->|PASS| M["Delivery and checkpoint"]
+ V -->|Known failure| N["Self-Recovery"]
+ N -->|Authorized repair within budget| K
+ N -->|Budget exhausted| X["HOLD"]
+ V -->|Uncertain effect| X
+ K --> O["Self-Learning"]
+ O --> P["Versioned candidate skill"]
+ P --> Q{"Tests and promotion authorized?"}
+ Q -->|Yes| R["Future reuse"]
+ Q -->|No| S["Retain candidate or rollback"]
 ```
 
-### Example / Ejemplo
+The coordinator can reuse existing tools, identify a gap in scheduling validation, prepare a candidate skill, coordinate eligible specialist tasks, check the result, recover from a known failure and derive a reusable improvement. If execution or a claim cannot be verified, it preserves the evidence and returns HOLD instead of pretending work has completed.
 
-> Organize a fictional training event for 24 attendees. Check capacity, staffing and schedule. If a room becomes unavailable, revise the plan without making bookings.
+**[Read the complete walkthrough: prompts, roles, skill lifecycle, failure recovery and acceptance](docs/en/END-TO-END.md)**
 
-> Organiza una formación ficticia para 24 asistentes. Comprueba aforos, personal y horario. Si un aula deja de estar disponible, adapta el plan sin reservar.
+This is an illustrative scenario, not an executed end-to-end test or a claim that every runtime is available.
 
-See the [English examples](docs/en/USE-CASES.md) or [casos en español](docs/es/CASOS-DE-USO.md) for travel, research, software, DevOps, documents and recovery.
+## Getting started
 
-## What it does / Características
+1. Download the fixed preview ZIP and check its checksum.
+2. Use an eligible installation route described in the installation guide; attaching a ZIP is not installation.
+3. Explicitly select the plugin in an authorized test project and follow the walkthrough using fictional data and no external effects.
 
-| Capability | What it provides |
+## Documentation
+
+| Topic | Guide |
 |---|---|
-| Self-Discovery | Identify goal, constraints, suitable native tools and required roles. |
-| Self-Configuration | Assign responsibilities, permissions, dependencies and acceptance tests. |
-| Self-Creation | Reuse resources first; create only justified skills or profiles if the host supports it. |
-| Self-Learning | Record and test bounded reusable improvements; no global model training. |
-| Self-Recovery | Preserve claims and evidence; HOLD uncertain work; NO_WORK for a verified terminal. |
-| Project isolation | Explicit scope and permission checks; host-enforced controls still required. |
+| Installation | [Installation](docs/en/INSTALLATION.md) |
+| User manual | [User guide](docs/en/USER-GUIDE.md) |
+| Practical examples | [Use cases](docs/en/USE-CASES.md) |
+| Architecture and diagrams | [Architecture](docs/en/ARCHITECTURE.md) |
+| Advanced configuration | [Advanced](docs/en/ADVANCED.md) |
+| Troubleshooting | [FAQ](docs/en/FAQ.md) |
 
-## Two modes / Dos modalidades
+[Complete documentation index](docs/README.md) · [Contributing](CONTRIBUTING.md) · [Architecture and features](FEATURES.md)
 
-**Basic** is for planning, research, writing, analysis and project coordination using existing authorized tools. No personal repository, local PC, new server or paid API required. Logical roles are not independent agents.
+## Current readiness and boundaries
 
-**Advanced** adds optional native executors, independent agents, Git receipts and bounded scheduling when justified and validated. The optional source kit is separate from the plugin ZIP. Its live review dispatcher remains disabled. No automatic installation, persistent execution guarantee or global permissions.
+The current package is a source preview, not an approved public-directory listing. Private import and exact nine-file readback are verified; 0.1.3 directed recovery has bounded fixture evidence (9 assertions). Earlier 0.1.2 tests are historical. Isolated fresh activation, independent agents in the target environment, live Advanced review and automatic chat rotation remain pending or unverified. The optional live review adapter remains disabled.
 
-| Capability evidence | Status |
-|---|---|
-| Private import and same-account Basic exercise | Bounded preview validated |
-| Native Codex installation and both skills | Verified |
-| Local-model continuity audit | Verified in synthetic case |
-| Git, one-shot scheduling and interrupted state recovery | Verified in bounded fixtures |
-| MXC file/network command restrictions | Verified for tested profile only |
-| Independent subagents, cross-account onboarding, live Advanced | Pending / HOLD |
-| Official directory | Not published |
+Community is not a new AI model, hosted execution engine or security boundary. It grants no permissions and requires no maintainer infrastructure. Consumer data, claims and receipts remain in authorized consumer storage. Learning does not retrain models or authorize automatic security-policy changes. No continuous background execution is guaranteed.
 
-See [READINESS.md](READINESS.md) for precise evidence and limits.
+[Readiness](READINESS.md) · [Evidence](VALIDATION.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Shared maintenance](MAINTENANCE.md) · [Publication status](PUBLICATION.md) · [Security](SECURITY.md) · [Support](SUPPORT.md) · [License](LICENSE)
 
-## Start in three steps / Primeros pasos
-
-1. Download the fixed preview package and verify its checksum.
-2. Install through an eligible native plugin workflow or use the bundled local marketplace. See the installation guide; attaching a ZIP is not installation.
-3. Explicitly select AI Workspace Community in an authorized test chat and ask: "Start a fictional training project. Use synthetic data, discover available capabilities and return AIWS-BOOTSTRAP/1. No external writes or installations."
-
-## Documentation / Documentación
-
-| Topic | English | Español |
-|---|---|---|
-| Installation | [Installation](docs/en/INSTALLATION.md) | [Instalación](docs/es/INSTALACION.md) |
-| User manual | [User guide](docs/en/USER-GUIDE.md) | [Manual](docs/es/MANUAL.md) |
-| Practical cases | [Use cases](docs/en/USE-CASES.md) | [Casos de uso](docs/es/CASOS-DE-USO.md) |
-| Architecture and diagrams | [Architecture](docs/en/ARCHITECTURE.md) | [Arquitectura](docs/es/ARQUITECTURA.md) |
-| Advanced configuration | [Advanced](docs/en/ADVANCED.md) | [Avanzado](docs/es/AVANZADO.md) |
-| Troubleshooting | [FAQ](docs/en/FAQ.md) | [FAQ](docs/es/FAQ.md) |
-
-- [Architecture and features](FEATURES.md): components, use cases and boundaries.
-- [Protocol](plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/PROTOCOL.md), [capability catalogue](plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/CATALOGUE.md), [optional Advanced kit](optional/advanced/README.md).
-- [Readiness](READINESS.md), [test evidence](VALIDATION.md), [version history](CHANGELOG.md).
-- [Support](SUPPORT.md), [security](SECURITY.md), [publication status](PUBLICATION.md).
-
-## Project boundaries / Límites
-
-Community is a self-contained public distribution. It never requires the maintainer's personal infrastructure or private repositories. Keep consumer data and receipts in authorized consumer storage; do not use this repository as a job registry. Use only a single selected coordination plugin per task. Read-only instructions are not a technical sandbox.
-
-Free under [Apache License 2.0](LICENSE). No project-operated backend, telemetry or paid purchase flow. Host usage and eligibility are governed by the selected provider. Source publication does not constitute OpenAI directory approval or an official OpenAI product.
-
-## 0.1.3 — Block continuity / Continuidad de bloques
-
-One functional gate, bounded repairs, checkpoint recovery and no artificial pauses. The nine-file source ZIP and private plugin readback match the published source; a new directed process/checkpoint recovery fixture passed in bounded scope; isolated fresh single-plugin loading and behavior remain pending. Prior 0.1.2 runtime evidence is historical and bounded. No new permission, service, live Advanced execution or approved directory listing. See [CHANGELOG](CHANGELOG.md) and [VALIDATION](VALIDATION.md).
-
-Shared-core maintenance, compatibility and coordinated releases: [MAINTENANCE.md](MAINTENANCE.md). Current gates and future work: [ROADMAP.md](ROADMAP.md).
-
-[Full documentation / Documentación completa](docs/README.md) · [Contributing / Colaboración](CONTRIBUTING.md).
+No project-operated backend, telemetry or paid purchase flow. Host usage and eligibility are governed by the selected provider. This is not an official OpenAI product.
