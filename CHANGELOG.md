@@ -1,5 +1,18 @@
 # Changelog / Historial de versiones
 
+## 0.1.3 — source preview (2026-11-30)
+
+- Functional blocks and consolidated acceptance gates; continue eligible steps without artificial pauses.
+- Evidence-based recovery, maximum two reversible repairs per gate, the second only with demonstrated new cause; persist the count and checkpoint.
+- Resume after interruption without redispatching valid terminal work; uncertain claims remain HOLD. Basic still requires no Git or local host.
+- Both skills and the bundled protocol updated; no new runtime, permission or live Advanced execution. Previous invocation policies retained.
+- Nine-file archive validated against Git and private plugin readback (9/9 exact). Fresh-conversation functional validation remains pending; no public directory approval claimed.
+
+[ZIP 0.1.3](downloads/ai-workspace-community-0.1.3.zip) · [SHA-256](downloads/ai-workspace-community-0.1.3.zip.sha256): `5d672a04b73222c2891d08e2b13e2a0f831863fa0b351bb9594258c85ee5a381`.
+
+Español: ejecución por bloques completos, límite de reparaciones y continuidad por checkpoint; sin ampliar permisos ni incorporar datos privados. La publicación y relectura están verificadas; falta la prueba de carga y comportamiento en un nuevo chat.
+
+
 ## 0.1.2 - source preview (2026-11-30)
 
 The public source package is distributed free of charge under Apache-2.0. This is a fixed preview checkpoint, not a production-ready release or approved ChatGPT directory listing. The same source ZIP has passed private account import, exact skill readback and native local Codex installation/discovery.
