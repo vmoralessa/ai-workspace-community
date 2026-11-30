@@ -1,6 +1,10 @@
 # AI Workspace Community
 
+![AI Workspace Community](docs/publication/assets/icon.png)
+
 **0.1.2 - Source preview / Versión preliminar del código fuente**
+
+[Version notes / Notas de versión](CHANGELOG.md)
 
 [Start here / Empieza aquí](START-HERE.md) | [Download plugin ZIP / Descargar complemento](downloads/ai-workspace-community-0.1.2.zip) | [SHA-256](downloads/ai-workspace-community-0.1.2.zip.sha256)
 

@@ -51,3 +51,9 @@ The standalone ZIP, native marketplace path and onboarding manifest are statical
 - Codex plugin/read did not populate onboardingSkill. Native automatic setup is NOT VERIFIED in this client; explicit selection remains the documented fallback.
 - HOLD: authenticated model invocation and real independent-agent delegation in the isolated consumer profile remain pending. No credential was copied, no model turn was dispatched, and no global configuration was changed. The previous missing-auth finding stands. Live Advanced review adapter remains disabled.
 - Cleanup: temporary compatibility and qualified-discovery test fixtures were removed, including Windows-lock recovery limited to the exact test directories. No unrelated process was stopped. An intervening documentation-only main update was reconciled before the definitive test; no package byte changed.
+
+## 0.1.2 - public preview distribution audit
+
+- PASS: scanned 11 reachable commits and 71 distinct source blobs at revision ccc4f52e904c69de7c04906951ae7e623017199e. Author and committer fields matched the sanitized project identity and GitHub no-reply address. Bounded pattern checks covered text and ZIP member content; PNG textual/EXIF chunks and ZIP metadata were checked. No matches for the tested private identifiers or credential patterns. These checks do not prove complete anonymization or erasure of old external copies.
+- PASS: public ZIP downloaded from the exact source revision without authentication; SHA-256 matched the tested package. No executable, skill, manifest or archive bytes changed in this documentation update.
+- Preview only: no new model tests, release stability certification, private security channel verification or public directory submission. See PUBLICATION.md for open gates.
