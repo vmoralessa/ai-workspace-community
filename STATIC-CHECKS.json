@@ -1,0 +1,31 @@
+{
+  "candidate_version": "0.1.0",
+  "files_scanned": 21,
+  "pattern_matches": 0,
+  "format": "PASS_JSON_YAML_TOML_PYTHON_AST",
+  "skill_references": "PASS",
+  "two_skills_explicit_invocation": "PASS",
+  "no_mcp_or_app_binding": "PASS",
+  "synthetic_git_and_policy_tests": "14/14 PASS",
+  "reused_generic_adapter_git_blobs_exact": 4,
+  "review_live_dispatch": "DISABLED",
+  "windows_runtime_scheduler": "NOT_RUN",
+  "target_account_runtime_validation": "NOT_RUN",
+  "public_submission": "NOT_READY",
+  "licensing": "APACHE_2_0_AUTHORIZED_BY_MAINTAINER",
+  "limitations": "Static checks do not prove absence of all identifying data or secrets, functional behavior, legal rights, or security. Synthetic .invalid fixture email addresses allowed.",
+  "staging_review": {
+    "changes": [
+      "PUBLICATION.md",
+      "SECURITY.md",
+      "STATIC-CHECKS.json"
+    ],
+    "runtime_code_changed": false,
+    "tests_repeated": false,
+    "prior_test_result": "14/14 PASS reported for unchanged executable source",
+    "license_intent": "Apache-2.0 source distribution authorized",
+    "files_scanned": 23,
+    "pattern_matches": 0
+  },
+  "publication_scope": "source preview; no target-account runtime or directory approval"
+}

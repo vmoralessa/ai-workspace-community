@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-workspace-community",
+  "version": "0.1.0",
+  "description": "Adaptive, native-first coordination for authorized technical and nontechnical projects.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AI Workspace Community",
+        "shortDescription": "Adaptive project coordination",
+        "longDescription": "Start or recover authorized projects, select available capabilities, configure logical roles and use verified native agents when needed. Reuse existing resources first, validate changes, preserve project isolation, and reconcile uncertain jobs. Works with bundled instructions; advanced execution requires an eligible environment and its own preflight.",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Start this authorized project with AI Workspace. Check the available capabilities first.",
+          "Organize a training activity with synthetic data and validate the plan.",
+          "Audit the continuity of this interrupted project job without redispatching it."
+        ]
+      },
+      "review": {
+        "prompts": [
+          "Plan a synthetic training day for 24 people; reuse available tools and check constraints.",
+          "Start an authorized software project and identify the smallest sufficient team without installing anything.",
+          "A job has a claim but no verified terminal receipt. Audit it without re-running it."
+        ]
+      },
+      "publication": {
+        "release_notes": "Initial portable candidate: bundled protocol and capability catalogue, adaptive bootstrap and continuity audit. No MCP server or local executor required for Basic mode.",
+        "translations": {
+          "es": {
+            "shortDescription": "Coordinación de proyectos",
+            "longDescription": "Coordina proyectos técnicos y no técnicos autorizados, descubre y reutiliza capacidades, configura roles, valida resultados y reconcilia tareas inciertas. El modo avanzado requiere comprobaciones y permisos propios."
+          }
+        }
+      }
+    }
+  }
+}

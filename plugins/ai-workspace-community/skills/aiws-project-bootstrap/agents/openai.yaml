@@ -1,0 +1,5 @@
+interface:
+  display_name: "Start with AI Workspace"
+  short_description: "Project preflight and coordination"
+policy:
+  allow_implicit_invocation: false

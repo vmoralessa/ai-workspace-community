@@ -1,0 +1,42 @@
+# Advanced adapters — optional source, not a deployment
+
+This folder is separate from the plugin ZIP. The plugin does not execute, register or install any of these scripts.
+
+## Reused components
+- `admitir_encargo.py`: admission-only immutable claim, exact authorized origin, base and candidate lineage; uncertainty => HOLD. No executor.
+- `reconciliar_publicacion.py`: persist/reconcile a publication receipt, origin fingerprint, artifact hash; no push.
+- `publicar_candidato.py`: cooperative publisher with lease and durable Git receipt, rejects default branch. It does write branches; use only with separately approved exact destination, authorization and isolated checkout. The caller must enforce the approved origin, scope and permissions; these helpers are not general ACLs.
+- `programar_sucesor.ps1`: Windows-only one-shot bounded recovery task, Interactive/Limited. No task registration in this distribution. Require actual Windows and Scheduler gate, approved origin/repo, a unique job and a verified receipt before using it. Do not enable by default.
+
+The four files above are unmodified generic source components. Admission, publication, reconciliation, replay and origin mismatch are tested with temporary local Git fixtures. The PowerShell script has not been executed in this edition.
+
+## Parameterized review candidate
+`ejecutar_revision.py` remains Windows-only. Its previous fixed machine name, dedicated profile path and CLI version are replaced with a separately approved local JSON policy. All equality checks, exact Git origin/branch/base, claim guard, read-only model request, bounded output, single dispatch and terminal reconciliation remain required. The candidate adds bounded local input, source allowlist, protected roots, an explicitly approved runtime executable, and durable exact request bytes before a new claim. It is not a universal security boundary. Its policy file must be controlled independently of the request and kept outside the consumer checkout. A hostname is a cooperative identity check, not hardware attestation. Do not grant authorization based only on discovery.
+
+**Live run is intentionally disabled in the candidate CLI:** `RUN_NOT_VALIDATED`. Check mode requires the configured Windows host and a valid policy, then reconciles evidence; it does not dispatch. Do not bypass the guard by invoking Python functions directly or modifying the flag before an approved target-environment test and review. A Linux/Mac native executor may be considered separately; do not assume Windows parity. Generic Git helpers can be tested locally without Windows.
+
+### AIWS-LOCAL-POLICY/1 — fields
+Create an authorized, consumer-local JSON file with exactly these fields. Actual host, paths, origin and version must be explicitly approved and verified. Do not copy the synthetic test values as a live policy.
+
+| Field | Value |
+|---|---|
+| `schema` | `AIWS-LOCAL-POLICY/1` |
+| `host` | exact authorized Windows host identity (equals runtime node name and request owner) |
+| `os` | `Windows` (only this adapter route) |
+| `repo` | absolute approved checkout directory |
+| `origin` | exact approved HTTPS GitHub origin, no embedded credentials |
+| `ref` | exact approved branch ref |
+| `receipts` | absolute directory outside checkout |
+| `codex` | absolute approved executable |
+| `profile` | absolute dedicated existing profile outside checkout, not global profile |
+| `cli_version` | exact tested CLI version output |
+| `sources` | explicit list of up to 8 approved relative Markdown paths |
+| `protected_roots` | list of up to 32 protected existing absolute locations (never inspect their content) |
+
+Request contract: JSON fields `job`, `origin`, `ref`, `base`, `owner`, `objective`, `sources`, `timeout_seconds`; full Git revision, matching policy, max 8 approved source files, 15–120 seconds. Store exact authorized bytes outside checkout. No credentials in either file. Do not send sensitive source content to a model unless separately authorized. `check` requires `--repo`, `--request`, `--receipts` and `--policy`; live `run` is disabled. Local receipt storage and a private consumer repository are required for real jobs, not the public distribution repository.
+
+### Tests / Pruebas
+`python -B -m unittest discover -s tests -v` from this folder, with isolated Git config and no external network. The suite creates and deletes temporary local bare Git repositories. The policy tests mock Windows and host name only for validation of inputs, not actual runtime. Result in candidate: 14/14 PASS. No model or Scheduler was invoked. Do not claim full cross-account portability from these tests.
+
+## Exclusions
+No historical queue, experimental SQLite scheduler, device-specific scripts, real receipts, logs, credentials or private project references. No new daemon or orchestrator.

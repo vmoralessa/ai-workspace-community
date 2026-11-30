@@ -1,0 +1,5 @@
+interface:
+  display_name: "Audit project continuity"
+  short_description: "Reconcile interrupted jobs"
+policy:
+  allow_implicit_invocation: false
