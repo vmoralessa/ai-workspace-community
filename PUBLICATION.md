@@ -38,3 +38,7 @@ These decisions narrow the remaining legal review. The publisher's legal identit
 Apache-2.0 source distribution is authorized. This is not a separate third-party rights audit or approval by the plugin directory. Use the existing public source, never private account-exported manifests, consumer receipts or internal histories.
 
 References: [OpenAI submission](https://developers.openai.com/plugins/deploy/submission), [OpenAI packaging](https://developers.openai.com/plugins/build/plugins), [GitHub private vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/configuring-private-vulnerability-reporting-for-a-repository).
+
+## Current source preview 0.1.3
+
+Public source patch integrated via [PR #1](https://github.com/vmoralessa/ai-workspace-community/pull/1); [ZIP](downloads/ai-workspace-community-0.1.3.zip) and [checksum](downloads/ai-workspace-community-0.1.3.zip.sha256) available. A private plugin update and exact nine-file readback succeeded. No private account or release identifiers are distributed. A new conversation must verify the effective skill load and block recovery behavior. This is not a submission to, or approval by, the public plugin directory; existing publisher and compliance gates remain unchanged.
