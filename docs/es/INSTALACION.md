@@ -1,6 +1,6 @@
 # Instalación y primer uso
 
-AI Workspace Community 0.1.2 — versión preliminar del código fuente. No existe aún una ficha pública aprobada en el directorio de complementos. Las rutas de instalación descritas a continuación están documentadas por OpenAI; su ejecución con este candidato desde una segunda cuenta sigue pendiente.
+AI Workspace Community 0.1.3 — versión preliminar del código fuente. No existe aún una ficha pública aprobada en el directorio de complementos. Las rutas de instalación descritas a continuación están documentadas por OpenAI; su ejecución con este candidato desde una segunda cuenta sigue pendiente.
 
 ## 1. Qué necesitas
 
@@ -8,7 +8,7 @@ Para Basic, una cuenta y una interfaz compatibles con complementos o habilidades
 
 ## 2. Obtener el paquete
 
-[Descarga el ZIP 0.1.2](../../downloads/ai-workspace-community-0.1.2.zip) | [SHA-256](../../downloads/ai-workspace-community-0.1.2.zip.sha256). Si tu host admite subir ZIP, no necesitas Python ni extraerlo. Los siguientes pasos para obtener y empaquetar el código son opcionales.
+[Descarga el ZIP 0.1.3](../../downloads/ai-workspace-community-0.1.3.zip) | [SHA-256](../../downloads/ai-workspace-community-0.1.3.zip.sha256). Si tu host admite subir ZIP, no necesitas Python ni extraerlo. Los siguientes pasos para obtener y empaquetar el código son opcionales.
 
 En la página principal de este repositorio, selecciona Code > Download ZIP. Extrae el código en una carpeta nueva. El directorio del complemento es `plugins/ai-workspace-community/`. Contiene el manifest `plugin.json`, dos habilidades y las referencias que necesita el modo Basic. Los adaptadores opcionales permanecen fuera del paquete.
 
@@ -16,8 +16,8 @@ Si tienes Python disponible y quieres generar un ZIP instalable, desde la raíz 
 
 ```sh
 cd plugins
-python -m zipfile -c ../ai-workspace-community-0.1.2.zip ai-workspace-community
-python -m zipfile -l ../ai-workspace-community-0.1.2.zip
+python -m zipfile -c ../ai-workspace-community-0.1.3.zip ai-workspace-community
+python -m zipfile -l ../ai-workspace-community-0.1.3.zip
 ```
 
 En un equipo donde Python se invoca como `python3`, utiliza ese comando. Revisa que el ZIP solo contenga una carpeta de complemento, su manifest y sus skills/referencias; no incluyas .git, configuraciones locales, recibos ni datos de usuario. No ejecutes archivos descargados sin revisar su procedencia y contenido. La creación del ZIP no instala el complemento.
@@ -61,3 +61,5 @@ Comprueba que se identifiquen la versión del protocolo, el objetivo, los roles,
 Selecciona el complemento de nuevo en el proyecto autorizado cuando corresponda. Para actualizar, conserva la versión anterior, revisa el diff de fuentes y repite únicamente las comprobaciones afectadas. Utiliza la vía de actualización del host que corresponda a cómo se instaló. No mezcles datos entre proyectos ni sustituyas automáticamente un complemento privado existente. Para desactivar o retirar, usa los controles nativos del host; conserva los recibos del consumidor en su ámbito autorizado. Los scripts opcionales requieren gestión separada.
 
 Continúa con el [manual de usuario](MANUAL.md). Las pruebas de aceptación de otra cuenta están en [VALIDATION.md](../../VALIDATION.md).
+
+Para 0.1.3 se ha actualizado el complemento privado y los nueve archivos de origen coinciden con la relectura. Comprueba en una conversación nueva la sección 3b y su comportamiento: una release almacenada no demuestra su carga efectiva. Se mantienen los gates de directorio y Advanced.
