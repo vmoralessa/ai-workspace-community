@@ -8,6 +8,31 @@ Free Apache-2.0 source preview **0.1.3**. A portable skills-only plugin for comp
 
 **[Download ZIP](downloads/ai-workspace-community-0.1.3.zip) · [SHA-256](downloads/ai-workspace-community-0.1.3.zip.sha256) · [Start here / Empieza aquí](START-HERE.md) · [Current status](READINESS.md)**
 
+## One goal, a coordinated workflow / Un objetivo, un flujo coordinado
+
+Instead of manually selecting a specialist for each step, describe the outcome, boundaries and acceptance criteria. Community guides the coordinator to discover existing tools, assign the minimum roles, execute eligible steps and check evidence before completion. It helps reduce repeated work and unnecessary setup; it cannot grant permissions or guarantee autonomous background execution.
+
+En lugar de elegir manualmente un especialista para cada paso, indica el resultado, los límites y el criterio de aceptación. Community guía al coordinador para descubrir herramientas, asignar los roles mínimos, ejecutar pasos elegibles y verificar evidencias. No concede permisos ni garantiza ejecución desatendida.
+
+```mermaid
+flowchart LR
+ A["Goal / Objetivo"] --> B["Discover / Descubrir"]
+ B --> C["Configure / Configurar"]
+ C --> D["Execute / Ejecutar"]
+ D --> E["Validate / Validar"]
+ E --> F["Deliver / Entregar"]
+ E --> G["Recover / Recuperar"]
+ G --> H["Checkpoint or HOLD"]
+```
+
+### Example / Ejemplo
+
+> Organize a fictional training event for 24 attendees. Check capacity, staffing and schedule. If a room becomes unavailable, revise the plan without making bookings.
+
+> Organiza una formación ficticia para 24 asistentes. Comprueba aforos, personal y horario. Si un aula deja de estar disponible, adapta el plan sin reservar.
+
+See the [English examples](docs/en/USE-CASES.md) or [casos en español](docs/es/CASOS-DE-USO.md) for travel, research, software, DevOps, documents and recovery.
+
 ## What it does / Características
 
 | Capability | What it provides |
@@ -48,7 +73,11 @@ See [READINESS.md](READINESS.md) for precise evidence and limits.
 | Topic | English | Español |
 |---|---|---|
 | Installation | [Installation](docs/en/INSTALLATION.md) | [Instalación](docs/es/INSTALACION.md) |
-| Use, examples, troubleshooting | [User guide](docs/en/USER-GUIDE.md) | [Manual](docs/es/MANUAL.md) |
+| User manual | [User guide](docs/en/USER-GUIDE.md) | [Manual](docs/es/MANUAL.md) |
+| Practical cases | [Use cases](docs/en/USE-CASES.md) | [Casos de uso](docs/es/CASOS-DE-USO.md) |
+| Architecture and diagrams | [Architecture](docs/en/ARCHITECTURE.md) | [Arquitectura](docs/es/ARQUITECTURA.md) |
+| Advanced configuration | [Advanced](docs/en/ADVANCED.md) | [Avanzado](docs/es/AVANZADO.md) |
+| Troubleshooting | [FAQ](docs/en/FAQ.md) | [FAQ](docs/es/FAQ.md) |
 
 - [Architecture and features](FEATURES.md): components, use cases and boundaries.
 - [Protocol](plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/PROTOCOL.md), [capability catalogue](plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/CATALOGUE.md), [optional Advanced kit](optional/advanced/README.md).
@@ -66,3 +95,5 @@ Free under [Apache License 2.0](LICENSE). No project-operated backend, telemetry
 One functional gate, bounded repairs, checkpoint recovery and no artificial pauses. The nine-file source ZIP and private plugin readback match the published source; a new directed process/checkpoint recovery fixture passed in bounded scope; isolated fresh single-plugin loading and behavior remain pending. Prior 0.1.2 runtime evidence is historical and bounded. No new permission, service, live Advanced execution or approved directory listing. See [CHANGELOG](CHANGELOG.md) and [VALIDATION](VALIDATION.md).
 
 Shared-core maintenance, compatibility and coordinated releases: [MAINTENANCE.md](MAINTENANCE.md). Current gates and future work: [ROADMAP.md](ROADMAP.md).
+
+[Full documentation / Documentación completa](docs/README.md) · [Contributing / Colaboración](CONTRIBUTING.md).

@@ -25,3 +25,11 @@ Setup uses the existing bootstrap skill. Basic needs no personal repository or l
 Sources: [OpenAI plugin packaging and onboarding](https://developers.openai.com/plugins/build/plugins), [ChatGPT plugin installation](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). These are documented host routes, not evidence that all accounts support them.
 
 **0.1.3:** bounded functional blocks and recovery; verify actual loading of the updated skill in a new conversation. Earlier runtime tests apply to 0.1.2, not automatically to this patch. / Verifica la carga real de la nueva skill; las pruebas anteriores no se extrapolan.
+
+## First acceptance / Primera comprobación
+
+Use one fictional project and one selected plugin. Confirm that the bundled protocol is actually readable; check the stated version, effective tools and authorization. Ask for the deliverable, not just an onboarding receipt. READY is preflight only. Check the actual result, limits and next action. If a required tool is absent, use Basic only when sufficient; otherwise HOLD.
+
+Usa un proyecto ficticio y un solo complemento seleccionado. Comprueba lectura real del protocolo, versión, herramientas y autorización. Pide el entregable, no solo el recibo inicial. READY es preflight, no finalización. Revisa resultado, límites y siguiente acción. Si falta una herramienta crítica, Basic solo si basta; si no, HOLD.
+
+Next / Continúa: [documentation index](docs/README.md) · [English examples](docs/en/USE-CASES.md) · [Casos en español](docs/es/CASOS-DE-USO.md).

@@ -1,5 +1,10 @@
 # Changelog / Historial de versiones
 
+## Public documentation expansion (no package version change)
+
+- Expanded bilingual introduction, onboarding, practical prompt library, architecture diagrams, Advanced preflight, FAQ and contribution guide.
+- No new execution capability or validation claim; package 0.1.3 unchanged. READINESS remains authoritative.
+
 ## Documentation maintenance — 2026-11-30 (no package version change)
 
 - Shared-core source and mandatory cross-distribution maintenance/release gates documented in MAINTENANCE.md; current roadmap added.

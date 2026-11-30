@@ -63,3 +63,5 @@ Selecciona el complemento de nuevo en el proyecto autorizado cuando corresponda.
 Continúa con el [manual de usuario](MANUAL.md). Las pruebas de aceptación de otra cuenta están en [VALIDATION.md](../../VALIDATION.md).
 
 Para 0.1.3 se ha actualizado el complemento privado y los nueve archivos de origen coinciden con la relectura. Comprueba en una conversación nueva la sección 3b y su comportamiento: una release almacenada no demuestra su carga efectiva. Se mantienen los gates de directorio y Advanced.
+
+Después del primer uso, consulta [casos prácticos](CASOS-DE-USO.md) y [FAQ](FAQ.md). Si necesitas ejecución independiente, sigue [preflight Advanced](AVANZADO.md); no es un requisito de Basic.

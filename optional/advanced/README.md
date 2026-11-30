@@ -54,3 +54,5 @@ A temporary App Server test verified a native named profile with no legacy overr
 
 ## Exclusions
 No historical queue, experimental SQLite scheduler, device-specific scripts, real receipts, logs, credentials or private project references. No new daemon or orchestrator.
+
+User-oriented preflight walkthrough: [English](../../docs/en/ADVANCED.md) · [Español](../../docs/es/AVANZADO.md). This exact adapter contract and its disabled-run guard remain authoritative.

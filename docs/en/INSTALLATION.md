@@ -63,3 +63,5 @@ Explicitly select the plugin again in an authorized project as appropriate. For 
 Continue with the [user guide](USER-GUIDE.md). Target-account acceptance cases are in [VALIDATION.md](../../VALIDATION.md).
 
 For 0.1.3, the private plugin was updated and all nine source files matched readback. A fresh conversation must verify the new §3b and behavior; a stored release is not proof of effective loading. Existing directory and Advanced gates remain unchanged.
+
+After first use, see [practical cases](USE-CASES.md) and [FAQ](FAQ.md). If independent execution is needed, follow the [Advanced guide](ADVANCED.md); it is not a Basic requirement.

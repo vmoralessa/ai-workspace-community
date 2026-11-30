@@ -22,3 +22,5 @@ Do not publish vulnerability details in public issues. See [SECURITY.md](SECURIT
 Consulta las guías y utiliza la pestaña Issues para consultas o fallos no sensibles, si tu cuenta tiene acceso. Indica versión, entorno, reproducción ficticia, comportamiento esperado y observado. No publiques secretos, datos personales ni evidencias privadas. No se ofrece un plazo de respuesta garantizado. Para vulnerabilidades consulta SECURITY.md; el canal privado aún debe verificarse.
 
 For problems with the host account or billing rather than Community, consult [OpenAI Help Center](https://help.openai.com/).
+
+First consult [English FAQ](docs/en/FAQ.md) or [preguntas frecuentes](docs/es/FAQ.md). For contribution proposals, see [CONTRIBUTING.md](CONTRIBUTING.md).

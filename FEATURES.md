@@ -38,3 +38,5 @@ Community es una metodología portable con dos skills y adaptadores opcionales. 
 One functional gate, grouped compatible work, evidence-based recovery (at most two repairs per gate, second only with demonstrated new cause), compact checkpoint and resume without duplicate dispatch. Applies to Basic and Advanced, subject to existing permissions and runtime limits. No guarantee of automatic chat rotation or background execution. / Un gate funcional, trabajo agrupado, recuperación limitada y reanudación sin duplicar operaciones. Sin nuevos permisos ni ejecución permanente garantizada.
 
 The [shared-core maintenance contract](MAINTENANCE.md) establishes the sanitized public canonical source and cross-distribution equivalence/release gates. Community-specific Basic/Advanced onboarding, portability and consumer-owned scope remain intentional differences.
+
+Detailed component, dependency and recovery diagrams: [English architecture](docs/en/ARCHITECTURE.md) · [Arquitectura en español](docs/es/ARQUITECTURA.md). The diagrams illustrate contracts, not deployed infrastructure.
