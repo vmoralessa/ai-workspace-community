@@ -1,6 +1,6 @@
 # Start here / Empieza aquí
 
-**AI Workspace Community 0.1.2 - source preview.** No approved public plugin-directory listing yet.
+**AI Workspace Community 0.1.2 - source preview.** No approved public plugin-directory listing yet. [Current technical readiness / Estado técnico actual](READINESS.md). Basic is accepted only in the bounded preview scope; Advanced live dispatch remains disabled.
 
 ## Español
 

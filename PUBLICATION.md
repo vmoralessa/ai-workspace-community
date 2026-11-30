@@ -1,6 +1,6 @@
 # Publication preparation / Preparación de publicación
 
-**Source preview 0.1.2. Not ready for plugin-directory submission.**
+**Source preview 0.1.2. Not ready for plugin-directory submission.** [Consolidated technical readiness](READINESS.md): Basic preview accepted in bounded scope, Advanced and stable release still on HOLD.
 
 ## Prepared and verified
 

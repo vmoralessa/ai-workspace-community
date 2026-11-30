@@ -63,7 +63,7 @@ Los ejemplos son casos sintéticos de uso recomendado; no constituyen pruebas re
 
 Lee el [preflight avanzado](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/ADVANCED.md) y el [manual de adaptadores opcionales](../../optional/advanced/README.md). Verifica identidad del entorno, ejecutor y versión, origen y revisión exactos, perfil dedicado, permisos, herramientas, límites y rollback. Mantén los datos y checkpoints operativos en un espacio privado propio; no en el repositorio de distribución.
 
-El perfil opcional de auditor debe registrarse y probarse en el runtime destino antes de declarar que se ejecuta independientemente. No presupongas aislamiento por perfil o directorio de trabajo. Los adaptadores Git tienen pruebas sintéticas; la ejecución real del adaptador de revisión Community está deshabilitada y el Scheduler no está validado. No elimines sus bloqueos para ejecutar una prueba. No hay instalación automática de herramientas ni garantía 24/7.
+El perfil opcional de auditor debe registrarse y probarse en el runtime destino antes de declarar que se ejecuta independientemente. No presupongas aislamiento por perfil o directorio de trabajo. Los adaptadores Git tienen pruebas sintéticas en Linux y Windows; el Scheduler superó una recuperación programada puntual de un recibo ficticio en Windows. La ejecución real del adaptador de revisión Community sigue deshabilitada. Consulta el [estado técnico actual](../../READINESS.md). No elimines sus bloqueos para ejecutar una prueba. No hay instalación automática de herramientas ni garantía 24/7.
 
 ## 6. Recibos y estados
 

@@ -63,7 +63,7 @@ These are synthetic suggested workflows, not completed tests in another account.
 
 Read the [Advanced preflight](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/ADVANCED.md) and [optional adapter guide](../../optional/advanced/README.md). Verify environment identity, executor/version, exact origin and revision, dedicated profile, permissions, allowed tools, limits and rollback. Use your own private operational records and checkpoints, never the public distribution repository.
 
-The optional auditor profile must be registered and tested in the target runtime before claiming independent execution. A profile or working directory is not a sandbox. Git adapters have synthetic tests; the Community review adapter's live run is disabled and the Scheduler is not validated. Do not bypass these guards. There is no automatic tool installation or 24/7 guarantee.
+The optional auditor profile must be registered and tested in the target runtime before claiming independent execution. A profile or working directory is not a sandbox. Git adapters have synthetic Linux and Windows tests; the Scheduler passed a bounded one-shot recovery of a synthetic terminal receipt on Windows. The Community review adapter's live run remains disabled. See [current technical readiness](../../READINESS.md). Do not bypass these guards. There is no automatic tool installation or 24/7 guarantee.
 
 ## 6. Receipts and states
 

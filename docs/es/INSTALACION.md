@@ -32,7 +32,7 @@ Según la documentación oficial, cuando la cuenta dispone de la función y perm
 
 ### Cuenta personal o entorno sin subida directa
 
-Si Plugin Creator está disponible en tu cuenta, selecciónalo desde el directorio de complementos y proporciona el paquete o los archivos fuente saneados como base para crear una copia privada. Solicita que conserve las dos skills, el protocolo, las referencias y las restricciones de aislamiento, sin crear apps ni servidores adicionales. Revisa el contenido final y comprueba que la instalación o registro realmente se ha realizado. Esta ruta es una prueba pendiente para Community: no presupongas que adjuntar el ZIP lo instala ni que toda cuenta permite la importación.
+Si Plugin Creator está disponible en tu cuenta, selecciónalo desde el directorio de complementos y proporciona el paquete o los archivos fuente saneados como base para crear una copia privada. Solicita que conserve las dos skills, el protocolo, las referencias y las restricciones de aislamiento, sin crear apps ni servidores adicionales. Revisa el contenido final y comprueba que la instalación o registro realmente se ha realizado. La importación privada de 0.1.2 se ha comprobado en una cuenta; la compatibilidad con otras cuentas no está verificada. No presupongas que adjuntar el ZIP lo instala ni que toda cuenta permite la importación. Consulta el [estado técnico actual](../../READINESS.md).
 
 Si no hay un mecanismo de instalación compatible, puedes evaluar la metodología leyendo el protocolo y el manual en un chat autorizado. Esto no equivale a instalar el complemento ni certifica que las skills se carguen nativamente. No amplíes permisos para forzar la instalación.
 
