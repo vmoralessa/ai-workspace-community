@@ -14,3 +14,6 @@ Current source preview: 0.1.3. [READINESS](READINESS.md) is authoritative for ru
 | Public directory | HOLD for publisher, legal/privacy/terms, private security reporting and applicable portal gates. Source preview is public, directory listing is not approved. |
 
 No new permanent coordinator, service or host dependency. Continue permitted Basic work independently of unavailable Advanced capabilities.
+
+## Scheduled recovery gate
+Integrate pinned documentary fallback, validate candidate package, publish only after archive verification, then test fresh load and scheduled behavior. Native availability remains separate HOLD. [Design](docs/SCHEDULED-EXECUTION.md).

@@ -97,3 +97,6 @@ Community no es un modelo de IA nuevo, un motor de ejecución alojado ni una fro
 [Estado](../../READINESS.md) · [Evidencias](../../VALIDATION.md) · [Roadmap](../../ROADMAP.md) · [Historial](../../CHANGELOG.md) · [Mantenimiento común](../../MAINTENANCE.md) · [Publicación](../../PUBLICATION.md) · [Seguridad](../../SECURITY.md) · [Soporte](../../SUPPORT.md) · [Licencia](../../LICENSE)
 
 Sin backend, telemetría ni flujo de compra operado por el proyecto. El uso y la elegibilidad del host dependen del proveedor elegido. No es un producto oficial de OpenAI.
+
+## Ejecución programada
+[Recuperación documental y diagramas](../SCHEDULED-EXECUTION.md). La disponibilidad nativa no está acreditada; el fallback requiere autorización y fuente exacta.
