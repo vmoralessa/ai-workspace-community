@@ -1,6 +1,6 @@
 # Installation and first run
 
-AI Workspace Community 0.1.2 is a source preview. There is no approved public directory listing yet. The following installation routes follow OpenAI's documentation; this candidate has not yet been exercised in a second account.
+AI Workspace Community 0.1.3 is a source preview. There is no approved public directory listing yet. The following installation routes follow OpenAI's documentation; this candidate has not yet been exercised in a second account.
 
 ## 1. Requirements
 
@@ -8,7 +8,7 @@ Basic needs a compatible account and interface for plugins or skills. No persona
 
 ## 2. Obtain the package
 
-[Download the 0.1.2 ZIP](../../downloads/ai-workspace-community-0.1.2.zip) | [SHA-256](../../downloads/ai-workspace-community-0.1.2.zip.sha256). If your host accepts ZIP uploads, no Python or extraction is required. The following source packaging steps are optional.
+[Download the 0.1.3 ZIP](../../downloads/ai-workspace-community-0.1.3.zip) | [SHA-256](../../downloads/ai-workspace-community-0.1.3.zip.sha256). If your host accepts ZIP uploads, no Python or extraction is required. The following source packaging steps are optional.
 
 On the repository home page select Code > Download ZIP. Extract into a fresh directory. The plugin is at `plugins/ai-workspace-community/`; it contains `plugin.json`, two skills and the bundled reference files for Basic. Optional adapters are outside the plugin.
 
@@ -16,8 +16,8 @@ If Python is available, package the plugin from the extracted repository root:
 
 ```sh
 cd plugins
-python -m zipfile -c ../ai-workspace-community-0.1.2.zip ai-workspace-community
-python -m zipfile -l ../ai-workspace-community-0.1.2.zip
+python -m zipfile -c ../ai-workspace-community-0.1.3.zip ai-workspace-community
+python -m zipfile -l ../ai-workspace-community-0.1.3.zip
 ```
 
 Use `python3` if that is how Python is invoked on your system. Check that the archive contains one plugin folder with its manifest, skills and references; exclude .git, local settings, receipts and user data. Review source and provenance before executing any downloaded files. Packaging is not installation.
@@ -61,3 +61,5 @@ Check the protocol version, goal, roles, actually available tools, permissions a
 Explicitly select the plugin again in an authorized project as appropriate. For updates, retain the previous version, review source changes and retest affected capabilities. Follow the host's supported update mechanism for the installation route. Do not mix project data or automatically replace an existing private plugin. Use native disable/remove controls and keep consumer receipts in their own authorized storage. Optional adapters have a separate lifecycle.
 
 Continue with the [user guide](USER-GUIDE.md). Target-account acceptance cases are in [VALIDATION.md](../../VALIDATION.md).
+
+For 0.1.3, the private plugin was updated and all nine source files matched readback. A fresh conversation must verify the new §3b and behavior; a stored release is not proof of effective loading. Existing directory and Advanced gates remain unchanged.
