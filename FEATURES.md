@@ -32,3 +32,7 @@ Frozen releases preserve their own evidence and conservative bundled gates. Upda
 ## Resumen
 
 Community es una metodología portable con dos skills y adaptadores opcionales. Coordina proyectos técnicos y no técnicos, reutiliza herramientas existentes y exige permisos efectivos. Basic puede funcionar sin infraestructura propia. Advanced no es una instalación productiva ni una promesa de autonomía ilimitada. Consulta siempre el [estado actual](READINESS.md).
+
+## Block continuity (0.1.3) / Continuidad de bloques
+
+One functional gate, grouped compatible work, evidence-based recovery (at most two repairs per gate, second only with demonstrated new cause), compact checkpoint and resume without duplicate dispatch. Applies to Basic and Advanced, subject to existing permissions and runtime limits. No guarantee of automatic chat rotation or background execution. / Un gate funcional, trabajo agrupado, recuperación limitada y reanudación sin duplicar operaciones. Sin nuevos permisos ni ejecución permanente garantizada.
