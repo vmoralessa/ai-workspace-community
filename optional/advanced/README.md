@@ -38,5 +38,13 @@ Request contract: JSON fields `job`, `origin`, `ref`, `base`, `owner`, `objectiv
 ### Tests / Pruebas
 `python -B -m unittest discover -s tests -v` from this folder, with isolated Git config and no external network. The suite creates and deletes temporary local bare Git repositories. The policy tests mock Windows and host name only for validation of inputs, not actual runtime. Result: 14/14 PASS in the original local synthetic suite and in a subsequent actual Windows Python 3.12.10 run. No model or Scheduler was invoked by that unit suite. Separate native Windows CLI guard and scheduler tests are documented in [VALIDATION.md](../../VALIDATION.md). No production executor or cross-account portability is implied.
 
+## Portability and security boundary
+
+The optional review candidate needs Python 3.11 or later (tomllib), Git and an eligible Windows Codex runtime. Python 3.12.10 on Windows is tested. The generic helpers use standard-library Python and Git; filesystem support for atomic receipt creation (including hard links) must be verified. No portable Scheduler implementation or Linux/macOS review executor is included. Interactive/Limited registration is not logged-off or reboot recovery.
+
+Before any future live review approval: independently verify disjoint consumer storage, approved runtime/profile, trusted effective Git configuration and enforceable native filesystem and network permissions, including explicit exclusion of protected data; verify the child runtime inherits or enforces the intended policy. Test denial using fictional files before real data. A read-only mode prevents authorized writes within its contract but does not by itself establish the required read allowlist. Check tool/connector permissions independently. Keep receipts and policy controlled by the authorized owner; do not treat Git hashes as proof of signer identity or a historical terminal receipt as proof of the current destination state. Recheck the live ref separately when current state matters.
+
+Use the current provider documentation for supported permissions and sandbox enforcement: https://learn.chatgpt.com/docs/permissions . If enforcement is unavailable, leave the action on HOLD. These are gates, not claims that target controls have already passed. The disabled live run guard remains unchanged.
+
 ## Exclusions
 No historical queue, experimental SQLite scheduler, device-specific scripts, real receipts, logs, credentials or private project references. No new daemon or orchestrator.
