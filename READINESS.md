@@ -43,3 +43,7 @@ Basic queda aceptado como versión preliminar de alcance acotado: instalación p
 ## Development candidate
 
 Version 0.1.3 exists on fix/v0.1.3-block-continuity (observed afc953694b29a5316c57b76f4c06e0ebee4397e8). It is not integrated into main or published. The 0.1.2 preview remains the distribution and private-import baseline. Reconcile this documentation-only main update before reviewing the candidate; do not promote by version number alone. No candidate validation or import is claimed here.
+
+## Current 0.1.3 preview — distribution update
+
+The 0.1.2 technical matrix above is a historical, bounded runtime evidence baseline; its outstanding gates remain. Version 0.1.3 changes only the two skills, protocol and manifest, adds the verified [ZIP](downloads/ai-workspace-community-0.1.3.zip) and [checksum](downloads/ai-workspace-community-0.1.3.zip.sha256), and clarifies block continuity. Private publication readback matched all nine source files. A fresh-conversation load and functional behavior test is still required. Basic preview is not a production or independent-account validation; live Advanced dispatch, automatic chat rotation and directory approval are still unverified or HOLD. No new executor or permission is introduced.
