@@ -1,6 +1,6 @@
 # Instalación y primer uso
 
-AI Workspace Community 0.1.0 — versión preliminar del código fuente. No existe aún una ficha pública aprobada en el directorio de complementos. Las rutas de instalación descritas a continuación están documentadas por OpenAI; su ejecución con este candidato desde una segunda cuenta sigue pendiente.
+AI Workspace Community 0.1.1 — versión preliminar del código fuente. No existe aún una ficha pública aprobada en el directorio de complementos. Las rutas de instalación descritas a continuación están documentadas por OpenAI; su ejecución con este candidato desde una segunda cuenta sigue pendiente.
 
 ## 1. Qué necesitas
 
@@ -8,14 +8,16 @@ Para Basic, una cuenta y una interfaz compatibles con complementos o habilidades
 
 ## 2. Obtener el paquete
 
+[Descarga el ZIP 0.1.1](../../downloads/ai-workspace-community-0.1.1.zip) | [SHA-256](../../downloads/ai-workspace-community-0.1.1.zip.sha256). Si tu host admite subir ZIP, no necesitas Python ni extraerlo. Los siguientes pasos para obtener y empaquetar el código son opcionales.
+
 En la página principal de este repositorio, selecciona Code > Download ZIP. Extrae el código en una carpeta nueva. El directorio del complemento es `plugins/ai-workspace-community/`. Contiene el manifest `plugin.json`, dos habilidades y las referencias que necesita el modo Basic. Los adaptadores opcionales permanecen fuera del paquete.
 
 Si tienes Python disponible y quieres generar un ZIP instalable, desde la raíz de la copia extraída ejecuta:
 
 ```sh
 cd plugins
-python -m zipfile -c ../ai-workspace-community-0.1.0.zip ai-workspace-community
-python -m zipfile -l ../ai-workspace-community-0.1.0.zip
+python -m zipfile -c ../ai-workspace-community-0.1.1.zip ai-workspace-community
+python -m zipfile -l ../ai-workspace-community-0.1.1.zip
 ```
 
 En un equipo donde Python se invoca como `python3`, utiliza ese comando. Revisa que el ZIP solo contenga una carpeta de complemento, su manifest y sus skills/referencias; no incluyas .git, configuraciones locales, recibos ni datos de usuario. No ejecutes archivos descargados sin revisar su procedencia y contenido. La creación del ZIP no instala el complemento.
@@ -36,7 +38,7 @@ Si no hay un mecanismo de instalación compatible, puedes evaluar la metodologí
 
 ### ChatGPT Desktop / Codex: fuente local
 
-OpenAI documenta marketplaces locales de repositorio o personales. En una copia de pruebas, prepara el catálogo local siguiendo el formato oficial, apuntando al directorio del complemento (no a la raíz del código fuente). Usa Plugin Creator o la configuración documentada del marketplace y después instala desde la fuente local en la interfaz compatible. No se incluye un marketplace configurado por defecto en este candidato. No alteres configuraciones globales ni marques repositorios como confiables por defecto.
+Este repositorio incluye el marketplace nativo .agents/plugins/marketplace.json. Si tu CLI admite el comando documentado, registra la fuente con codex plugin marketplace add vmoralessa/ai-workspace-community --ref main. Revisa la revisión y el catálogo, reinicia la aplicación de escritorio si corresponde y selecciona AI Workspace Community en esa fuente. El comando registra una fuente, no demuestra instalación ni ejecución. Para retirar la fuente, usa el control nativo o codex plugin marketplace remove aiws-community tras confirmar que es la correcta. No alteres configuraciones globales ni concedas confianza por defecto. Esta ruta no está validada aún desde otra cuenta.
 
 [Empaquetar complementos y fuentes locales — OpenAI Developers](https://developers.openai.com/plugins/build/plugins)
 
@@ -45,6 +47,8 @@ OpenAI documenta marketplaces locales de repositorio o personales. En una copia 
 La publicación en GitHub no implica aprobación en el directorio de ChatGPT/Codex. No busques un enlace de instalación pública de Community hasta que exista una ficha aprobada. Estado: [PUBLICATION.md](../../PUBLICATION.md).
 
 ## 4. Primera comprobación
+
+Si el host ofrece la configuración inicial nativa, ejecútala después de instalar. Alternativamente:
 
 Abre una conversación nueva, selecciona AI Workspace Community expresamente y utiliza este ejemplo:
 

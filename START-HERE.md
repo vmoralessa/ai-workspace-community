@@ -1,0 +1,25 @@
+# Start here / Empieza aquí
+
+**AI Workspace Community 0.1.1 - source preview.** No approved public plugin-directory listing yet.
+
+## Español
+
+1. **Descarga el complemento:** [ZIP 0.1.1](downloads/ai-workspace-community-0.1.1.zip). En GitHub, utiliza Download raw file si aparece la vista del archivo. [SHA-256](downloads/ai-workspace-community-0.1.1.zip.sha256). No necesitas Python ni extraer el ZIP si el host admite su subida.
+2. **Instálalo mediante una vía compatible con tu cuenta.** Si tienes permisos de subida en ChatGPT, usa Admin > Plugins > Add > Upload plugin. Si no, solicita a Plugin Creator una copia privada fiel del paquete, solo si esa función está disponible. ChatGPT Desktop/Codex puede usar el catálogo nativo incluido. Consulta [instalación](docs/es/INSTALACION.md). Adjuntar un ZIP no equivale a instalarlo.
+3. **Ejecuta la configuración inicial nativa**, cuando el host la ofrezca, o selecciona expresamente AI Workspace Community y escribe:
+
+> Quiero organizar mi primer proyecto con AI Workspace Community. Ayúdame a definir el objetivo, descubre las capacidades disponibles y selecciona la modalidad mínima necesaria. Utiliza solo datos de este proyecto autorizado. No instales servicios ni amplíes permisos por defecto.
+
+Basic no requiere un repositorio propio, PC local ni Codex. Advanced es opcional, con preflight específico y ejecución real del adaptador de revisión aún deshabilitada. La configuración nativa y la prueba en otra cuenta están pendientes de validación efectiva.
+
+## English
+
+1. Download the [0.1.1 plugin ZIP](downloads/ai-workspace-community-0.1.1.zip) and [SHA-256](downloads/ai-workspace-community-0.1.1.zip.sha256). No Python or extraction is needed for a host that supports ZIP upload.
+2. Install through an eligible route: workspace ZIP upload, private creation with Plugin Creator if available, or the bundled Desktop/Codex repo marketplace. See [installation](docs/en/INSTALLATION.md).
+3. Run native setup if offered, or explicitly select AI Workspace Community and ask:
+
+> Start my first authorized project with AI Workspace Community. Help me define the goal, discover available capabilities and choose the smallest sufficient mode. Use only this project's data. Do not install services or expand permissions by default.
+
+Setup uses the existing bootstrap skill. Basic needs no personal repository or local executor. Advanced requires its own gates; live review dispatch is still disabled. Native onboarding and another-account testing remain pending.
+
+Sources: [OpenAI plugin packaging and onboarding](https://developers.openai.com/plugins/build/plugins), [ChatGPT plugin installation](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). These are documented host routes, not evidence that all accounts support them.

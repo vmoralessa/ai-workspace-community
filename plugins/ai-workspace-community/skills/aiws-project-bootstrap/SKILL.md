@@ -6,6 +6,9 @@ description: "Start or recover an explicitly authorized technical or nontechnica
 
 Respond in the user's language. Use this skill only when explicitly selected or requested by the authorized project's instructions.
 
+## 0. Native setup / Configuración inicial
+The host may invoke this existing skill during its native setup flow after installation. Treat that explicit setup action as permission for onboarding only, not for accessing consumer projects or external accounts. If no specific authorized objective exists yet, explain Basic versus Advanced in the user's language and ask for the first project goal and essential scope. Do not list unrelated projects, read files, inspect machines, create repositories, install tools or request credentials merely to finish setup. Once an objective is provided, proceed with the scope gate and bundled reference checks below. Select the least sufficient mode based on actual need and available capabilities, not a mandatory account-wide setup. If setup is invoked in a project that already supplies its goal and scope, reuse them rather than asking again. Return the usual AIWS-BOOTSTRAP/1 receipt after real project preflight, or SETUP_PENDING while waiting for the first goal. Setup does not establish blanket permissions, register independent agents, install optional executors or validate Advanced. Do not store account-wide configuration or consumer data in this distribution repository.
+
 ## 1. Scope gate
 Identify the current project, goal, data boundaries and authorization. Never infer access to other projects. If the identity or scope is unclear, stop before accessing private data. Respect the user's protected-project list, including any archived project; a protected or excluded destination requires explicit, specific authorization. A project authorization does not transfer to another project. Never enumerate unrelated private projects to find a destination.
 

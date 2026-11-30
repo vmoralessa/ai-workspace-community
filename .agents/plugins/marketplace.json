@@ -1,0 +1,20 @@
+{
+  "name": "aiws-community",
+  "interface": {
+    "displayName": "AI Workspace Community"
+  },
+  "plugins": [
+    {
+      "name": "ai-workspace-community",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ai-workspace-community"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # AI Workspace Community
 
-**0.1.0 · Source preview / Versión preliminar del código fuente**
+**0.1.1 - Source preview / Versión preliminar del código fuente**
+
+[Start here / Empieza aquí](START-HERE.md) | [Download plugin ZIP / Descargar complemento](downloads/ai-workspace-community-0.1.1.zip) | [SHA-256](downloads/ai-workspace-community-0.1.1.zip.sha256)
 
 A native-first methodology and skills-only plugin that helps coordinate technical and nontechnical projects. Start with a goal; the coordinator discovers available capabilities, selects roles, plans work, validates outcomes and reconciles failures. The portable package bundles its own protocol and catalogue, without a required developer account, local computer, private repository or new service.
 
@@ -34,9 +36,9 @@ The optional Windows review adapter has live dispatch disabled. The optional sch
 
 ## Quick start / Inicio rápido
 
-1. Read the installation guide for your language; obtain and inspect the source package.
+1. Download the standalone ZIP or use the bundled native repo marketplace. Read [Start here / Empieza aquí](START-HERE.md).
 2. Install or register the plugin through an eligible supported workflow. The public directory listing is not available yet.
-3. Explicitly select AI Workspace Community in an authorized test conversation.
+3. Run native setup when offered, or explicitly select AI Workspace Community in an authorized test conversation.
 4. Ask: “Start a fictional training project with AI Workspace. Use synthetic data, no external writes, and verify the preflight.”
 5. Review the AIWS-BOOTSTRAP/1 receipt. READY means preflight only; it is not permission to install or write.
 

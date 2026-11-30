@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-workspace-community",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Adaptive, native-first coordination for authorized technical and nontechnical projects.",
   "extensions": {
     "com.openai": {
@@ -27,14 +27,16 @@
         ]
       },
       "publication": {
-        "release_notes": "Initial portable candidate: bundled protocol and capability catalogue, adaptive bootstrap and continuity audit. No MCP server or local executor required for Basic mode.",
+        "release_notes": "Source preview 0.1.1: native onboarding using the existing bootstrap skill, repo marketplace and a verified standalone ZIP. No new services or live Advanced dispatch.",
         "translations": {
           "es": {
             "shortDescription": "Coordinación de proyectos",
             "longDescription": "Coordina proyectos técnicos y no técnicos autorizados, descubre y reutiliza capacidades, configura roles, valida resultados y reconcilia tareas inciertas. El modo avanzado requiere comprobaciones y permisos propios."
           }
         }
-      }
+      },
+      "onboardingSkill": "./skills/aiws-project-bootstrap/SKILL.md"
     }
-  }
+  },
+  "license": "Apache-2.0"
 }

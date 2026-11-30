@@ -1,6 +1,6 @@
 # Installation and first run
 
-AI Workspace Community 0.1.0 is a source preview. There is no approved public directory listing yet. The following installation routes follow OpenAI's documentation; this candidate has not yet been exercised in a second account.
+AI Workspace Community 0.1.1 is a source preview. There is no approved public directory listing yet. The following installation routes follow OpenAI's documentation; this candidate has not yet been exercised in a second account.
 
 ## 1. Requirements
 
@@ -8,14 +8,16 @@ Basic needs a compatible account and interface for plugins or skills. No persona
 
 ## 2. Obtain the package
 
+[Download the 0.1.1 ZIP](../../downloads/ai-workspace-community-0.1.1.zip) | [SHA-256](../../downloads/ai-workspace-community-0.1.1.zip.sha256). If your host accepts ZIP uploads, no Python or extraction is required. The following source packaging steps are optional.
+
 On the repository home page select Code > Download ZIP. Extract into a fresh directory. The plugin is at `plugins/ai-workspace-community/`; it contains `plugin.json`, two skills and the bundled reference files for Basic. Optional adapters are outside the plugin.
 
 If Python is available, package the plugin from the extracted repository root:
 
 ```sh
 cd plugins
-python -m zipfile -c ../ai-workspace-community-0.1.0.zip ai-workspace-community
-python -m zipfile -l ../ai-workspace-community-0.1.0.zip
+python -m zipfile -c ../ai-workspace-community-0.1.1.zip ai-workspace-community
+python -m zipfile -l ../ai-workspace-community-0.1.1.zip
 ```
 
 Use `python3` if that is how Python is invoked on your system. Check that the archive contains one plugin folder with its manifest, skills and references; exclude .git, local settings, receipts and user data. Review source and provenance before executing any downloaded files. Packaging is not installation.
@@ -36,7 +38,7 @@ If no compatible route is available, evaluate the methodology by reading its pro
 
 ### ChatGPT Desktop / Codex: local source
 
-OpenAI documents repository or personal local marketplaces. In a test copy, configure the local catalogue using the official format and point it to the plugin directory rather than the source repository root. Use Plugin Creator or the documented local-marketplace configuration, then install from the local source in a compatible interface. This candidate does not include a preconfigured marketplace. Do not change global configuration or grant repository trust by default.
+This repository includes a native marketplace at .agents/plugins/marketplace.json. If your CLI supports the documented command, register the source with codex plugin marketplace add vmoralessa/ai-workspace-community --ref main. Review its revision and catalogue, restart the desktop app when applicable and select AI Workspace Community from that source. Marketplace registration is not proof of installation or execution. Remove it using the native control or codex plugin marketplace remove aiws-community after confirming the source. Do not grant global trust by default. This route remains untested in another account.
 
 [Package your plugin and local marketplaces — OpenAI Developers](https://developers.openai.com/plugins/build/plugins)
 
@@ -45,6 +47,8 @@ OpenAI documents repository or personal local marketplaces. In a test copy, conf
 GitHub publication is not ChatGPT/Codex directory approval. There is no public Community install link until an approved listing exists. See [publication status](../../PUBLICATION.md).
 
 ## 4. First verification
+
+Run native setup after installation if offered. Alternatively:
 
 Open a new conversation, explicitly select AI Workspace Community and ask:
 

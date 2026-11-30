@@ -2,7 +2,7 @@
 
 **Source preview. Not ready for plugin-directory submission.**
 
-- Intended title: AI Workspace Community. Category: Productivity. Package is skills-only with two skills; no new MCP server, `.app.json`, app binding or required local executor.
+- Intended title: AI Workspace Community. Category: Productivity. Package 0.1.1 is skills-only with two skills, the existing bootstrap registered as optional native onboarding, a repo marketplace and standalone ZIP; no new MCP server, `.app.json`, app binding or required local executor.
 - Review prompts and draft release notes are included in the manifest. No MCP-specific cases, recording or reviewer credentials are required for a skills-only package under the currently documented submission workflow.
 - Publisher: choose an eligible verified individual or business identity. The public developer name may follow that verified identity; do not assume a package alias conceals it. Choose the public GitHub owner/namespace with the same privacy goal. A pseudonymous name does not guarantee anonymity.
 - Recommended listing URLs are missing: public project page, support, privacy policy and terms. Current official submission documentation distinguishes skills-only packages (all four URLs are not required for skills-only metadata validation) from MCP review (all four required). Confirm the exact portal requirements before submission. Do not fabricate URLs. Establish actual support and privacy/data handling, retention and deletion practices; confirm terms and license. No service backend is shipped. Host and user-authorized integrations may process data according to their own terms and permissions. Do not promise zero collection by third parties.
