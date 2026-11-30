@@ -1,19 +1,47 @@
 # AI Workspace Community
 
-**0.1.0 — source preview / versión preliminar del código fuente**
+**0.1.0 · Source preview / Versión preliminar del código fuente**
 
-A native-first methodology and skills-only plugin for adaptive coordination of technical and nontechnical projects. The bundled protocol works without a developer's private account, repository or computer. This is a new clean distribution, not a fork or a mirror of private operational history.
+A native-first methodology and skills-only plugin that helps coordinate technical and nontechnical projects. Start with a goal; the coordinator discovers available capabilities, selects roles, plans work, validates outcomes and reconciles failures. The portable package bundles its own protocol and catalogue, without a required developer account, local computer, private repository or new service.
 
-## Start / Inicio
-- Basic: select the plugin in a compatible host and request a preflight in an authorized project. The skill reads its bundled protocol/catalogue. Chat roles are logical unless independent execution is verified. No GitHub or Codex requirement for simple planning.
-- Advanced: optionally enable the user's own native tools and executor after an explicit destination/permission/version preflight. Read `plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/ADVANCED.md`. Optional native auditor source is in `optional/codex/agents/`; not installed automatically. The separate `optional/advanced/` kit includes four reusable helpers and a parametrized review candidate. The new review CLI refuses live dispatch; Windows execution and scheduling require independent target gates. Read `optional/advanced/README.md`.
-- The plugin folder can be packaged as a portable ZIP. Account installation/import requires a supported creation or installation workflow in the receiving account. Upload to a conversation is not automatically installation. Public directory release requires publisher review and approval. No public install link exists for this candidate.
+AI Workspace Community ayuda a organizar proyectos técnicos y no técnicos: analiza el objetivo, descubre capacidades, configura roles, coordina trabajo y comprueba resultados. Reutiliza recursos existentes antes de crear otros. No es un modelo de IA ni un orquestador que garantice ejecución permanente.
 
-## En español
-La edición Community utiliza instrucciones y capacidades nativas para analizar, configurar y coordinar proyectos. El modo Basic no depende de GitHub, Codex o infraestructura local. Advanced se habilita solo si hay necesidad, herramientas efectivas, autorización y comprobación específica. No copies credenciales, historiales o memorias entre proyectos. El usuario conserva el control del ámbito y de los efectos sensibles.
+## Documentation / Documentación
 
-## Validation / Validación
-Static package checks and 14 synthetic local tests (Git fixtures and mocked policy guards) passed for this candidate; target-account runtime, native model execution and scheduling are not yet tested. See `VALIDATION.md`. No claim of global autonomy, automatic chat rotation or uninterrupted 24/7 work. No guarantee of identical tools across accounts.
+| English | Español |
+|---|---|
+| [Installation and first run](docs/en/INSTALLATION.md) | [Instalación y primer uso](docs/es/INSTALACION.md) |
+| [User manual, examples and troubleshooting](docs/en/USER-GUIDE.md) | [Manual de usuario, ejemplos y resolución de problemas](docs/es/MANUAL.md) |
 
-## License / Licencia
-Distributed under the Apache License, Version 2.0 (see repository `LICENSE`). This is a source preview, not an approved public ChatGPT plugin listing. See `PUBLICATION.md`.
+Technical reference / Referencia técnica:
+- [Bundled protocol](plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/PROTOCOL.md) — architecture and operating principles.
+- [Capability catalogue](plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/CATALOGUE.md) — roles and selection.
+- [Advanced preflight](plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/ADVANCED.md) and [optional adapters](optional/advanced/README.md).
+- [Bootstrap skill](plugins/ai-workspace-community/skills/aiws-project-bootstrap/SKILL.md) and [continuity audit](plugins/ai-workspace-community/skills/aiws-continuity-audit/SKILL.md).
+- [Security](SECURITY.md), [validation](VALIDATION.md), [publication status](PUBLICATION.md).
+
+## Modes / Modalidades
+
+| | Basic | Advanced |
+|---|---|---|
+| Technical and nontechnical projects | Yes | Yes |
+| Chat-based roles and adaptive planning | Yes | Yes |
+| Git, Codex, independent agents | Not required | Only when needed and verified |
+| Local host and automation | Not required | Target-specific authorization and tests |
+| Persistent execution | Not guaranteed | Not guaranteed |
+
+The optional Windows review adapter has live dispatch disabled. The optional scheduler and target Windows execution are not yet validated for Community. Neither is installed by the plugin.
+
+## Quick start / Inicio rápido
+
+1. Read the installation guide for your language; obtain and inspect the source package.
+2. Install or register the plugin through an eligible supported workflow. The public directory listing is not available yet.
+3. Explicitly select AI Workspace Community in an authorized test conversation.
+4. Ask: “Start a fictional training project with AI Workspace. Use synthetic data, no external writes, and verify the preflight.”
+5. Review the AIWS-BOOTSTRAP/1 receipt. READY means preflight only; it is not permission to install or write.
+
+## Status / Estado
+
+Static package checks and 14 synthetic local tests (Git fixtures and mocked policy guards) passed for this source candidate. Another account, native model execution and scheduling remain to be tested. See [VALIDATION.md](VALIDATION.md). No guarantee of automatic chat rotation, uninterrupted 24/7 execution, independent agents in all accounts or universal tool access. No private operational history is distributed.
+
+Licensed under [Apache License 2.0](LICENSE). Source publication on GitHub does not constitute OpenAI directory approval or an official OpenAI product.

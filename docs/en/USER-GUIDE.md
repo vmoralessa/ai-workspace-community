@@ -1,0 +1,94 @@
+# User guide — AI Workspace Community
+
+[Installation](INSTALLATION.md) · [Protocol](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/PROTOCOL.md) · [Catalogue](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/CATALOGUE.md)
+
+## 1. What it is
+
+AI Workspace Community is an adaptive coordination methodology packaged as a skills-only plugin. It receives a goal and organizes work using actual available capabilities. Use it for training, research, travel, documentation, planning, software development and systems administration. It is not a new AI model, unrestricted desktop controller or permanent execution engine.
+
+The coordinator is the main point of contact. Roles may be logical specializations within Chat or independent agents when an authorized runtime supports verified execution. A role name does not prove a separate agent exists. Skills define reusable procedures; plugins bundle capabilities; apps or MCP provide tools under their own permissions. The plugin installs no servers and grants no permissions.
+
+## 2. Architecture and workflow
+
+```text
+Authorized goal
+  -> preflight (sources, scope, permissions, capabilities)
+  -> adaptive Basic / Advanced selection
+  -> coordination of roles and tasks
+  -> execution with actual available tools
+  -> validation, learning or recovery
+  -> receipt, checkpoint and next step
+```
+
+Basic uses Chat and existing authorized capabilities. Advanced adds runtimes, repositories, profiles and tools only when justified and validated for the target. There is no universal mode granting all actions.
+
+Native First prefers native capabilities; Minimum Development means configure before developing.
+
+| Stage | Expected result |
+|---|---|
+| Self-Discovery | Needs, actual inventory, dependencies and acceptance |
+| Self-Configuration | Roles, tools, inputs, outputs and owners |
+| Self-Creation | Reuse first; create a candidate only for a justified gap |
+| Self-Learning | Versioned and validated rule or procedure |
+| Self-Recovery | Diagnosis, reconciliation and authorized reversible repair |
+| Validation | Applicable positive, negative and failure evidence |
+
+Learning updates governed rules and procedures. It does not retrain models, provide universal memory or authorize self-modification of security policy.
+
+## 3. Start a project
+
+1. Select the plugin in an authorized chat. Define the goal and deliverable rather than each specialist.
+2. State essential constraints: sources, scope, permissions, budget and forbidden actions. Identify the governing guide and state for existing projects. Do not grant unrelated or protected project access by default.
+3. Review AIWS-BOOTSTRAP/1: project, goal, verified sources, mode, roles, tools, permissions, limits and next action.
+4. READY permits continuation only within existing authorization; sensitive changes or costs still need appropriate approval. HOLD calls for a specific missing prerequisite or permitted alternative.
+5. Review outcomes and evidence; retain a compact checkpoint in the authorized project.
+
+Example prompt:
+
+> Start this project with AI Workspace. Goal: organize documentation for a fictional team. Deliverable: structure, naming convention and review plan. Use synthetic data, do not modify real files, and reuse existing capabilities. Validate the output and record where to continue.
+
+## 4. Practical examples
+
+**Training:** “Organize two 60-minute workshops for 24 fictional attendees, two rooms of capacity 12 and two instructors. Check capacity, coverage and overlaps. Then reduce one room to 8 seats and revise the plan. Do not book anything.” Expected: planning, verification and constraint recovery without persistent agents.
+
+**Software:** “Analyze an authorized software project. Propose the smallest sufficient team and acceptance criteria; verify actual tools, branch and revision before editing. Do not install services or merge.” Expected: plan and, only when authorized and verified, an advanced execution route. Codex is not mandatory if Chat is sufficient.
+
+**New capability:** “Check whether an existing skill can review an editorial procedure. If a necessary gap exists, prepare a local candidate with positive and negative tests and rollback.” Expected: NO_CHANGE when reuse suffices, otherwise AIWS-CAPABILITY/1 with CANDIDATE/VALIDATED/HOLD and actual evidence.
+
+**Recovery:** “A task has a claim but no verified terminal receipt. Audit continuity without relaunching it.” Expected: HOLD, redispatch=false and the specific read-only reconciliation needed. A verified terminal with matching lineage and hash implies NO_WORK, not a new dispatch.
+
+These are synthetic suggested workflows, not completed tests in another account.
+
+## 5. Advanced mode and agents
+
+Read the [Advanced preflight](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/ADVANCED.md) and [optional adapter guide](../../optional/advanced/README.md). Verify environment identity, executor/version, exact origin and revision, dedicated profile, permissions, allowed tools, limits and rollback. Use your own private operational records and checkpoints, never the public distribution repository.
+
+The optional auditor profile must be registered and tested in the target runtime before claiming independent execution. A profile or working directory is not a sandbox. Git adapters have synthetic tests; the Community review adapter's live run is disabled and the Scheduler is not validated. Do not bypass these guards. There is no automatic tool installation or 24/7 guarantee.
+
+## 6. Receipts and states
+
+- AIWS-BOOTSTRAP/1: READY (preflight only), HOLD (missing prerequisite), EXCLUDED (out of scope).
+- AIWS-CAPABILITY/1: need, version, resources, permissions, tests and rollback; CANDIDATE, VALIDATED or HOLD. NO_CHANGE if creation is unnecessary.
+- AIWS-CONTINUITY/1: HOLD, NO_WORK or ELIGIBLE recommendation; redispatch=false. ELIGIBLE is not dispatch authorization.
+
+Keep stable job identity, exact evidence and next authorized action. Do not publish real receipts in public repositories.
+
+## 7. Security, limits and troubleshooting
+
+| Situation | Action |
+|---|---|
+| Plugin missing | Check account, plan, interface, permissions and install route. No public listing yet. |
+| Bundled references unreadable | HOLD_DOCUMENTATION; inspect installed package. |
+| Codex, Work or app unavailable | Use Basic if sufficient; otherwise HOLD that action. |
+| Independent agents required | Verify a real runtime and permissions; never simulate separate agents. |
+| Interrupted job | Reconcile receipts; never repeat a terminal job or redispatch an uncertain claim. |
+| Advanced configuration error | Keep host, origin, version and profile guards; fix the cause and revalidate. |
+| New conversation | Recover the authorized guide and checkpoint; do not assume automatic rotation. |
+
+Keep secrets, unnecessary real names, private paths, credentials and customer records out of public examples. Instructions do not replace technical access controls. Report ordinary bugs with version, host surface, synthetic reproduction and observed result, without private data. For vulnerabilities see [SECURITY.md](../../SECURITY.md): a verified private reporting channel remains pending.
+
+## 8. Status and validation
+
+Source 0.1.0 is a preview. Static checks and 14 synthetic local tests are recorded in [VALIDATION.md](../../VALIDATION.md). Another account, live Advanced execution and official directory publication remain pending. These checks are not an independent security audit.
+
+Architecture sources: [bootstrap skill](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/SKILL.md), [continuity audit](../../plugins/ai-workspace-community/skills/aiws-continuity-audit/SKILL.md). Host documentation: [OpenAI — Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).

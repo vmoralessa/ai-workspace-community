@@ -1,0 +1,94 @@
+# Manual de usuario — AI Workspace Community
+
+[Instalación](INSTALACION.md) · [Protocolo](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/PROTOCOL.md) · [Catálogo](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/CATALOGUE.md)
+
+## 1. Qué es y para qué sirve
+
+AI Workspace Community es una metodología de coordinación adaptativa empaquetada como complemento de habilidades. Recibe un objetivo y organiza el trabajo según las capacidades reales del entorno. Sirve para formación, investigación, viajes, documentación, planificación, programación y administración de sistemas. No proporciona un modelo propio ni acceso ilimitado al equipo o a servicios.
+
+El coordinador es el interlocutor principal. Los roles pueden ser especializaciones lógicas dentro de Chat o agentes ejecutados independientemente cuando un runtime autorizado lo permita. Un nombre de rol no prueba que exista otro agente. Una skill define un procedimiento reutilizable; un plugin agrupa capacidades; una app o MCP permite utilizar herramientas según los permisos concedidos. El complemento no instala servidores ni concede permisos.
+
+## 2. Arquitectura y flujo de trabajo
+
+```text
+Objetivo autorizado
+  -> preflight (fuentes, alcance, permisos, capacidades)
+  -> selección adaptativa Basic / Advanced
+  -> coordinación de roles y tareas
+  -> ejecución con herramientas reales disponibles
+  -> verificación, aprendizaje o recuperación
+  -> recibo, checkpoint y siguiente paso
+```
+
+Basic utiliza Chat y las capacidades autorizadas ya disponibles. Advanced añade runtimes, repositorios, perfiles y herramientas solo si aportan valor y han superado un gate específico. No hay un modo global que habilite todas las acciones.
+
+Los principios son Native First (preferir capacidades nativas) y Minimum Development (configurar antes de desarrollar). El ciclo de capacidades incluye:
+
+| Etapa | Resultado esperado |
+|---|---|
+| Self-Discovery | Necesidades, inventario efectivo, dependencias y aceptación |
+| Self-Configuration | Roles, herramientas, entradas, salidas y responsables |
+| Self-Creation | Reutilizar; crear un candidato solo ante carencia justificada |
+| Self-Learning | Regla o procedimiento versionado y comprobado |
+| Self-Recovery | Diagnóstico, reconciliación y reparación reversible autorizada |
+| Validación | Evidencia positiva, negativa y de fallo cuando corresponda |
+
+El aprendizaje modifica reglas o procedimientos autorizados; no reentrena modelos, no concede memoria universal ni permite modificar políticas de seguridad por sí solo.
+
+## 3. Cómo iniciar un proyecto
+
+1. Selecciona el complemento en un chat autorizado. Define el objetivo y el entregable, no hace falta definir cada especialista.
+2. Indica restricciones esenciales: fuentes, ámbito, permisos, presupuesto y acciones prohibidas. Para proyectos existentes, identifica su guía y estado. No autorices acceso a proyectos protegidos o ajenos por omisión.
+3. Revisa AIWS-BOOTSTRAP/1: proyecto, objetivo, fuentes verificadas, modo, roles, herramientas, permisos, límites y siguiente acción.
+4. Si el preflight es READY, permite avanzar en las acciones ya autorizadas. Para cambios sensibles o costes, aprueba expresamente lo necesario. Si hay HOLD, resuelve solo el requisito faltante o usa una alternativa permitida.
+5. Comprueba resultados y evidencia, y conserva un checkpoint breve en el ámbito del proyecto.
+
+Ejemplo de prompt:
+
+> Inicia este proyecto con AI Workspace. Objetivo: organizar la documentación de un equipo ficticio. Entregable: estructura, convención de nombres y plan de revisión. Usa datos sintéticos, no modifiques archivos reales y reutiliza las capacidades existentes. Valida el resultado y registra dónde continuar.
+
+## 4. Ejemplos prácticos
+
+**Formación:** “Organiza dos talleres de 60 minutos para 24 asistentes ficticios, dos aulas de 12 plazas y dos formadores. Comprueba aforos, cobertura y solapamientos. Después reduce el aforo de un aula a 8 y adapta el plan. No hagas reservas”. Se espera planificación, verificación y recuperación por cambio de restricciones, sin necesidad de crear agentes persistentes.
+
+**Desarrollo:** “Analiza un proyecto de software autorizado. Propón el equipo mínimo y los criterios de aceptación; comprueba las herramientas reales, rama y revisión antes de editar. No instales servicios ni hagas merge”. Se espera un plan y, solo si está autorizado y verificado, una ruta de ejecución avanzada. No se fuerza Codex si basta Chat.
+
+**Nueva capacidad:** “Detecta si existe una habilidad adecuada para revisar un procedimiento editorial. Si no existe y es necesario, prepara un candidato de ámbito local, con pruebas positivas y negativas y rollback”. Se espera NO_CHANGE si basta lo existente, o AIWS-CAPABILITY/1 con estado CANDIDATE/VALIDATED/HOLD y evidencia real.
+
+**Recuperación:** “Una tarea tiene claim, pero no hay recibo terminal verificado. Audita su continuidad sin relanzarla”. Debe devolver HOLD y redispatch=false, indicando la comprobación de solo lectura necesaria. Un terminal verificado con linaje y hash correctos implica NO_WORK, no un nuevo despacho.
+
+Los ejemplos son casos sintéticos de uso recomendado; no constituyen pruebas realizadas en una segunda cuenta.
+
+## 5. Modo avanzado y agentes
+
+Lee el [preflight avanzado](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/ADVANCED.md) y el [manual de adaptadores opcionales](../../optional/advanced/README.md). Verifica identidad del entorno, ejecutor y versión, origen y revisión exactos, perfil dedicado, permisos, herramientas, límites y rollback. Mantén los datos y checkpoints operativos en un espacio privado propio; no en el repositorio de distribución.
+
+El perfil opcional de auditor debe registrarse y probarse en el runtime destino antes de declarar que se ejecuta independientemente. No presupongas aislamiento por perfil o directorio de trabajo. Los adaptadores Git tienen pruebas sintéticas; la ejecución real del adaptador de revisión Community está deshabilitada y el Scheduler no está validado. No elimines sus bloqueos para ejecutar una prueba. No hay instalación automática de herramientas ni garantía 24/7.
+
+## 6. Recibos y estados
+
+- AIWS-BOOTSTRAP/1: READY (solo preflight), HOLD (falta requisito) o EXCLUDED (fuera de alcance).
+- AIWS-CAPABILITY/1: necesidad, versión, recursos, permisos, pruebas y rollback; CANDIDATE, VALIDATED o HOLD. NO_CHANGE si no es necesario crear.
+- AIWS-CONTINUITY/1: HOLD, NO_WORK o ELIGIBLE como recomendación; redispatch=false. ELIGIBLE no equivale a autorización de despacho.
+
+Conserva la identidad del encargo, evidencia exacta y siguiente acción. No publiques recibos reales en repositorios públicos.
+
+## 7. Seguridad, límites y problemas frecuentes
+
+| Situación | Acción |
+|---|---|
+| El complemento no aparece | Comprueba cuenta, plan, interfaz, permisos y ruta de instalación. No existe aún ficha pública. |
+| No se leen las referencias incluidas | HOLD_DOCUMENTATION; revisa el paquete instalado. |
+| Falta Codex, Work o una app | Usa Basic si cubre la necesidad; de lo contrario HOLD para esa acción. |
+| Se necesitan agentes independientes | Verifica un runtime real y sus permisos; si no está disponible, no simules agentes. |
+| Un trabajo quedó interrumpido | Consulta recibos; no repitas una tarea terminal ni redispares un claim incierto. |
+| Error de configuración avanzada | No debilites controles de host, origen, versión o perfil; corrige la causa y revalida. |
+| Cambio de chat | Recupera guía y checkpoint autorizado; no presupongas rotación automática. |
+
+No incluyas secretos, nombres reales innecesarios, rutas privadas, credenciales ni datos de clientes en ejemplos públicos. Las instrucciones no sustituyen controles técnicos de acceso. Para comunicar un error, aporta versión, superficie, caso sintético reproducible y resultado observado, sin datos privados. Para vulnerabilidades, consulta [SECURITY.md](../../SECURITY.md): el canal privado verificado aún está pendiente.
+
+## 8. Estado y validación
+
+El código fuente 0.1.0 es preliminar. Las comprobaciones estáticas y 14 pruebas sintéticas locales están registradas en [VALIDATION.md](../../VALIDATION.md); la instalación en otra cuenta, la ejecución avanzada real y la publicación oficial permanecen pendientes. No confundas estas pruebas con una auditoría de seguridad independiente.
+
+Fuentes de la arquitectura: [skill de entrada](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/SKILL.md), [skill de continuidad](../../plugins/ai-workspace-community/skills/aiws-continuity-audit/SKILL.md). Documentación del host: [OpenAI — Complementos](https://help.openai.com/es-es/articles/20001256-plugins-in-chatgpt).
