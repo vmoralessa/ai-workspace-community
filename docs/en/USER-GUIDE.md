@@ -89,6 +89,6 @@ Keep secrets, unnecessary real names, private paths, credentials and customer re
 
 ## 8. Status and validation
 
-Source 0.1.1 is a preview. Static checks and 14 synthetic local tests are recorded in [VALIDATION.md](../../VALIDATION.md). Another account, live Advanced execution and official directory publication remain pending. These checks are not an independent security audit.
+Source 0.1.2 is a preview. Static checks and 14 synthetic local tests are recorded in [VALIDATION.md](../../VALIDATION.md). Another account, live Advanced execution and official directory publication remain pending. These checks are not an independent security audit.
 
 Architecture sources: [bootstrap skill](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/SKILL.md), [continuity audit](../../plugins/ai-workspace-community/skills/aiws-continuity-audit/SKILL.md). Host documentation: [OpenAI — Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).

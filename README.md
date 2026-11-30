@@ -1,8 +1,8 @@
 # AI Workspace Community
 
-**0.1.1 - Source preview / Versión preliminar del código fuente**
+**0.1.2 - Source preview / Versión preliminar del código fuente**
 
-[Start here / Empieza aquí](START-HERE.md) | [Download plugin ZIP / Descargar complemento](downloads/ai-workspace-community-0.1.1.zip) | [SHA-256](downloads/ai-workspace-community-0.1.1.zip.sha256)
+[Start here / Empieza aquí](START-HERE.md) | [Download plugin ZIP / Descargar complemento](downloads/ai-workspace-community-0.1.2.zip) | [SHA-256](downloads/ai-workspace-community-0.1.2.zip.sha256)
 
 A native-first methodology and skills-only plugin that helps coordinate technical and nontechnical projects. Start with a goal; the coordinator discovers available capabilities, selects roles, plans work, validates outcomes and reconciles failures. The portable package bundles its own protocol and catalogue, without a required developer account, local computer, private repository or new service.
 

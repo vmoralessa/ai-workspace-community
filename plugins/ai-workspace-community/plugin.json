@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-workspace-community",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Adaptive, native-first coordination for authorized technical and nontechnical projects.",
   "extensions": {
     "com.openai": {
@@ -27,11 +27,11 @@
         ]
       },
       "publication": {
-        "release_notes": "Source preview 0.1.1: native onboarding using the existing bootstrap skill, repo marketplace and a verified standalone ZIP. No new services or live Advanced dispatch.",
+        "release_notes": "Source preview 0.1.2: fix translated listing field names for native package import. No changes to skills, permissions or Advanced execution.",
         "translations": {
           "es": {
-            "shortDescription": "Coordinación de proyectos",
-            "longDescription": "Coordina proyectos técnicos y no técnicos autorizados, descubre y reutiliza capacidades, configura roles, valida resultados y reconcilia tareas inciertas. El modo avanzado requiere comprobaciones y permisos propios."
+            "subtitle": "Coordinación de proyectos",
+            "description": "Coordina proyectos técnicos y no técnicos autorizados, descubre y reutiliza capacidades, configura roles, valida resultados y reconcilia tareas inciertas. El modo avanzado requiere comprobaciones y permisos propios."
           }
         }
       },
