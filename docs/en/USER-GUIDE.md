@@ -1,5 +1,7 @@
 # User guide — AI Workspace Community
 
+See [features and architecture](../../FEATURES.md) and [current readiness](../../READINESS.md) before choosing Basic or Advanced.
+
 [Installation](INSTALLATION.md) · [Protocol](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/PROTOCOL.md) · [Catalogue](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/CATALOGUE.md)
 
 ## 1. What it is

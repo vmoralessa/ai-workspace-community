@@ -39,3 +39,7 @@ Stable release is not accepted. The private vulnerability-reporting channel and 
 ## Resumen en español
 
 Basic queda aceptado como versión preliminar de alcance acotado: instalación privada y descubrimiento de skills comprobados, coordinación lógica comunicada desde otro chat de la misma cuenta. Las pruebas locales acreditan continuidad, recuperación de recibos, interrupciones y restricciones nativas en casos ficticios. No equivalen a certificación de seguridad ni a ejecución avanzada productiva. La delegación real, otra cuenta, la configuración inicial automática y las condiciones de publicación siguen pendientes. Se conserva el ZIP probado sin cambios.
+
+## Development candidate
+
+Version 0.1.3 exists on fix/v0.1.3-block-continuity (observed afc953694b29a5316c57b76f4c06e0ebee4397e8). It is not integrated into main or published. The 0.1.2 preview remains the distribution and private-import baseline. Reconcile this documentation-only main update before reviewing the candidate; do not promote by version number alone. No candidate validation or import is claimed here.

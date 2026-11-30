@@ -1,5 +1,7 @@
 # Manual de usuario — AI Workspace Community
 
+Consulta las [características y arquitectura](../../FEATURES.md) y el [estado vigente](../../READINESS.md) antes de elegir Basic o Advanced.
+
 [Instalación](INSTALACION.md) · [Protocolo](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/PROTOCOL.md) · [Catálogo](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/CATALOGUE.md)
 
 ## 1. Qué es y para qué sirve
