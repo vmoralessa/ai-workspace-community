@@ -4,9 +4,9 @@
 
 **Open-source adaptive project coordination | Coordinación adaptativa de proyectos**
 
-Free Apache-2.0 source preview **0.1.2**. A portable skills-only plugin for compatible ChatGPT and Codex environments. It helps one coordinator discover capabilities, organize a team, choose tools, validate outcomes and recover uncertain jobs. It is not a new AI model, hosted service or autonomous execution platform.
+Free Apache-2.0 source preview **0.1.3**. A portable skills-only plugin for compatible ChatGPT and Codex environments. It helps one coordinator discover capabilities, organize a team, choose tools, validate outcomes and recover uncertain jobs. It is not a new AI model, hosted service or autonomous execution platform.
 
-**[Download ZIP](downloads/ai-workspace-community-0.1.2.zip) · [SHA-256](downloads/ai-workspace-community-0.1.2.zip.sha256) · [Start here / Empieza aquí](START-HERE.md) · [Current status](READINESS.md)**
+**[Download ZIP](downloads/ai-workspace-community-0.1.3.zip) · [SHA-256](downloads/ai-workspace-community-0.1.3.zip.sha256) · [Start here / Empieza aquí](START-HERE.md) · [Current status](READINESS.md)**
 
 ## What it does / Características
 
@@ -60,3 +60,7 @@ See [READINESS.md](READINESS.md) for precise evidence and limits.
 Community is a self-contained public distribution. It never requires the maintainer's personal infrastructure or private repositories. Keep consumer data and receipts in authorized consumer storage; do not use this repository as a job registry. Use only a single selected coordination plugin per task. Read-only instructions are not a technical sandbox.
 
 Free under [Apache License 2.0](LICENSE). No project-operated backend, telemetry or paid purchase flow. Host usage and eligibility are governed by the selected provider. Source publication does not constitute OpenAI directory approval or an official OpenAI product.
+
+## 0.1.3 — Block continuity / Continuidad de bloques
+
+One functional gate, bounded repairs, checkpoint recovery and no artificial pauses. The nine-file source ZIP and private plugin readback match the published source; effective loading and behavioral validation of this patch in a fresh conversation remain pending. Prior 0.1.2 runtime evidence is historical and bounded. No new permission, service, live Advanced execution or approved directory listing. See [CHANGELOG](CHANGELOG.md) and [VALIDATION](VALIDATION.md).
