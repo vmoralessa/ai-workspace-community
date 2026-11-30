@@ -20,3 +20,9 @@ Run in another eligible account using synthetic inputs and own authorized resour
 ## 0.1.1 - distribution update
 
 The standalone ZIP, native marketplace path and onboarding manifest are statically checked against the exact bundled source. The two skills remain the only skills in the package. Basic setup is scoped to an explicit goal; SETUP_PENDING is expected if the goal is absent. New target checks: actual native setup invocation, effective loading of bundled references, Basic without external setup, and an unavailable Advanced capability resulting in HOLD rather than an invented dispatch. The unchanged Advanced adapters retain the prior 14 local synthetic tests; no rerun is claimed. No second-account or live onboarding PASS is asserted.
+
+## 0.1.1 - distribution verification
+
+- PASS: exact public source revision 8edb03046d31631e81441e9c3345961241033fc2 fetched into a fresh temporary checkout. ZIP SHA-256 f5d8168279391c6a0b568e741053a4d396756ebec577c6d5bd548265737145fb matched. All 9 entries matched their bundled source byte-for-byte; archive integrity, two skills, license, manifest and onboarding reference verified. No executable adapters included.
+- PASS: Codex CLI 0.171.0-alpha.13.2 accepted the repo's local marketplace in an isolated temporary configuration; marketplace list confirmed aiws-community. This is native source registration only. No plugin install, model turn, account sign-in or global configuration was performed. Temporary configuration and checkout removed on exit.
+- PENDING: actual plugin installation and onboarding from an independent eligible account, effective skill loading, synthetic Basic acceptance and target-specific Advanced gates. Public directory review remains pending. The 14 earlier synthetic adapter tests were not repeated.
