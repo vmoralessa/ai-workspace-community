@@ -46,5 +46,11 @@ Before any future live review approval: independently verify disjoint consumer s
 
 Use the current provider documentation for supported permissions and sandbox enforcement: https://learn.chatgpt.com/docs/permissions . If enforcement is unavailable, leave the action on HOLD. These are gates, not claims that target controls have already passed. The disabled live run guard remains unchanged.
 
+## Native permission profile integration gate
+
+The disabled review adapter currently uses the legacy --sandbox read-only argument. Per the current [native permissions documentation](https://learn.chatgpt.com/docs/permissions), this overrides named default_permissions rather than composing with it. The adapter must not be enabled on the assumption that adding a named profile alone enforces narrower reads.
+
+A temporary App Server test verified a native named profile with no legacy override, effective config/read, permissionProfile/list, activePermissionProfile in thread/start, and bounded sandboxed command/exec positive and negative file probes. No model turn or live adapter dispatch occurred. See [VALIDATION.md](../../VALIDATION.md). Before a future integration, select the approved named profile, verify its effective provenance and permissions in the target runtime, keep unneeded tools disabled, and test actual end-to-end provider execution, including child permission inheritance if delegation is required. Do not use the out-of-sandbox thread/shellCommand API as evidence of sandbox enforcement. If these conditions cannot be verified, HOLD. No mandatory new adapter or production enablement is implied by this probe.
+
 ## Exclusions
 No historical queue, experimental SQLite scheduler, device-specific scripts, real receipts, logs, credentials or private project references. No new daemon or orchestrator.
