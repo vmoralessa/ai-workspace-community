@@ -1,10 +1,10 @@
 # Technical readiness / Estado técnico
 
-**2026-11-30 | Basic: bounded preview accepted. Advanced live dispatch: HOLD. Stable release and directory submission: HOLD.**
+**2026-11-30 | Current source and private plugin: 0.1.3 preview. Basic runtime evidence: bounded 0.1.2 baseline. Fresh 0.1.3 behavior: PENDING. Advanced live dispatch, stable release and directory submission: HOLD.**
 
-Consolidated technical decision for the existing 0.1.2 source preview, not a new binary release, independent security audit or OpenAI approval. Evidence baseline: 3d8db3e42e87053f669b68ab10f7654129dbb24c. Fixed preview tag: fcdf6683cc5ae0a3fc6f94710aadd77a5e9e12aa. Unchanged nine-file ZIP SHA-256: 85de45806a9203bb3e6566eea9ddb3d16b90bd5811c6c692d3370acfafd13b7c.
+Historical technical evidence baseline for the 0.1.2 source preview, not a new binary release, independent security audit or OpenAI approval. Evidence baseline: 3d8db3e42e87053f669b68ab10f7654129dbb24c. Fixed preview tag: fcdf6683cc5ae0a3fc6f94710aadd77a5e9e12aa. Unchanged nine-file ZIP SHA-256: 85de45806a9203bb3e6566eea9ddb3d16b90bd5811c6c692d3370acfafd13b7c.
 
-## Effective capability matrix
+## Historical runtime evidence matrix (0.1.2)
 
 | Capability | Decision and scope |
 |---|---|
@@ -25,7 +25,7 @@ Sources: [Validation](VALIDATION.md), [security](SECURITY.md), [Advanced adapter
 
 ## Distribution decision
 
-The existing [Basic preview ZIP](downloads/ai-workspace-community-0.1.2.zip) is the smallest sufficient portable distribution for eligible hosts. No new code, mandatory service, API purchase, connector or global setup is required to start a Basic planning exercise. Use the existing [quick start](START-HERE.md). Do not advertise independent agents, universal availability, technical isolation in Chat or production Advanced dispatch. The frozen bundled Advanced reference describes the conservative original release-time gate; subsequent source-only tests do not remove its safety restrictions. Use this matrix and the current source-kit manual for later evidence. No new version is needed solely for these documentation corrections.
+The current [Basic preview ZIP](downloads/ai-workspace-community-0.1.3.zip) is the smallest sufficient portable distribution for eligible hosts. No new code, mandatory service, API purchase, connector or global setup is required to start a Basic planning exercise. Use the existing [quick start](START-HERE.md). Do not advertise independent agents, universal availability, technical isolation in Chat or production Advanced dispatch. The frozen bundled Advanced reference describes the conservative original release-time gate; subsequent source-only tests do not remove its safety restrictions. Use this matrix and the current source-kit manual for later evidence. No new version is needed solely for these documentation corrections.
 
 Stable release is not accepted. The private vulnerability-reporting channel and maintainer notification arrangements must be verified; target-account and onboarding limits remain explicit. Directory submission additionally requires acceptable verified publisher identity, final privacy/terms, contacts, listing assets and portal checks. See [publication preparation](PUBLICATION.md). Distribution is free under Apache-2.0; this is not a legal attestation or trademark clearance.
 
@@ -38,11 +38,7 @@ Stable release is not accepted. The private vulnerability-reporting channel and 
 
 ## Resumen en español
 
-Basic queda aceptado como versión preliminar de alcance acotado: instalación privada y descubrimiento de skills comprobados, coordinación lógica comunicada desde otro chat de la misma cuenta. Las pruebas locales acreditan continuidad, recuperación de recibos, interrupciones y restricciones nativas en casos ficticios. No equivalen a certificación de seguridad ni a ejecución avanzada productiva. La delegación real, otra cuenta, la configuración inicial automática y las condiciones de publicación siguen pendientes. Se conserva el ZIP probado sin cambios.
-
-## Development candidate
-
-Version 0.1.3 exists on fix/v0.1.3-block-continuity (observed afc953694b29a5316c57b76f4c06e0ebee4397e8). It is not integrated into main or published. The 0.1.2 preview remains the distribution and private-import baseline. Reconcile this documentation-only main update before reviewing the candidate; do not promote by version number alone. No candidate validation or import is claimed here.
+Basic queda aceptado como versión preliminar de alcance acotado: instalación privada y descubrimiento de skills comprobados, coordinación lógica comunicada desde otro chat de la misma cuenta. Las pruebas locales acreditan continuidad, recuperación de recibos, interrupciones y restricciones nativas en casos ficticios. No equivalen a certificación de seguridad ni a ejecución avanzada productiva. La delegación real, otra cuenta, la configuración inicial automática y las condiciones de publicación siguen pendientes. Se conserva el ZIP histórico 0.1.2; el ZIP vigente 0.1.3 tiene integridad y publicación privada verificadas, no todavía comportamiento funcional en una conversación nueva.
 
 ## Current 0.1.3 preview — distribution update
 
