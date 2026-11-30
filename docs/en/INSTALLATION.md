@@ -32,7 +32,7 @@ Where the feature and permissions are available, an eligible owner or administra
 
 ### Personal account or no direct upload option
 
-If Plugin Creator is available, select it in the directory and supply the sanitized package or source files to create a private copy. Request preservation of the two skills, protocol, references and isolation rules without extra apps or servers. Inspect the resulting files and verify actual registration or installation. Private import of 0.1.2 was verified in one account; other-account compatibility is unverified. Attaching a ZIP is not itself installation, and import availability varies. See [current technical readiness](../../READINESS.md).
+If Plugin Creator is available, select it in the directory and supply the sanitized package or source files to create a private copy. Request preservation of the two skills, protocol, references and isolation rules without extra apps or servers. Inspect the resulting files and verify actual registration or installation. Private import of 0.1.2 and the private update to 0.1.3 with exact nine-file readback were verified in one account; fresh-conversation functional loading of 0.1.3 and other-account compatibility remain pending. Attaching a ZIP is not itself installation, and import availability varies. See [current technical readiness](../../READINESS.md).
 
 If no compatible route is available, evaluate the methodology by reading its protocol and guide in an authorized chat. This is not plugin installation and does not establish native skill loading. Do not expand permissions merely to force setup.
 
