@@ -1,10 +1,10 @@
 # Start here / Empieza aquí
 
-**AI Workspace Community 0.1.2 - source preview.** No approved public plugin-directory listing yet. [Current technical readiness / Estado técnico actual](READINESS.md). Basic is accepted only in the bounded preview scope; Advanced live dispatch remains disabled.
+**AI Workspace Community 0.1.3 - source preview.** No approved public plugin-directory listing yet. [Current technical readiness / Estado técnico actual](READINESS.md). Basic is accepted only in the bounded preview scope; Advanced live dispatch remains disabled.
 
 ## Español
 
-1. **Descarga el complemento:** [ZIP 0.1.2](downloads/ai-workspace-community-0.1.2.zip). En GitHub, utiliza Download raw file si aparece la vista del archivo. [SHA-256](downloads/ai-workspace-community-0.1.2.zip.sha256). No necesitas Python ni extraer el ZIP si el host admite su subida.
+1. **Descarga el complemento:** [ZIP 0.1.3](downloads/ai-workspace-community-0.1.3.zip). En GitHub, utiliza Download raw file si aparece la vista del archivo. [SHA-256](downloads/ai-workspace-community-0.1.3.zip.sha256). No necesitas Python ni extraer el ZIP si el host admite su subida.
 2. **Instálalo mediante una vía compatible con tu cuenta.** Si tienes permisos de subida en ChatGPT, usa Admin > Plugins > Add > Upload plugin. Si no, solicita a Plugin Creator una copia privada fiel del paquete, solo si esa función está disponible. ChatGPT Desktop/Codex puede usar el catálogo nativo incluido. Consulta [instalación](docs/es/INSTALACION.md). Adjuntar un ZIP no equivale a instalarlo.
 3. **Ejecuta la configuración inicial nativa**, cuando el host la ofrezca, o selecciona expresamente AI Workspace Community y escribe:
 
@@ -14,7 +14,7 @@ Basic no requiere un repositorio propio, PC local ni Codex. Advanced es opcional
 
 ## English
 
-1. Download the [0.1.2 plugin ZIP](downloads/ai-workspace-community-0.1.2.zip) and [SHA-256](downloads/ai-workspace-community-0.1.2.zip.sha256). No Python or extraction is needed for a host that supports ZIP upload.
+1. Download the [0.1.3 plugin ZIP](downloads/ai-workspace-community-0.1.3.zip) and [SHA-256](downloads/ai-workspace-community-0.1.3.zip.sha256). No Python or extraction is needed for a host that supports ZIP upload.
 2. Install through an eligible route: workspace ZIP upload, private creation with Plugin Creator if available, or the bundled Desktop/Codex repo marketplace. See [installation](docs/en/INSTALLATION.md).
 3. Run native setup if offered, or explicitly select AI Workspace Community and ask:
 
@@ -23,3 +23,5 @@ Basic no requiere un repositorio propio, PC local ni Codex. Advanced es opcional
 Setup uses the existing bootstrap skill. Basic needs no personal repository or local executor. Advanced requires its own gates; live review dispatch is still disabled. Native onboarding and another-account testing remain pending.
 
 Sources: [OpenAI plugin packaging and onboarding](https://developers.openai.com/plugins/build/plugins), [ChatGPT plugin installation](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). These are documented host routes, not evidence that all accounts support them.
+
+**0.1.3:** bounded functional blocks and recovery; verify actual loading of the updated skill in a new conversation. Earlier runtime tests apply to 0.1.2, not automatically to this patch. / Verifica la carga real de la nueva skill; las pruebas anteriores no se extrapolan.
