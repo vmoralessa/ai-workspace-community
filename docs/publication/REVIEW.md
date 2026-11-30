@@ -10,8 +10,8 @@
 - Description: use the existing manifest's supported description. Native-first coordination for authorized technical and nontechnical projects; Basic uses logical roles and available tools; Advanced requires a separately verified runtime. Do not advertise permanent autonomy or guaranteed independent agents.
 - Release notes for an initial directory submission: portable adaptive bootstrap and continuity audit, bilingual resources, explicit project scope, native source installation and evidence-based capability selection. The target model execution and native setup checks remain subject to the validation record.
 - Languages: English base and Spanish translation in the canonical manifest.
-- Proposed commerce: no publisher payment or purchase flow, pending maintainer confirmation.
-- Availability and verified developer identity: pending publisher decision.
+- Approved distribution: free; no publisher payment or purchasing flow. Exact portal commerce declaration remains to be verified.
+- Availability: international where supported, subject to eligibility and applicable requirements; exact targeting and verified developer identity remain pending.
 
 ## Reproducible review scenarios
 

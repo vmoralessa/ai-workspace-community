@@ -18,7 +18,7 @@ These are package observations and design constraints, not a claim that the main
 
 The publisher must confirm the actual legal identity and a usable privacy contact; whether the only maintainer-side user contact is GitHub support; purposes and categories of information received through reports, notices or correspondence; any additional analytics, mailing list, hosting or processors; access and sharing; retention and deletion arrangements; applicable rights, jurisdiction and lawful basis where required; and the process for requests. Do not assume that deletion can remove copies held by GitHub, OpenAI or other third parties. If additional processing is introduced, update this assessment.
 
-Proposed minimal arrangement, pending confirmation: no separate telemetry or user database operated by Community; no soliciting project data for support; only sanitized, voluntary issue reports and an approved private security channel. No assertion about a retention duration, deletion guarantee or legal compliance until confirmed.
+Approved distribution model (2026-11-30): no separate Community-operated backend, telemetry or user database; no additional contracted services; community support through GitHub with no guaranteed response time. Support should solicit only sanitized, voluntary issue reports, not project data. The private vulnerability channel, actual identity/contact, any other existing processing, retention and deletion arrangements still require confirmation. No assertion about a retention duration, deletion guarantee or legal compliance is made.
 
 ## Reference policies
 

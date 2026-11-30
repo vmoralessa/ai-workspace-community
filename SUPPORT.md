@@ -11,7 +11,7 @@ The repository's Issues feature is enabled. Use its Issues tab for non-sensitive
 - Whether Basic or Advanced is involved, and any relevant sanitized error code.
 - Whether the issue is about installation, discovery, execution or recovery.
 
-Do not upload account details, credentials, personal information, internal project names, local paths, private repositories, screenshots with identifying data, or actual receipts. Public issue content is visible to others. Do not use issues as a private support inbox. No response-time or support-service commitment has been established for this preview.
+Do not upload account details, credentials, personal information, internal project names, local paths, private repositories, screenshots with identifying data, or actual receipts. Public issue content is visible to others. Do not use issues as a private support inbox. The approved support model is free community support through GitHub, with no guaranteed response time or SLA.
 
 ## Security reports
 

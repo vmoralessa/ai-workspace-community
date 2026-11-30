@@ -21,11 +21,17 @@ Prepare all four public listing destinations, as required by the submission prep
 
 A private vulnerability-reporting channel is still to be enabled or verified in repository settings, with maintainer notification arrangements. See [SECURITY.md](SECURITY.md). Do not use public issues for sensitive reports.
 
+## Approved distribution model (2026-11-30)
+
+Free, Apache-2.0 source distribution; no project-operated backend, telemetry, user database, paid purchasing flow or additional contracted services. Community support via GitHub without a response-time commitment. Intended international availability, subject to provider eligibility and applicable publication requirements. No country code list or final commerce/legal declaration is asserted until portal fields and publisher identity are confirmed.
+
+These decisions narrow the remaining legal review. The publisher's legal identity, a workable privacy contact, actual support-report retention/deletion practices and private vulnerability-reporting settings still require confirmation. Draft policies remain drafts; do not treat them as final attestations.
+
 ## Remaining publisher and release gates
 
-- Actual square listing and composer icon assets. No icon yet.
+- Candidate [listing and composer icon](docs/publication/assets/icon.png) prepared: square PNG, 256 x 256 pixels, 23,352 bytes, SHA-256 163a49f921e3f2ed4870bfd422f1ef7b7d6c134356a0d4d69f62695ffed63ad0. Reuse for both sizes; final visual approval and inclusion in the submission archive remain pending.
 - Verified individual or business identity in the submitting OpenAI Platform organization, with Apps Management write access. Verify how the selected name will appear publicly. Do not export account-generated author metadata or promise anonymity.
-- Confirm countries/regions, no-payment proposal, support and privacy/terms facts; publish approved final pages, then verify access and fill the manifest fields. No policy attestation is made by this source.
+- Confirm exact country targeting, portal commerce fields and remaining privacy/terms facts; publish approved final pages, then verify access and fill the manifest fields. No policy attestation is made by this source.
 - Package final reviewed metadata and run applicable target and portal validations, including required scans and legal attestations by the authorized publisher.
 - Public submission and publication following approval are separate actions. Neither has occurred.
 
