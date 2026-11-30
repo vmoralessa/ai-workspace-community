@@ -100,3 +100,19 @@ Architecture sources: [bootstrap skill](../../plugins/ai-workspace-community/ski
 Define a functional gate and finite limits. Continue eligible steps within the same turn where possible; progress messages are not artificial pauses. If an operation fails, diagnose from new evidence, make at most two authorized reversible repairs per gate (the second only with a demonstrated new cause), preserve the count across handovers. Unknown effects remain HOLD; verified terminal means NO_WORK. On interruption, use the latest authorized checkpoint and resume the first eligible unfinished dependency. Basic can use a compact Chat receipt. The source and private publication are verified; fresh-conversation behavior remains pending. Earlier 0.1.2 tests are historical.
 
 **Additional validation:** 0.1.3 directed recovery fixture: 9 assertions PASS in bounded scope (process/filesystem and policy), without independent AI agents. Isolated fresh single-plugin activation remains pending. See [readiness](../../READINESS.md), [validation](../../VALIDATION.md) and [shared maintenance](../../MAINTENANCE.md).
+
+## 9. Run a complete project
+
+Define the goal in one sentence, then provide deliverable, authorized sources, permitted effects, prohibitions and acceptance criteria. For a report, require identifiable sources, supported conclusions and discrepancy review. The coordinator selects the smallest team and Basic or Advanced per action. A plan is not actual execution.
+
+Group compatible steps into a block: objective, gate, owner, revision where applicable, dependencies, limits and next action. Check real results and avoid repeating valid tests. If a change needs new permission, separate that action; do not stop independent authorized work.
+
+## 10. Continue after interruption
+
+Keep a checkpoint in your authorized space. Include ID, goal/gate, revision and owner where applicable, permission, last result, effects, claims/terminals, repairs consumed, state and next action. Teaching example: block DOC-001, A verified terminal, B uncertain claim, 1 repair consumed, next action read B receipt; HOLD for B. Do not reuse this as actual evidence.
+
+In a new chat select the plugin and provide the authorized checkpoint. Ask to reconcile it with current destination state before continuing. NO_WORK avoids repeating A; B remains HOLD while uncertain. Automatic chat rotation is not guaranteed.
+
+## 11. Learn by doing
+
+[Use cases and prompts](USE-CASES.md) · [Diagrams](ARCHITECTURE.md) · [Advanced configuration](ADVANCED.md) · [FAQ](FAQ.md) · [Full index](../README.md).

@@ -100,3 +100,19 @@ Fuentes de la arquitectura: [skill de entrada](../../plugins/ai-workspace-commun
 Define un gate funcional y límites finitos. Continúa los pasos elegibles en el turno actual cuando sea posible; un mensaje de progreso no es una pausa artificial. Ante un fallo, diagnostica con evidencia nueva y realiza como máximo dos reparaciones reversibles autorizadas por gate (la segunda solo con una causa nueva demostrada); conserva el contador al relevar. Efecto incierto: HOLD; terminal verificada: NO_WORK. Tras un corte recupera el checkpoint autorizado vigente y reanuda la primera dependencia elegible pendiente. En Basic basta un recibo compacto en Chat si no hay almacenamiento autorizado. Fuente y publicación privada verificadas; falta comprobar carga y comportamiento en una nueva conversación. Las pruebas 0.1.2 son históricas.
 
 **Validación adicional:** recuperación dirigida 0.1.3: 9 comprobaciones PASS en fixture acotado (procesos/archivos y reglas), sin agentes IA independientes. Sigue pendiente la activación aislada en un nuevo chat. Consulta [estado](../../READINESS.md), [validación](../../VALIDATION.md) y [mantenimiento común](../../MAINTENANCE.md).
+
+## 9. Cómo dirigir un proyecto completo
+
+Define el objetivo en una frase y añade entregable, fuentes autorizadas, efectos permitidos, prohibiciones y criterios de aceptación. Por ejemplo, para un informe: fuentes identificables, conclusiones justificadas y revisión de discrepancias. El coordinador debe seleccionar el equipo mínimo y decidir Basic o Advanced por acción. Una respuesta de planificación no equivale a una ejecución real.
+
+Durante el trabajo, agrupa pasos compatibles en un bloque: objetivo, gate, responsable, revisión si aplica, dependencias, límites y siguiente acción. Comprueba resultados reales y evita repetir pruebas válidas. Si un cambio requiere permisos nuevos, separa ese paso; no paralices las tareas independientes ya permitidas.
+
+## 10. Cómo continuar tras una interrupción
+
+Conserva un checkpoint en tu espacio autorizado. Incluye ID, objetivo/gate, revisión y propietario cuando proceda, permisos, último resultado, efectos, claims/terminales, reparaciones consumidas, estado y siguiente acción. Ejemplo didáctico: bloque DOC-001, A terminal verificada, B claim incierto, 1 reparación consumida, siguiente acción leer recibo B; estado HOLD para B. No copies este ejemplo como evidencia real.
+
+En un nuevo chat selecciona el complemento y aporta el checkpoint autorizado. Pide reconciliarlo con el destino actual antes de continuar. NO_WORK evita repetir A; B permanece HOLD mientras sea incierta. No se garantiza rotación automática de chats.
+
+## 11. Aprende practicando
+
+[Casos de uso y prompts](CASOS-DE-USO.md) · [Diagramas](ARQUITECTURA.md) · [Configuración Advanced](AVANZADO.md) · [FAQ](FAQ.md) · [Índice completo](../README.md).

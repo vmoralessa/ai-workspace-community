@@ -10,3 +10,5 @@ Candidate brand asset for AI Workspace Community. The square icon is an original
 - Suggested palette: deep blue, medium blue, cyan and pale blue. No optional brand color has been set in the manifest.
 
 This asset is not yet embedded in the verified 0.1.2 archive. Include it in a separate submission candidate after approval; inspect final packaging and verify both icon references. Do not copy account-generated publisher metadata.
+
+Use the existing candidate icon in the repository documentation; no new logo, trademark claim or submission approval is implied. Public-facing language should distinguish a portable coordination methodology from a hosted execution engine. Suggested repository About description: Open-source adaptive AI project coordination for ChatGPT and Codex. Capability discovery, governed execution, learning and recovery. Basic & Advanced preview. Suggested homepage: https://github.com/vmoralessa/ai-workspace-community#readme . Suggested topics: ai-agents, chatgpt, codex, agent-orchestration, agent-skills, project-management, automation, open-source, productivity, devops. These are proposed metadata, not confirmation they have been applied.
