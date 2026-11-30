@@ -4,6 +4,8 @@ Choose your language / Elige tu idioma.
 
 | Purpose / Finalidad | English | Español |
 |---|---|---|
+| Product presentation | [English](../README.md) | [Español](es/README.md) |
+| End-to-end project | [Full walkthrough](en/END-TO-END.md) | [Caso integral](es/CASO-INTEGRAL.md) |
 | Introduction and workflow | [User guide](en/USER-GUIDE.md) | [Manual](es/MANUAL.md) |
 | Installation and verification | [Installation](en/INSTALLATION.md) | [Instalación](es/INSTALACION.md) |
 | Practical scenarios and prompts | [Use cases](en/USE-CASES.md) | [Casos de uso](es/CASOS-DE-USO.md) |

@@ -2,6 +2,8 @@
 
 Fictional practice scenarios, not completed tests. Explicitly select the plugin in an authorized project. Replace synthetic inputs only after defining scope and permissions.
 
+**Featured walkthrough:** [end-to-end training platform](END-TO-END.md), including the five capabilities, skill creation and evolution, coordination, failure recovery and continuity.
+
 ## 1. Training and events
 
 **Prompt**

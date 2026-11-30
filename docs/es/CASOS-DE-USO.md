@@ -2,6 +2,8 @@
 
 Escenarios ficticios para practicar, no pruebas realizadas. Selecciona expresamente el complemento en un proyecto autorizado. Sustituye datos ficticios solo cuando hayas delimitado permisos y fuentes.
 
+**Caso recomendado:** [plataforma formativa de principio a fin](CASO-INTEGRAL.md), con las cinco capacidades, creación y evolución de skills, coordinación, fallos y continuidad.
+
 ## 1. Formación y eventos
 
 **Prompt**
