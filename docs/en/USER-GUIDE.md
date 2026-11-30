@@ -94,3 +94,7 @@ Keep secrets, unnecessary real names, private paths, credentials and customer re
 Source 0.1.2 is a preview. Static checks and 14 synthetic local tests are recorded in [VALIDATION.md](../../VALIDATION.md). Another account, live Advanced execution and official directory publication remain pending. These checks are not an independent security audit.
 
 Architecture sources: [bootstrap skill](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/SKILL.md), [continuity audit](../../plugins/ai-workspace-community/skills/aiws-continuity-audit/SKILL.md). Host documentation: [OpenAI — Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).
+
+## 0.1.3 — Execution blocks and interruption recovery
+
+Define a functional gate and finite limits. Continue eligible steps within the same turn where possible; progress messages are not artificial pauses. If an operation fails, diagnose from new evidence, make at most two authorized reversible repairs per gate (the second only with a demonstrated new cause), preserve the count across handovers. Unknown effects remain HOLD; verified terminal means NO_WORK. On interruption, use the latest authorized checkpoint and resume the first eligible unfinished dependency. Basic can use a compact Chat receipt. The source and private publication are verified; fresh-conversation behavior remains pending. Earlier 0.1.2 tests are historical.
