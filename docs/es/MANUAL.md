@@ -94,3 +94,7 @@ No incluyas secretos, nombres reales innecesarios, rutas privadas, credenciales 
 El código fuente 0.1.2 es preliminar. Las comprobaciones estáticas y 14 pruebas sintéticas locales están registradas en [VALIDATION.md](../../VALIDATION.md); la instalación en otra cuenta, la ejecución avanzada real y la publicación oficial permanecen pendientes. No confundas estas pruebas con una auditoría de seguridad independiente.
 
 Fuentes de la arquitectura: [skill de entrada](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/SKILL.md), [skill de continuidad](../../plugins/ai-workspace-community/skills/aiws-continuity-audit/SKILL.md). Documentación del host: [OpenAI — Complementos](https://help.openai.com/es-es/articles/20001256-plugins-in-chatgpt).
+
+## 0.1.3 — Bloques funcionales y recuperación de interrupciones
+
+Define un gate funcional y límites finitos. Continúa los pasos elegibles en el turno actual cuando sea posible; un mensaje de progreso no es una pausa artificial. Ante un fallo, diagnostica con evidencia nueva y realiza como máximo dos reparaciones reversibles autorizadas por gate (la segunda solo con una causa nueva demostrada); conserva el contador al relevar. Efecto incierto: HOLD; terminal verificada: NO_WORK. Tras un corte recupera el checkpoint autorizado vigente y reanuda la primera dependencia elegible pendiente. En Basic basta un recibo compacto en Chat si no hay almacenamiento autorizado. Fuente y publicación privada verificadas; falta comprobar carga y comportamiento en una nueva conversación. Las pruebas 0.1.2 son históricas.
