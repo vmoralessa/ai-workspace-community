@@ -1,5 +1,11 @@
 # Changelog / Historial de versiones
 
+## Documentation maintenance — 2026-11-30 (no package version change)
+
+- Shared-core source and mandatory cross-distribution maintenance/release gates documented in MAINTENANCE.md; current roadmap added.
+- Directed 0.1.3 recovery fixture recorded in VALIDATION.md (9 assertions, bounded scope). Isolated fresh activation and live Advanced remain pending.
+- Existing 0.1.3 package bytes and previous evidence unchanged.
+
 ## 0.1.3 — source preview (2026-11-30)
 
 - Functional blocks and consolidated acceptance gates; continue eligible steps without artificial pauses.

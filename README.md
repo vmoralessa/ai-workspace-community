@@ -63,4 +63,6 @@ Free under [Apache License 2.0](LICENSE). No project-operated backend, telemetry
 
 ## 0.1.3 — Block continuity / Continuidad de bloques
 
-One functional gate, bounded repairs, checkpoint recovery and no artificial pauses. The nine-file source ZIP and private plugin readback match the published source; effective loading and behavioral validation of this patch in a fresh conversation remain pending. Prior 0.1.2 runtime evidence is historical and bounded. No new permission, service, live Advanced execution or approved directory listing. See [CHANGELOG](CHANGELOG.md) and [VALIDATION](VALIDATION.md).
+One functional gate, bounded repairs, checkpoint recovery and no artificial pauses. The nine-file source ZIP and private plugin readback match the published source; a new directed process/checkpoint recovery fixture passed in bounded scope; isolated fresh single-plugin loading and behavior remain pending. Prior 0.1.2 runtime evidence is historical and bounded. No new permission, service, live Advanced execution or approved directory listing. See [CHANGELOG](CHANGELOG.md) and [VALIDATION](VALIDATION.md).
+
+Shared-core maintenance, compatibility and coordinated releases: [MAINTENANCE.md](MAINTENANCE.md). Current gates and future work: [ROADMAP.md](ROADMAP.md).

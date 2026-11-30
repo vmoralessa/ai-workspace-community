@@ -1,6 +1,6 @@
 # Technical readiness / Estado técnico
 
-**2026-11-30 | Current source and private plugin: 0.1.3 preview. Basic runtime evidence: bounded 0.1.2 baseline. Fresh 0.1.3 behavior: PENDING. Advanced live dispatch, stable release and directory submission: HOLD.**
+**2026-11-30 | Current source and private plugin: 0.1.3 preview. Basic runtime evidence: bounded 0.1.2 baseline. 0.1.3 directed recovery fixture: PASS bounded; isolated fresh invocation: PENDING. Advanced live dispatch, stable release and directory submission: HOLD.**
 
 Historical technical evidence baseline for the 0.1.2 source preview, not a new binary release, independent security audit or OpenAI approval. Evidence baseline: 3d8db3e42e87053f669b68ab10f7654129dbb24c. Fixed preview tag: fcdf6683cc5ae0a3fc6f94710aadd77a5e9e12aa. Unchanged nine-file ZIP SHA-256: 85de45806a9203bb3e6566eea9ddb3d16b90bd5811c6c692d3370acfafd13b7c.
 
@@ -42,4 +42,6 @@ Basic queda aceptado como versión preliminar de alcance acotado: instalación p
 
 ## Current 0.1.3 preview — distribution update
 
-The 0.1.2 technical matrix above is a historical, bounded runtime evidence baseline; its outstanding gates remain. Version 0.1.3 changes only the two skills, protocol and manifest, adds the verified [ZIP](downloads/ai-workspace-community-0.1.3.zip) and [checksum](downloads/ai-workspace-community-0.1.3.zip.sha256), and clarifies block continuity. Private publication readback matched all nine source files. A fresh-conversation load and functional behavior test is still required. Basic preview is not a production or independent-account validation; live Advanced dispatch, automatic chat rotation and directory approval are still unverified or HOLD. No new executor or permission is introduced.
+The 0.1.2 technical matrix above is a historical, bounded runtime evidence baseline; its outstanding gates remain. Version 0.1.3 changes only the two skills, protocol and manifest, adds the verified [ZIP](downloads/ai-workspace-community-0.1.3.zip) and [checksum](downloads/ai-workspace-community-0.1.3.zip.sha256), and clarifies block continuity. Private publication readback matched all nine source files. A new directed process/checkpoint fixture passed 9/9 assertions (five process/filesystem, four policy). Both Community skills were readable in the coordinating chat; isolated fresh single-plugin load and behavior still require verification. Basic preview is not a production or independent-account validation; live Advanced dispatch, automatic chat rotation and directory approval are still unverified or HOLD. No new executor or permission is introduced.
+
+Shared-core contract alignment is documented in [MAINTENANCE.md](MAINTENANCE.md); runtime equivalence is not established by contract comparison. [Roadmap](ROADMAP.md) · [Validation](VALIDATION.md).
