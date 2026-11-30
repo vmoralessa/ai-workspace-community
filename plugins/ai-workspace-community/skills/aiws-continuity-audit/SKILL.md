@@ -12,3 +12,7 @@ Review only supplied or independently verified evidence: repo/ref/base, job ID, 
 - No claim or terminal: ELIGIBLE only if current authorization, dependency, preflight and exact revision are independently verified; otherwise HOLD.
 
 Return protocol AIWS-CONTINUITY/1, job ID, decision (HOLD, NO_WORK, or ELIGIBLE), redispatch=false, evidence and next read-only check. ELIGIBLE is a recommendation, not permission to dispatch. Never change files, issue write actions, publish, activate a successor or change credentials as part of this audit. Actual changes are separate, explicitly scoped and governed by the coordinator. Keep the checkpoint compact.
+
+## Bounded block recovery — 0.1.3
+
+A conversation interruption does not establish process failure. Reconcile the latest authorized checkpoint and only relevant job records. A verified terminal means NO_WORK for that job; identify the next eligible dependency without dispatching it. Carry forward repairs consumed: maximum two per acceptance gate, second only with demonstrated new cause; do not reset on handover. Unknown dispatch/effect remains HOLD. Identify concrete evidence delta or missing read-only check, not duplicate diagnostics. Keep the existing AIWS-CONTINUITY/1 decisions and redispatch=false. This audit remains read-only and cannot activate a successor or expand permissions.
