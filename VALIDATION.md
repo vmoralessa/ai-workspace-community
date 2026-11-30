@@ -1,4 +1,8 @@
-# Candidate validation plan / Plan de validación
+# Validation / Validación
+
+Current source preview: 0.1.3. Package integrity and private publication are verified; fresh-conversation behavior remains pending. See [READINESS.md](READINESS.md) for the authoritative current status. Historical 0.1.2 runtime evidence is retained below.
+
+## Candidate acceptance plan / Plan de aceptación
 
 These are target-host acceptance cases, not claimed executed tests.
 
