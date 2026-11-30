@@ -22,6 +22,8 @@ Technical reference / Referencia técnica:
 - [Bootstrap skill](plugins/ai-workspace-community/skills/aiws-project-bootstrap/SKILL.md) and [continuity audit](plugins/ai-workspace-community/skills/aiws-continuity-audit/SKILL.md).
 - [Security](SECURITY.md), [validation](VALIDATION.md), [publication status](PUBLICATION.md).
 
+[Support / Soporte](SUPPORT.md) | [Publication preparation / Preparación](PUBLICATION.md)
+
 ## Modes / Modalidades
 
 | | Basic | Advanced |

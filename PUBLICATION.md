@@ -1,13 +1,34 @@
 # Publication preparation / Preparación de publicación
 
-**Source preview. Not ready for plugin-directory submission.**
+**Source preview 0.1.2. Not ready for plugin-directory submission.**
 
-- Intended title: AI Workspace Community. Category: Productivity. Package 0.1.2 is skills-only with two skills, the existing bootstrap registered as optional native onboarding, a repo marketplace and standalone ZIP; no new MCP server, `.app.json`, app binding or required local executor.
-- Review prompts and draft release notes are included in the manifest. No MCP-specific cases, recording or reviewer credentials are required for a skills-only package under the currently documented submission workflow.
-- Publisher: choose an eligible verified individual or business identity. The public developer name may follow that verified identity; do not assume a package alias conceals it. Choose the public GitHub owner/namespace with the same privacy goal. A pseudonymous name does not guarantee anonymity.
-- Recommended listing URLs are missing: public project page, support, privacy policy and terms. Current official submission documentation distinguishes skills-only packages (all four URLs are not required for skills-only metadata validation) from MCP review (all four required). Confirm the exact portal requirements before submission. Do not fabricate URLs. Establish actual support and privacy/data handling, retention and deletion practices; confirm terms and license. No service backend is shipped. Host and user-authorized integrations may process data according to their own terms and permissions. Do not promise zero collection by third parties.
-- Listing icon and composer icon still needed, and optional branding choices. Confirm countries/regions and commerce declaration (the current candidate has no payment workflow; confirm publisher policy). The maintainer has authorized Apache-2.0 source distribution. No plugin-directory policy or legal attestation is asserted.
-- Validate clean source in another account; establish Advanced gates where relevant. Audit files and metadata; create a new repository from the allowlisted files, not a fork, clone with history, or change of private repository visibility. Verify Git author/committer identities and public profile before publishing. Do not embed private evidence, original commit references or device/session IDs. Apache-2.0 source distribution has been authorized by the maintainer; see the repository LICENSE. This does not imply a separate third-party rights audit or approval by the plugin directory.
-- Official references: https://developers.openai.com/plugins/deploy/submission ; https://developers.openai.com/plugins/build/plugins ; https://developers.openai.com/plugins/plugin-guidelines ; https://help.openai.com/en/articles/20001256-plugins-in-chatgpt ; https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+## Prepared and verified
 
-GitHub source distribution and plugin-directory submission are separate. No plugin-directory submission or public installation listing is claimed.
+- Portable skills-only package, category Productivity, English and Spanish listing metadata, starter prompts, two skills and bundled references. No new MCP server, app binding or required local executor.
+- Private account import of 0.1.2 accepted; native local Codex installation and exact installed skill discovery verified. See [VALIDATION.md](VALIDATION.md) for bounded results and unresolved runtime checks. Independent-account compatibility, authenticated Advanced model/agent execution and native automatic onboarding are not verified.
+- [Reviewer guide and eight proposed scenarios](docs/publication/REVIEW.md) prepared. Skills-only guidance does not require MCP-specific cases, recording or reviewer credentials; the public general submission page lists five positive and three negative cases, so the proposed scenarios remain available for portal checks. They are not claimed as executed.
+
+## Listing URLs
+
+Prepare all four public listing destinations, as required by the submission preparation guidance. Do not equate optional portable schema fields with submission readiness.
+
+| Destination | Current state |
+|---|---|
+| Website | Repository home identifies the project and source preview; verified publisher identity and independent public page access still to be confirmed. |
+| Support | [SUPPORT.md](SUPPORT.md) prepared. Repository Issues is enabled, but anonymous/public reporter access and maintainer notification arrangements need confirmation. No SLA. |
+| Privacy | [Draft](docs/publication/PRIVACY-DRAFT.md) only; publisher identity, contact and actual processing decisions pending. Not an operative policy URL. |
+| Terms | [Draft](docs/publication/TERMS-DRAFT.md) only; proposed terms, pricing, publisher and territory decisions pending. Not operative terms. |
+
+A private vulnerability-reporting channel is still to be enabled or verified in repository settings, with maintainer notification arrangements. See [SECURITY.md](SECURITY.md). Do not use public issues for sensitive reports.
+
+## Remaining publisher and release gates
+
+- Actual square listing and composer icon assets. No icon yet.
+- Verified individual or business identity in the submitting OpenAI Platform organization, with Apps Management write access. Verify how the selected name will appear publicly. Do not export account-generated author metadata or promise anonymity.
+- Confirm countries/regions, no-payment proposal, support and privacy/terms facts; publish approved final pages, then verify access and fill the manifest fields. No policy attestation is made by this source.
+- Package final reviewed metadata and run applicable target and portal validations, including required scans and legal attestations by the authorized publisher.
+- Public submission and publication following approval are separate actions. Neither has occurred.
+
+Apache-2.0 source distribution is authorized. This is not a separate third-party rights audit or approval by the plugin directory. Use the existing public source, never private account-exported manifests, consumer receipts or internal histories.
+
+References: [OpenAI submission](https://developers.openai.com/plugins/deploy/submission), [OpenAI packaging](https://developers.openai.com/plugins/build/plugins), [GitHub private vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/configuring-private-vulnerability-reporting-for-a-repository).
