@@ -38,7 +38,7 @@ Technical reference / Referencia técnica:
 | Local host and automation | Not required | Target-specific authorization and tests |
 | Persistent execution | Not guaranteed | Not guaranteed |
 
-The optional Windows review adapter has live dispatch disabled. The optional scheduler and target Windows execution are not yet validated for Community. Neither is installed by the plugin.
+The optional Windows review adapter has live dispatch disabled. The optional scheduler passed a bounded Windows one-shot recovery of a synthetic terminal receipt. Live target Windows model dispatch is not validated. Neither adapter is installed by the plugin.
 
 ## Quick start / Inicio rápido
 
@@ -50,6 +50,6 @@ The optional Windows review adapter has live dispatch disabled. The optional sch
 
 ## Status / Estado
 
-Static package checks and 14 synthetic local tests (Git fixtures and mocked policy guards) passed for this source candidate. Another account, native model execution and scheduling remain to be tested. See [VALIDATION.md](VALIDATION.md). No guarantee of automatic chat rotation, uninterrupted 24/7 execution, independent agents in all accounts or universal tool access. No private operational history is distributed.
+Static package checks and 14 synthetic local tests (Git fixtures and mocked policy guards) passed for this source candidate. A bounded local-model continuity audit and Windows scheduled terminal-receipt recovery also passed. Independent-agent delegation, authenticated native provider execution and another-account compatibility remain unverified. See [VALIDATION.md](VALIDATION.md). No guarantee of automatic chat rotation, uninterrupted 24/7 execution, independent agents in all accounts or universal tool access. No private operational history is distributed.
 
 Licensed under [Apache License 2.0](LICENSE). Source publication on GitHub does not constitute OpenAI directory approval or an official OpenAI product.
