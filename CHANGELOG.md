@@ -48,3 +48,6 @@ The public directory submission is on HOLD pending verified publisher identity, 
 ## Español
 
 Versión preliminar gratuita y de código abierto. La importación privada y el descubrimiento de las dos skills en Codex están verificados. No se garantiza ejecución permanente, agentes independientes ni compatibilidad con todas las cuentas. Consulta [inicio rápido](START-HERE.md), [validación](VALIDATION.md), [soporte](SUPPORT.md) y [estado de publicación](PUBLICATION.md). El directorio oficial y la ejecución avanzada siguen pendientes.
+
+## 0.3.0 candidate — scheduled recovery (not published)
+Explicit pinned-source fallback for reduced-capability runs; no new permissions or native availability claim. [Design](docs/SCHEDULED-EXECUTION.md).

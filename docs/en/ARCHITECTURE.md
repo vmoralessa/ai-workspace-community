@@ -64,3 +64,6 @@ At most two repairs per gate, second only with demonstrated new cause. Preserve 
 | Consumer storage | Job identity, claim, exact revision, evidence, checkpoint and rollback |
 
 The public distribution repository is never the consumer's operational registry. See [technical status](../../READINESS.md), [protocol](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/PROTOCOL.md) and [maintenance](../../MAINTENANCE.md).
+
+## Scheduled execution
+[Documentary recovery and diagrams](../SCHEDULED-EXECUTION.md). Native availability is unresolved; explicit pinned-source authorization is required.

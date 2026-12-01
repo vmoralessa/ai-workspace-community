@@ -64,3 +64,6 @@ Máximo dos reparaciones por gate; segunda solo con nueva causa demostrada. Cons
 | Almacenamiento del consumidor | ID de encargo, claim, revisión exacta, evidencia, checkpoint y rollback |
 
 El repositorio público de distribución nunca es el registro operativo del consumidor. Consulta [estado técnico](../../READINESS.md), [protocolo](../../plugins/ai-workspace-community/skills/aiws-project-bootstrap/references/PROTOCOL.md) y [mantenimiento](../../MAINTENANCE.md).
+
+## Ejecución programada
+[Recuperación documental y diagramas](../SCHEDULED-EXECUTION.md). La disponibilidad nativa no está acreditada; el fallback requiere autorización y fuente exacta.

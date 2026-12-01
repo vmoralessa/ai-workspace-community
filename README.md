@@ -97,3 +97,6 @@ Community is not a new AI model, hosted execution engine or security boundary. I
 [Readiness](READINESS.md) · [Evidence](VALIDATION.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Shared maintenance](MAINTENANCE.md) · [Publication status](PUBLICATION.md) · [Security](SECURITY.md) · [Support](SUPPORT.md) · [License](LICENSE)
 
 No project-operated backend, telemetry or paid purchase flow. Host usage and eligibility are governed by the selected provider. This is not an official OpenAI product.
+
+## Scheduled execution
+[Documentary recovery and diagrams](docs/SCHEDULED-EXECUTION.md). Bounded fallback validated; native availability unresolved.

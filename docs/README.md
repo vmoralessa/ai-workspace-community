@@ -16,3 +16,5 @@ Choose your language / Elige tu idioma.
 [Quick start / Inicio rápido](../START-HERE.md) · [Current readiness / Estado](../READINESS.md) · [Evidence / Evidencias](../VALIDATION.md) · [Roadmap](../ROADMAP.md) · [Contributing / Colaboración](../CONTRIBUTING.md).
 
 Version 0.1.3 is a source preview, not an approved public-directory listing. Examples teach expected behavior; they are not test receipts. Advanced live review remains disabled. / Los ejemplos enseñan el comportamiento esperado; no son pruebas ejecutadas. El estado técnico prevalece sobre los ejemplos.
+
+[Scheduled execution / Ejecución programada](SCHEDULED-EXECUTION.md).
