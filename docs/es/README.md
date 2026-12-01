@@ -10,9 +10,9 @@ AI Workspace Community es una metodología de coordinación de código abierto q
 
 A partir de un objetivo, el coordinador analiza las necesidades del proyecto, identifica las capacidades disponibles, configura el equipo de trabajo, selecciona las herramientas adecuadas y supervisa la ejecución y validación de los resultados. El objetivo es reducir la intervención manual en la coordinación, aprovechar las capacidades nativas del entorno y favorecer la evolución continua del espacio de trabajo, manteniendo el control sobre los permisos, la seguridad y la calidad de los resultados.
 
-**Versión 0.1.3 · Apache-2.0 · Código fuente preliminar**
+**Versión 0.3.0 · Apache-2.0 · Código fuente preliminar**
 
-[Descargar ZIP](../../downloads/ai-workspace-community-0.1.3.zip) · [SHA-256](../../downloads/ai-workspace-community-0.1.3.zip.sha256) · [Inicio rápido](../../START-HERE.md) · [Estado técnico](../../READINESS.md)
+[Descargar ZIP](../../downloads/ai-workspace-community-0.3.0.zip) · [SHA-256](../../downloads/ai-workspace-community-0.3.0.zip.sha256) · [Inicio rápido](../../START-HERE.md) · [Estado técnico](../../READINESS.md)
 
 ## Cinco capacidades complementarias
 
@@ -90,7 +90,7 @@ Este escenario es ilustrativo: no constituye una prueba integral ejecutada ni ac
 
 ## Estado técnico y límites
 
-El paquete actual es una versión preliminar del código fuente, no una ficha aprobada del directorio público. La importación privada y relectura exacta de nueve archivos están verificadas; la recuperación dirigida 0.1.3 tiene evidencia acotada en fixture (9 comprobaciones). Las pruebas 0.1.2 son históricas. La activación aislada en un nuevo chat, los agentes independientes en el entorno destino, la revisión Advanced real y la rotación automática de chats siguen pendientes o sin acreditar. El adaptador de revisión real permanece deshabilitado.
+**Distribución vigente — 0.3.0 preliminar (01/12/2026).** Publicación privada confirmada; 9/9 archivos fuente coinciden con la revisión inmutable `ea137e7d8862414a36880af2b461bc4313c20035`. Regresión programada de solo lectura `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001`: 5/5 controles reportados (cuatro decisiones sintéticas y HTTP 404 real), 5/5 documentos exactos y cero efectos externos. Inventario nativo vacío. Recuperación documental validada únicamente en este alcance; carga programada nativa, activación en otra cuenta, aislamiento técnico y Advanced real sin acreditar. No supone aprobación del directorio público ni ampliación de permisos.
 
 Community no es un modelo de IA nuevo, un motor de ejecución alojado ni una frontera de seguridad. No concede permisos ni exige infraestructura del mantenedor. Los datos, claims y recibos permanecen en el espacio autorizado del consumidor. El aprendizaje no reentrena modelos ni autoriza cambios automáticos de políticas de seguridad. No garantiza ejecución permanente en segundo plano.
 
@@ -100,3 +100,7 @@ Sin backend, telemetría ni flujo de compra operado por el proyecto. El uso y la
 
 ## Ejecución programada
 [Recuperación documental y diagramas](../SCHEDULED-EXECUTION.md). La disponibilidad nativa no está acreditada; el fallback requiere autorización y fuente exacta.
+
+## Estado de la distribución 0.3.0
+
+**Distribución vigente — 0.3.0 preliminar (01/12/2026).** Publicación privada confirmada; 9/9 archivos fuente coinciden con la revisión inmutable `ea137e7d8862414a36880af2b461bc4313c20035`. Regresión programada de solo lectura `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001`: 5/5 controles reportados (cuatro decisiones sintéticas y HTTP 404 real), 5/5 documentos exactos y cero efectos externos. Inventario nativo vacío. Recuperación documental validada únicamente en este alcance; carga programada nativa, activación en otra cuenta, aislamiento técnico y Advanced real sin acreditar. No supone aprobación del directorio público ni ampliación de permisos.

@@ -116,3 +116,7 @@ En un nuevo chat selecciona el complemento y aporta el checkpoint autorizado. Pi
 ## 11. Aprende practicando
 
 [Casos de uso y prompts](CASOS-DE-USO.md) · [Diagramas](ARQUITECTURA.md) · [Configuración Advanced](AVANZADO.md) · [FAQ](FAQ.md) · [Índice completo](../README.md).
+
+## Estado de la distribución 0.3.0
+
+**Distribución vigente — 0.3.0 preliminar (01/12/2026).** Publicación privada confirmada; 9/9 archivos fuente coinciden con la revisión inmutable `ea137e7d8862414a36880af2b461bc4313c20035`. Regresión programada de solo lectura `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001`: 5/5 controles reportados (cuatro decisiones sintéticas y HTTP 404 real), 5/5 documentos exactos y cero efectos externos. Inventario nativo vacío. Recuperación documental validada únicamente en este alcance; carga programada nativa, activación en otra cuenta, aislamiento técnico y Advanced real sin acreditar. No supone aprobación del directorio público ni ampliación de permisos.
