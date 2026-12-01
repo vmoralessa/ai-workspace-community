@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-workspace-community",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Adaptive, native-first coordination for authorized technical and nontechnical projects.",
   "extensions": {
     "com.openai": {
@@ -27,7 +27,7 @@
         ]
       },
       "publication": {
-        "release_notes": "0.3.1 preview: governed native Goal acceptance and recovery; shared bounded tests passed, independent Community Advanced remains unverified. No new permissions or automatic installation.",
+        "release_notes": "0.3.2 preview: verified runtime identity and dedicated authentication preflight; prior bounded Goal gate retained. Independent Community Advanced remains unverified. No new permissions or installations.",
         "translations": {
           "es": {
             "subtitle": "Coordinación de proyectos",
