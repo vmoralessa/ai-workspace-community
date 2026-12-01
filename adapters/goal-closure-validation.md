@@ -1,0 +1,13 @@
+# Goal closure gate regression — 2026-12-01
+
+17 Node.js tests executed in an isolated synthetic fixture: 17 PASS, 0 FAIL. Native RPC and ownership mocked. No model dispatch, no network effects, no consumer changes. Includes positive reconciliation, repeated terminal NO_WORK, incomplete/altered result, wrong thread/base/owner/objective, active turn, missing permission, uncertain claim, unverified terminal, concurrent change, existing intent, failed readback, uncertain mutation, parallel attempts. The host must supply trusted independent acceptance criteria and an actual exclusive claim held throughout; the gate does not establish those itself. Native integration with a new live authorized Goal remains pending. Do not infer platform-wide autonomy. Source SHA256: goal-closure.cjs e945820c0874b4fb58138034a8ed23e0bf5c05ef4c4473aa1819d42e16e80d56; goal-closure.test.cjs a20e7f3f6dfd528a984319d70a598ba7d508c80e7ac774f7f42eb3e809cac81c.
+
+## Bounded upstream native integration — 2026-12-01
+
+A new controlled paused Goal in an isolated authorized environment returned one actual completed turn with a predetermined exact synthetic result. The identical gate automatically verified the native snapshot, performed paused → complete, re-read unchanged history, and returned PASS_RECONCILED; repeat returned NO_WORK, zero additional turns, exit 0. This is bounded upstream evidence for the shared code, not independent Community Advanced activation, budget-exhaustion recovery or multi-host fencing. No private identifiers, logs or infrastructure data included. Release and integration gates remain pending.
+
+## Real budget exhaustion — 2026-12-01
+
+PASS_NATIVE_BUDGET_BOUNDED. A new live Goal was activated with a deliberately tiny token budget of 1; runtime reported 6573 tokens and naturally transitioned to budgetLimited after one completed turn delivering the exact predetermined synthetic result. The shared gate automatically verified the persisted idle thread, objective, lineage and output, performed budgetLimited → complete, re-read the terminal state and unchanged turn history, then returned NO_WORK on a second invocation. Budget remained 1 and reported usage remained 6573; zero additional turns, exit 0, process elapsed 8.75 seconds. No manual repair or budget increase. The budget was not a strict within-turn cap in this experiment. This covers exhausted Goals whose acceptance criteria are already satisfied, not unfinished work, multi-host fencing, scheduler integration, independent Community activation or a platform-wide Chat continuity repair. Prior paused-path PASS and 17/17 simulated controls remain valid. No release or merge performed.
+
+Upstream bounded evidence only; no private identifiers or infrastructure included.
