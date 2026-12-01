@@ -1,6 +1,6 @@
 # Technical readiness / Estado técnico
 
-**2026-11-30 | Current source and private plugin: 0.1.3 preview. Basic runtime evidence: bounded 0.1.2 baseline. 0.1.3 directed recovery fixture: PASS bounded; isolated fresh invocation: PENDING. Advanced live dispatch, stable release and directory submission: HOLD.**
+**2026-12-01 | Current source and private plugin: 0.3.0 preview. Scheduled documentary recovery: PASS bounded. Native scheduled skill load: unavailable in tested runs. Other runtime gates remain unchanged.**
 
 Historical technical evidence baseline for the 0.1.2 source preview, not a new binary release, independent security audit or OpenAI approval. Evidence baseline: 3d8db3e42e87053f669b68ab10f7654129dbb24c. Fixed preview tag: fcdf6683cc5ae0a3fc6f94710aadd77a5e9e12aa. Unchanged nine-file ZIP SHA-256: 85de45806a9203bb3e6566eea9ddb3d16b90bd5811c6c692d3370acfafd13b7c.
 
@@ -47,4 +47,8 @@ The 0.1.2 technical matrix above is a historical, bounded runtime evidence basel
 Shared-core contract alignment is documented in [MAINTENANCE.md](MAINTENANCE.md); runtime equivalence is not established by contract comparison. [Roadmap](ROADMAP.md) · [Validation](VALIDATION.md).
 
 ## Scheduled execution — 2026-12-01
-Both distributions reported successful bounded scheduled documentary recovery; native skill availability remains FAIL and root cause unknown. Community 5/5 reported controls (four synthetic, one actual HTTP 404); normal 3/3 synthetic. Candidate contract only; published package unchanged until release gate. See [scheduled execution](docs/SCHEDULED-EXECUTION.md).
+Both distributions reported successful bounded scheduled documentary recovery; native skill availability remains FAIL and root cause unknown. Community 5/5 reported controls (four synthetic, one actual HTTP 404); normal 3/3 synthetic. 0.3.0 published privately and source readback verified. Scheduled regression completed. See [scheduled execution](docs/SCHEDULED-EXECUTION.md).
+
+## 0.3.0 distribution status
+
+**Current distribution — 0.3.0 source preview (2026-12-01).** Private plugin publication confirmed; 9/9 source files match the immutable release revision `ea137e7d8862414a36880af2b461bc4313c20035`. Scheduled read-only regression `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001` completed with 5/5 reported controls (four synthetic decisions and an actual HTTP 404), 5/5 exact source documents and zero external effects. Native skill inventory was empty. Pinned documentary recovery is validated only for this bounded use; native scheduled plugin availability, independent-account activation, technical isolation and live Advanced remain unverified. No public-directory approval or permission expansion.

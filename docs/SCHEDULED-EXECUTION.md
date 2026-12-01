@@ -1,8 +1,8 @@
 # Scheduled execution and documentary recovery / Ejecución programada y recuperación documental
 
-Status: candidate contract, native availability incident unresolved. Two real one-shot scheduled runs on 2026-12-01 reported empty inventories and successful exact Git source recovery. Normal reported 3/3 synthetic decisions; Community reported 4/4 synthetic decisions plus an actual missing-path HTTP 404. These are conversational task reports, not independent enforcement tests. No agents, writes or production effects in those probes.
+Status: 0.3.0 published privately; scheduled documentary recovery regression passed; native availability incident unresolved. Two real one-shot scheduled runs on 2026-12-01 reported empty inventories and successful exact Git source recovery. Normal reported 3/3 synthetic decisions; Community reported 4/4 synthetic decisions plus an actual missing-path HTTP 404. These are conversational task reports, not independent enforcement tests. No agents, writes or production effects in those probes.
 
-## Scheduled and reduced-capability execution — 0.3.0 candidate
+## Scheduled and reduced-capability execution — 0.3.0
 
 At task creation, record the authorized goal, scope, permitted effects, finite limits, checkpoint and explicit source allowlist (repository, immutable commit, exact file paths and expected Git blob IDs or independently verified SHA-256). Include the bootstrap instructions in the scheduled task itself: do not rely on the plugin being visible in a future run. An existing chat or successful interactive load does not establish scheduled availability.
 
@@ -39,7 +39,7 @@ Specify project, goal, acceptance criteria, allowed and forbidden effects, time/
 
 Resource not found or empty inventory: record the observed error, do not retry arbitrary URIs. Check task context, actual connector, exact source and permission. Source mismatch: HOLD, no alternate branch. Claim uncertainty: preserve claim. Restore prior task prompt or pinned revision only through reviewed authorized rollback; never bypass host controls. Native platform root cause remains unknown. Official context: https://help.openai.com/en/articles/10291617-tasks-in-chatgpt and https://help.openai.com/en/articles/20001066-skills-in-chatgpt .
 
-## Ejecución programada y entornos con capacidades reducidas — candidata 0.3.0
+## Ejecución programada y entornos con capacidades reducidas — 0.3.0
 
 Al crear una tarea, registra objetivo, alcance, efectos permitidos, límites finitos, checkpoint y lista explícita de fuentes autorizadas (repositorio, commit inmutable, rutas exactas e identificadores blob Git esperados o SHA-256 verificado independientemente). Incluye el procedimiento de recuperación en el propio prompt programado: no presupongas visibilidad futura del complemento. Un chat existente o carga interactiva correcta no acredita disponibilidad programada.
 
@@ -71,3 +71,11 @@ flowchart TD
 ### Configuración y diagnóstico
 
 Incluye en la tarea objetivo, alcance, criterios, efectos permitidos/prohibidos, límites, checkpoint y fuentes fijadas con identificadores. Comprueba el conector en cada ejecución. Si falta la skill, registra el error y aplica únicamente la recuperación autorizada. Si falla la fuente o falta permiso, HOLD; si hay terminal válida, NO_WORK. Prueba en una tarea única con datos ficticios, controles negativos y sin efectos externos. Compara ID y resultado terminal real. Para rollback conserva el prompt y revisión anteriores; no reactives tareas finalizadas. El estado nativo sigue sin resolver.
+
+## 0.3.0 distribution status
+
+**Current distribution — 0.3.0 source preview (2026-12-01).** Private plugin publication confirmed; 9/9 source files match the immutable release revision `ea137e7d8862414a36880af2b461bc4313c20035`. Scheduled read-only regression `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001` completed with 5/5 reported controls (four synthetic decisions and an actual HTTP 404), 5/5 exact source documents and zero external effects. Native skill inventory was empty. Pinned documentary recovery is validated only for this bounded use; native scheduled plugin availability, independent-account activation, technical isolation and live Advanced remain unverified. No public-directory approval or permission expansion.
+
+Full portable ZIP: `downloads/ai-workspace-community-0.3.0.zip`; SHA-256 `e23bf0aa4babc992098b7cbbd812cc6b8fcab38badaca7df40f10f8863a38eed`. Exact nine Git source blobs checked before packaging; ZIP CRC and local records verified; GitHub returned matching archive object `16a1c0f9f7aa04a62ddf0bad1d871225a4509432`. Binary readback through the available text-only GitHub connector is unsupported; fresh consumer import of this standalone ZIP has not been tested. Private plugin package readback 9/9 verified independently. Historical ZIPs retained. Release test evidence is a scheduler report, not independent technical enforcement.
+
+**Distribución vigente — 0.3.0 preliminar (01/12/2026).** Publicación privada confirmada; 9/9 archivos fuente coinciden con la revisión inmutable `ea137e7d8862414a36880af2b461bc4313c20035`. Regresión programada de solo lectura `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001`: 5/5 controles reportados (cuatro decisiones sintéticas y HTTP 404 real), 5/5 documentos exactos y cero efectos externos. Inventario nativo vacío. Recuperación documental validada únicamente en este alcance; carga programada nativa, activación en otra cuenta, aislamiento técnico y Advanced real sin acreditar. No supone aprobación del directorio público ni ampliación de permisos.

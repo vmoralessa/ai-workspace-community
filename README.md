@@ -10,9 +10,9 @@ AI Workspace Community is an open-source coordination methodology that brings te
 
 Starting from the desired outcome, the coordinator assesses project needs, identifies available capabilities, configures the necessary specialists, selects appropriate tools and supervises execution and validation. The aim is to reduce manual coordination, make effective use of native capabilities and improve the workspace over time while keeping permissions, security and quality under control.
 
-**Version 0.1.3 · Apache-2.0 · Source preview**
+**Version 0.3.0 · Apache-2.0 · Source preview**
 
-[Download ZIP](downloads/ai-workspace-community-0.1.3.zip) · [SHA-256](downloads/ai-workspace-community-0.1.3.zip.sha256) · [Quick start](START-HERE.md) · [Technical status](READINESS.md)
+[Download ZIP](downloads/ai-workspace-community-0.3.0.zip) · [SHA-256](downloads/ai-workspace-community-0.3.0.zip.sha256) · [Quick start](START-HERE.md) · [Technical status](READINESS.md)
 
 ## Five complementary capabilities
 
@@ -90,7 +90,7 @@ This is an illustrative scenario, not an executed end-to-end test or a claim tha
 
 ## Current readiness and boundaries
 
-The current package is a source preview, not an approved public-directory listing. Private import and exact nine-file readback are verified; 0.1.3 directed recovery has bounded fixture evidence (9 assertions). Earlier 0.1.2 tests are historical. Isolated fresh activation, independent agents in the target environment, live Advanced review and automatic chat rotation remain pending or unverified. The optional live review adapter remains disabled.
+**Current distribution — 0.3.0 source preview (2026-12-01).** Private plugin publication confirmed; 9/9 source files match the immutable release revision `ea137e7d8862414a36880af2b461bc4313c20035`. Scheduled read-only regression `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001` completed with 5/5 reported controls (four synthetic decisions and an actual HTTP 404), 5/5 exact source documents and zero external effects. Native skill inventory was empty. Pinned documentary recovery is validated only for this bounded use; native scheduled plugin availability, independent-account activation, technical isolation and live Advanced remain unverified. No public-directory approval or permission expansion.
 
 Community is not a new AI model, hosted execution engine or security boundary. It grants no permissions and requires no maintainer infrastructure. Consumer data, claims and receipts remain in authorized consumer storage. Learning does not retrain models or authorize automatic security-policy changes. No continuous background execution is guaranteed.
 
@@ -100,3 +100,7 @@ No project-operated backend, telemetry or paid purchase flow. Host usage and eli
 
 ## Scheduled execution
 [Documentary recovery and diagrams](docs/SCHEDULED-EXECUTION.md). Bounded fallback validated; native availability unresolved.
+
+## 0.3.0 distribution status
+
+**Current distribution — 0.3.0 source preview (2026-12-01).** Private plugin publication confirmed; 9/9 source files match the immutable release revision `ea137e7d8862414a36880af2b461bc4313c20035`. Scheduled read-only regression `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001` completed with 5/5 reported controls (four synthetic decisions and an actual HTTP 404), 5/5 exact source documents and zero external effects. Native skill inventory was empty. Pinned documentary recovery is validated only for this bounded use; native scheduled plugin availability, independent-account activation, technical isolation and live Advanced remain unverified. No public-directory approval or permission expansion.

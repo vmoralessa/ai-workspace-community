@@ -8,7 +8,7 @@ Basic needs a compatible account and interface for plugins or skills. No persona
 
 ## 2. Obtain the package
 
-[Download the 0.1.3 ZIP](../../downloads/ai-workspace-community-0.1.3.zip) | [SHA-256](../../downloads/ai-workspace-community-0.1.3.zip.sha256). If your host accepts ZIP uploads, no Python or extraction is required. The following source packaging steps are optional.
+[Download the 0.3.0 ZIP](../../downloads/ai-workspace-community-0.3.0.zip) | [SHA-256](../../downloads/ai-workspace-community-0.3.0.zip.sha256). If your host accepts ZIP uploads, no Python or extraction is required. The following source packaging steps are optional.
 
 On the repository home page select Code > Download ZIP. Extract into a fresh directory. The plugin is at `plugins/ai-workspace-community/`; it contains `plugin.json`, two skills and the bundled reference files for Basic. Optional adapters are outside the plugin.
 
@@ -16,8 +16,8 @@ If Python is available, package the plugin from the extracted repository root:
 
 ```sh
 cd plugins
-python -m zipfile -c ../ai-workspace-community-0.1.3.zip ai-workspace-community
-python -m zipfile -l ../ai-workspace-community-0.1.3.zip
+python -m zipfile -c ../ai-workspace-community-0.3.0.zip ai-workspace-community
+python -m zipfile -l ../ai-workspace-community-0.3.0.zip
 ```
 
 Use `python3` if that is how Python is invoked on your system. Check that the archive contains one plugin folder with its manifest, skills and references; exclude .git, local settings, receipts and user data. Review source and provenance before executing any downloaded files. Packaging is not installation.
@@ -65,3 +65,7 @@ Continue with the [user guide](USER-GUIDE.md). Target-account acceptance cases a
 For 0.1.3, the private plugin was updated and all nine source files matched readback. A fresh conversation must verify the new §3b and behavior; a stored release is not proof of effective loading. Existing directory and Advanced gates remain unchanged.
 
 After first use, see [practical cases](USE-CASES.md) and [FAQ](FAQ.md). If independent execution is needed, follow the [Advanced guide](ADVANCED.md); it is not a Basic requirement.
+
+## 0.3.0 distribution status
+
+**Current distribution — 0.3.0 source preview (2026-12-01).** Private plugin publication confirmed; 9/9 source files match the immutable release revision `ea137e7d8862414a36880af2b461bc4313c20035`. Scheduled read-only regression `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001` completed with 5/5 reported controls (four synthetic decisions and an actual HTTP 404), 5/5 exact source documents and zero external effects. Native skill inventory was empty. Pinned documentary recovery is validated only for this bounded use; native scheduled plugin availability, independent-account activation, technical isolation and live Advanced remain unverified. No public-directory approval or permission expansion.
