@@ -51,3 +51,5 @@ References: [Codex App Server](https://github.com/openai/codex/tree/main/codex-r
 See [F-3.1 review](F31-TRUST-BOUNDARY.md). Admission-only subset validated upstream in bounded fixtures; production and independent Community gates remain HOLD. F-3.2 isolated development does not lift these gates.
 
 F-3.2 bounded local-fixture Git recovery: upstream 14/14; [evidence and limits](F32-GIT-RECOVERY.md). Production integration remains HOLD.
+
+F-3.3.b/c: [native permission provenance and startup integrity](F33-TRUST-PROVENANCE.md). Bounded upstream evidence PASS; independent production authorization and runtime gates HOLD.

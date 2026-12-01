@@ -117,3 +117,5 @@ Source 0.3.2 is integrated and the verified nine-file ZIP is available: [archive
 0.4.0 candidate: [F-3.1 trust boundary](F31-TRUST-BOUNDARY.md); bounded upstream evidence only, no new runtime release.
 
 0.4.0 candidate: [F-3.2 Git recovery evidence](F32-GIT-RECOVERY.md), upstream bounded tests only.
+
+0.4.0 candidate: [F-3.3 trust and native permission evidence](F33-TRUST-PROVENANCE.md), no production promotion.

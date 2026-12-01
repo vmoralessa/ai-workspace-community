@@ -60,3 +60,5 @@ User-oriented preflight walkthrough: [English](../../docs/en/ADVANCED.md) · [Es
 F-3.1 alignment: [trust boundary](../../F31-TRUST-BOUNDARY.md). Existing helpers and disabled live guard unchanged. No new integration code distributed.
 
 F-3.2: [bounded upstream Git recovery](../../F32-GIT-RECOVERY.md). Existing helpers and disabled Advanced guard unchanged.
+
+F-3.3.b/c: [startup and permission provenance](../../F33-TRUST-PROVENANCE.md). Do not enable the disabled live route based on these upstream probes.

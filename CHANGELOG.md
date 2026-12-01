@@ -72,3 +72,6 @@ Documented upstream bounded admission/preflight evidence, exact-byte checkout re
 
 ## Unreleased — F-3.2 alignment
 Documented upstream local Git/worktree recovery tests and remaining trust gates; no package or runtime source change.
+
+## Unreleased — F-3.3.b/c documentary alignment
+Recorded upstream native synthetic permission and exact startup provenance checks; no package or source adapter changes.

@@ -167,3 +167,6 @@ The [16 planned controls](DESIGN-0.4.0.md#acceptance-matrix--planned-not-execute
 
 ## F-3.2 upstream Git fixture evidence
 [14/14 and limitations](F32-GIT-RECOVERY.md), no new Community tests.
+
+## F-3.3.b/c upstream evidence
+[Native permission and startup provenance](F33-TRUST-PROVENANCE.md): bounded fixture checks, zero model turns, no independent Community execution.
