@@ -5,3 +5,9 @@
 ## Bounded upstream native integration — 2026-12-01
 
 A new controlled paused Goal in an isolated authorized environment returned one actual completed turn with a predetermined exact synthetic result. The identical gate automatically verified the native snapshot, performed paused → complete, re-read unchanged history, and returned PASS_RECONCILED; repeat returned NO_WORK, zero additional turns, exit 0. This is bounded upstream evidence for the shared code, not independent Community Advanced activation, budget-exhaustion recovery or multi-host fencing. No private identifiers, logs or infrastructure data included. Release and integration gates remain pending.
+
+## Real budget exhaustion — 2026-12-01
+
+PASS_NATIVE_BUDGET_BOUNDED. A new live Goal was activated with a deliberately tiny token budget of 1; runtime reported 6573 tokens and naturally transitioned to budgetLimited after one completed turn delivering the exact predetermined synthetic result. The shared gate automatically verified the persisted idle thread, objective, lineage and output, performed budgetLimited → complete, re-read the terminal state and unchanged turn history, then returned NO_WORK on a second invocation. Budget remained 1 and reported usage remained 6573; zero additional turns, exit 0, process elapsed 8.75 seconds. No manual repair or budget increase. The budget was not a strict within-turn cap in this experiment. This covers exhausted Goals whose acceptance criteria are already satisfied, not unfinished work, multi-host fencing, scheduler integration, independent Community activation or a platform-wide Chat continuity repair. Prior paused-path PASS and 17/17 simulated controls remain valid. No release or merge performed.
+
+Upstream bounded evidence only; no private identifiers or infrastructure included.
