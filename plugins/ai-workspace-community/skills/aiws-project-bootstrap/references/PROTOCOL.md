@@ -1,4 +1,4 @@
-# Community protocol — 0.1.3 source preview
+# Community protocol — 0.3.0 source preview
 
 ## Principles / Principios
 Native First, Minimum Development, Self-Discovery, Self-Configuration, Self-Creation, Self-Learning, Self-Recovery and evidence-based validation. Configure before integrating; integrate before adapting; adapt before developing. A coordinator receives the outcome, selects roles and tools, supervises work and reconciles failures. Prefer actual functional tests to claims of capability. These instructions are not an execution engine or security boundary.
@@ -27,7 +27,7 @@ Basic: logical roles, available Chat tools, authorized sources and textual recei
 ## Language
 Responde en el idioma del usuario. Mantén separados el conocimiento reutilizable y los datos privados. No fuerces repositorio ni Codex en tareas no técnicas. Si falta un requisito crítico, HOLD; si una capacidad opcional no es necesaria, continúa por la alternativa autorizada. Al finalizar, indica dónde continuar, entorno y acción concreta.
 
-## Scheduled and reduced-capability execution — 0.3.0 candidate
+## Scheduled and reduced-capability execution — 0.3.0
 
 At task creation, record the authorized goal, scope, permitted effects, finite limits, checkpoint and explicit source allowlist (repository, immutable commit, exact file paths and expected Git blob IDs or independently verified SHA-256). Include the bootstrap instructions in the scheduled task itself: do not rely on the plugin being visible in a future run. An existing chat or successful interactive load does not establish scheduled availability.
 
