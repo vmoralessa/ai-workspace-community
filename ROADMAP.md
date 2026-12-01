@@ -44,3 +44,5 @@ Source 0.3.2 is integrated and the verified nine-file ZIP is available: [archive
 F-3.1–F-3.6: planned as specified in DESIGN-0.4.0.md; discovery and design only, implementation and all affected runtime gates pending.
 
 F-3.1: upstream bounded fixture PASS, portable contract/documentation aligned; production and independent Community runtime HOLD. F-3.2 isolated Git/worktree development eligible, no live dispatch. [Review](F31-TRUST-BOUNDARY.md).
+
+F-3.2: bounded upstream implementation/tests PASS; documentary alignment only. F-3.3 production trust gate remains HOLD. [Evidence](F32-GIT-RECOVERY.md).

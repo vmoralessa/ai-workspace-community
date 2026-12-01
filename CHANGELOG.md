@@ -69,3 +69,6 @@ Documented complete bounded-block handoff, identity/preflight, exact Git recover
 
 ## Unreleased — F-3.1 documentation alignment
 Documented upstream bounded admission/preflight evidence, exact-byte checkout requirement and remaining trust/production gates. No code, package or independent Community runtime change.
+
+## Unreleased — F-3.2 alignment
+Documented upstream local Git/worktree recovery tests and remaining trust gates; no package or runtime source change.

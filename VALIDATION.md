@@ -164,3 +164,6 @@ The [16 planned controls](DESIGN-0.4.0.md#acceptance-matrix--planned-not-execute
 
 ## F-3.1 upstream evidence (not Community execution)
 18 distinct bounded controls, including actual local Git race and simulated lost acknowledgement after a real push. No new Community runtime tests. [Scope and limitations](F31-TRUST-BOUNDARY.md).
+
+## F-3.2 upstream Git fixture evidence
+[14/14 and limitations](F32-GIT-RECOVERY.md), no new Community tests.
