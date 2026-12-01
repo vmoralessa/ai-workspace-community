@@ -63,3 +63,18 @@ Shared adapter and 17/17 mocked regression controls verified; upstream live nati
 
 ## 0.3.2 — runtime identity preflight correction (source candidate)
 Shared contract now binds authentication checks to the authorized executor's effective profile and version, distinguishes identity failure from actual authentication failure, and requires native exit status. Upstream directed authentication diagnostic succeeded; this is not independent Community Advanced evidence. Basic unchanged, no new adapter, service, permission or credential access. Previous bounded Goal gate results remain historical; independent activation, unfinished-work recovery, multi-host and native scheduled loading remain unverified. Rollback: disable optional Advanced route and restore previous contract via a guarded higher-version release if necessary. Private publication and fresh effective loading are separate gates.
+
+## Unreleased — 0.4.0 design only (2026-12-01)
+Documented complete bounded-block handoff, identity/preflight, exact Git recovery, acceptance, persistence and interruption gates. No package or code changes. 0.3.2 source ZIP published; private import pending. See DESIGN-0.4.0.md.
+
+## Unreleased — F-3.1 documentation alignment
+Documented upstream bounded admission/preflight evidence, exact-byte checkout requirement and remaining trust/production gates. No code, package or independent Community runtime change.
+
+## Unreleased — F-3.2 alignment
+Documented upstream local Git/worktree recovery tests and remaining trust gates; no package or runtime source change.
+
+## Unreleased — F-3.3.b/c documentary alignment
+Recorded upstream native synthetic permission and exact startup provenance checks; no package or source adapter changes.
+
+## Unreleased — F-3.3.d/e documentary alignment
+Recorded upstream native RPC negative checks and isolated Windows process-group termination; no source, package or release changes.

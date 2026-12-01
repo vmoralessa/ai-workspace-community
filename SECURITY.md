@@ -10,3 +10,14 @@ Public source preview. Do not publish private receipts, credentials, personal id
 - GitHub offers [private vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository). The repository setting is not yet verified; do not assume the private channel is active.
 
 No publiques secretos ni evidencias privadas. No habilites ejecuciones avanzadas sin validación específica. El canal privado de vulnerabilidades está pendiente de verificar antes de una versión estable o envío al directorio.
+
+## Proposed 0.4.0 security boundary
+The [design](DESIGN-0.4.0.md) does not authorize runtime execution. Trusted host enforces exact authorization, scope, profile, sandbox and bounds, never trusts model text as executable code or self-issued permission. Uncertain claim remains HOLD. No private infrastructure or receipts in Community.
+
+F-3.1: hashes bind bytes, not caller authorization; trusted launcher/runtime/configuration and enforceable permissions remain gates. [Review](F31-TRUST-BOUNDARY.md). Advanced disabled.
+
+F-3.2 local Git recovery candidate does not grant authorization or prove filesystem isolation. [Trust limits](F32-GIT-RECOVERY.md).
+
+F-3.3.b/c: named profile provenance and fixture authorization integrity do not prove independent production authority or complete sandbox enforcement. [Review](F33-TRUST-PROVENANCE.md).
+
+F-3.3.d/e: [native command boundary and exclusive Job Object](F33-NATIVE-LIMITS.md). Do not terminate globally by process name or infer universal timeout/authority guarantees.

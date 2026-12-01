@@ -68,3 +68,15 @@ Shared adapter and 17/17 mocked regression controls verified; upstream live nati
 
 ## 0.3.2 — runtime identity preflight correction (source candidate)
 Shared contract now binds authentication checks to the authorized executor's effective profile and version, distinguishes identity failure from actual authentication failure, and requires native exit status. Upstream directed authentication diagnostic succeeded; this is not independent Community Advanced evidence. Basic unchanged, no new adapter, service, permission or credential access. Previous bounded Goal gate results remain historical; independent activation, unfinished-work recovery, multi-host and native scheduled loading remain unverified. Rollback: disable optional Advanced route and restore previous contract via a guarded higher-version release if necessary. Private publication and fresh effective loading are separate gates.
+
+## Current status — 2026-12-01 (supersedes conflicting historical version statements)
+Source 0.3.2 is integrated and the verified nine-file ZIP is available: [archive](downloads/ai-workspace-community-0.3.2.zip), [SHA-256](downloads/ai-workspace-community-0.3.2.zip.sha256). Source release revision `4bc75e1fda0da55c5c0286deb7d1b78eba63e4fa`; SHA-256 `531470332530f58f36c5da4c21da44d397ad5d71595439bcf55fa67cc2c4f5c7`. Private plugin remains 0.3.0; import of 0.3.2 and independent effective activation pending. No directory approval or new runtime proof. 0.4.0 is a documentation-only candidate; see [bounded block continuity design](DESIGN-0.4.0.md). Basic unchanged; Advanced remains gated. / Fuente 0.3.2 integrada, ZIP verificado disponible; actualización privada y activación independiente pendientes. 0.4.0 solo diseño, sin ejecución ni publicación nueva.
+
+## F-3.1 candidate
+Upstream 18 bounded fixture controls reported; not independent Community tests. Advanced live admission/dispatch remains disabled. [Trust boundary and remaining gates](F31-TRUST-BOUNDARY.md).
+
+F-3.2: 14 upstream fixture controls passed; no independent Community runtime execution. Advanced disabled. [Scope](F32-GIT-RECOVERY.md).
+
+F-3.3.b/c: native synthetic permissions and App Server profile provenance verified upstream, no independent Community execution. Advanced remains disabled. [Scope](F33-TRUST-PROVENANCE.md).
+
+F-3.3.d/e upstream RPC and Job Object fixture evidence PASS, no independent Community runtime proof. Advanced disabled. [Scope](F33-NATIVE-LIMITS.md).

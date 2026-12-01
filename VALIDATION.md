@@ -158,3 +158,18 @@ Full portable ZIP: `downloads/ai-workspace-community-0.3.0.zip`; SHA-256 `e23bf0
 
 ## 0.3.2 — runtime identity preflight correction (source candidate)
 Shared contract now binds authentication checks to the authorized executor's effective profile and version, distinguishes identity failure from actual authentication failure, and requires native exit status. Upstream directed authentication diagnostic succeeded; this is not independent Community Advanced evidence. Basic unchanged, no new adapter, service, permission or credential access. Previous bounded Goal gate results remain historical; independent activation, unfinished-work recovery, multi-host and native scheduled loading remain unverified. Rollback: disable optional Advanced route and restore previous contract via a guarded higher-version release if necessary. Private publication and fresh effective loading are separate gates.
+
+## Candidate 0.4.0 acceptance
+The [16 planned controls](DESIGN-0.4.0.md#acceptance-matrix--planned-not-executed) are design criteria, not executed evidence. No new runtime tests in this documentation block. Existing evidence retained; independent consumer Advanced remains pending.
+
+## F-3.1 upstream evidence (not Community execution)
+18 distinct bounded controls, including actual local Git race and simulated lost acknowledgement after a real push. No new Community runtime tests. [Scope and limitations](F31-TRUST-BOUNDARY.md).
+
+## F-3.2 upstream Git fixture evidence
+[14/14 and limitations](F32-GIT-RECOVERY.md), no new Community tests.
+
+## F-3.3.b/c upstream evidence
+[Native permission and startup provenance](F33-TRUST-PROVENANCE.md): bounded fixture checks, zero model turns, no independent Community execution.
+
+## F-3.3.d/e upstream evidence
+[Five RPC checks and bounded process termination](F33-NATIVE-LIMITS.md). No model turns or independent Community execution.

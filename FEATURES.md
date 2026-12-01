@@ -44,3 +44,6 @@ Detailed component, dependency and recovery diagrams: [English architecture](doc
 ## 0.3.0 distribution status
 
 **Current distribution — 0.3.0 source preview (2026-12-01).** Private plugin publication confirmed; 9/9 source files match the immutable release revision `ea137e7d8862414a36880af2b461bc4313c20035`. Scheduled read-only regression `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001` completed with 5/5 reported controls (four synthetic decisions and an actual HTTP 404), 5/5 exact source documents and zero external effects. Native skill inventory was empty. Pinned documentary recovery is validated only for this bounded use; native scheduled plugin availability, independent-account activation, technical isolation and live Advanced remain unverified. No public-directory approval or permission expansion.
+
+## Candidate 0.4.0 architecture
+See [bounded block continuity design](DESIGN-0.4.0.md). Native executor handoff and minimal integration glue are proposed, not enabled. Existing Basic and Advanced boundaries remain unchanged.
