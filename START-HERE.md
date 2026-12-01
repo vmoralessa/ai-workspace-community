@@ -4,7 +4,7 @@
 
 ## Español
 
-1. **Descarga el complemento:** [ZIP 0.3.0](downloads/ai-workspace-community-0.3.0.zip). En GitHub, utiliza Download raw file si aparece la vista del archivo. [SHA-256](downloads/ai-workspace-community-0.3.0.zip.sha256). No necesitas Python ni extraer el ZIP si el host admite su subida.
+1. **Descarga el complemento:** [ZIP 0.3.2](downloads/ai-workspace-community-0.3.2.zip). En GitHub, utiliza Download raw file si aparece la vista del archivo. [SHA-256](downloads/ai-workspace-community-0.3.2.zip.sha256). No necesitas Python ni extraer el ZIP si el host admite su subida.
 2. **Instálalo mediante una vía compatible con tu cuenta.** Si tienes permisos de subida en ChatGPT, usa Admin > Plugins > Add > Upload plugin. Si no, solicita a Plugin Creator una copia privada fiel del paquete, solo si esa función está disponible. ChatGPT Desktop/Codex puede usar el catálogo nativo incluido. Consulta [instalación](docs/es/INSTALACION.md). Adjuntar un ZIP no equivale a instalarlo.
 3. **Ejecuta la configuración inicial nativa**, cuando el host la ofrezca, o selecciona expresamente AI Workspace Community y escribe:
 
@@ -14,7 +14,7 @@ Basic no requiere un repositorio propio, PC local ni Codex. Advanced es opcional
 
 ## English
 
-1. Download the [0.3.0 plugin ZIP](downloads/ai-workspace-community-0.3.0.zip) and [SHA-256](downloads/ai-workspace-community-0.3.0.zip.sha256). No Python or extraction is needed for a host that supports ZIP upload.
+1. Download the [0.3.0 plugin ZIP](downloads/ai-workspace-community-0.3.2.zip) and [SHA-256](downloads/ai-workspace-community-0.3.2.zip.sha256). No Python or extraction is needed for a host that supports ZIP upload.
 2. Install through an eligible route: workspace ZIP upload, private creation with Plugin Creator if available, or the bundled Desktop/Codex repo marketplace. See [installation](docs/en/INSTALLATION.md).
 3. Run native setup if offered, or explicitly select AI Workspace Community and ask:
 
@@ -37,3 +37,8 @@ Next / Continúa: [documentation index](docs/README.md) · [English examples](do
 ## 0.3.0 distribution status
 
 **Current distribution — 0.3.0 source preview (2026-12-01).** Private plugin publication confirmed; 9/9 source files match the immutable release revision `ea137e7d8862414a36880af2b461bc4313c20035`. Scheduled read-only regression `AIWS-SCHEDULE-REGRESSION-030-COMMUNITY-001` completed with 5/5 reported controls (four synthetic decisions and an actual HTTP 404), 5/5 exact source documents and zero external effects. Native skill inventory was empty. Pinned documentary recovery is validated only for this bounded use; native scheduled plugin availability, independent-account activation, technical isolation and live Advanced remain unverified. No public-directory approval or permission expansion.
+
+## Current status — 2026-12-01 (supersedes conflicting historical version statements)
+Source 0.3.2 is integrated and the verified nine-file ZIP is available: [archive](downloads/ai-workspace-community-0.3.2.zip), [SHA-256](downloads/ai-workspace-community-0.3.2.zip.sha256). Source release revision `4bc75e1fda0da55c5c0286deb7d1b78eba63e4fa`; SHA-256 `531470332530f58f36c5da4c21da44d397ad5d71595439bcf55fa67cc2c4f5c7`. Private plugin remains 0.3.0; import of 0.3.2 and independent effective activation pending. No directory approval or new runtime proof. 0.4.0 is a documentation-only candidate; see [bounded block continuity design](DESIGN-0.4.0.md). Basic unchanged; Advanced remains gated. / Fuente 0.3.2 integrada, ZIP verificado disponible; actualización privada y activación independiente pendientes. 0.4.0 solo diseño, sin ejecución ni publicación nueva.
+
+For the latest source preview use the verified 0.3.2 ZIP linked above, subject to your eligible host's import and validation. Do not assume a ZIP download equals private installation. / Usa el ZIP verificado 0.3.2 si tu entorno permite importarlo y validarlo.

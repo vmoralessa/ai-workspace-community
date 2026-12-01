@@ -10,3 +10,6 @@ Public source preview. Do not publish private receipts, credentials, personal id
 - GitHub offers [private vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository). The repository setting is not yet verified; do not assume the private channel is active.
 
 No publiques secretos ni evidencias privadas. No habilites ejecuciones avanzadas sin validación específica. El canal privado de vulnerabilidades está pendiente de verificar antes de una versión estable o envío al directorio.
+
+## Proposed 0.4.0 security boundary
+The [design](DESIGN-0.4.0.md) does not authorize runtime execution. Trusted host enforces exact authorization, scope, profile, sandbox and bounds, never trusts model text as executable code or self-issued permission. Uncertain claim remains HOLD. No private infrastructure or receipts in Community.
