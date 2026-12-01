@@ -66,3 +66,6 @@ Shared contract now binds authentication checks to the authorized executor's eff
 
 ## Unreleased — 0.4.0 design only (2026-12-01)
 Documented complete bounded-block handoff, identity/preflight, exact Git recovery, acceptance, persistence and interruption gates. No package or code changes. 0.3.2 source ZIP published; private import pending. See DESIGN-0.4.0.md.
+
+## Unreleased — F-3.1 documentation alignment
+Documented upstream bounded admission/preflight evidence, exact-byte checkout requirement and remaining trust/production gates. No code, package or independent Community runtime change.

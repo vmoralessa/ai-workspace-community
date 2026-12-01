@@ -161,3 +161,6 @@ Shared contract now binds authentication checks to the authorized executor's eff
 
 ## Candidate 0.4.0 acceptance
 The [16 planned controls](DESIGN-0.4.0.md#acceptance-matrix--planned-not-executed) are design criteria, not executed evidence. No new runtime tests in this documentation block. Existing evidence retained; independent consumer Advanced remains pending.
+
+## F-3.1 upstream evidence (not Community execution)
+18 distinct bounded controls, including actual local Git race and simulated lost acknowledgement after a real push. No new Community runtime tests. [Scope and limitations](F31-TRUST-BOUNDARY.md).

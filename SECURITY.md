@@ -13,3 +13,5 @@ No publiques secretos ni evidencias privadas. No habilites ejecuciones avanzadas
 
 ## Proposed 0.4.0 security boundary
 The [design](DESIGN-0.4.0.md) does not authorize runtime execution. Trusted host enforces exact authorization, scope, profile, sandbox and bounds, never trusts model text as executable code or self-issued permission. Uncertain claim remains HOLD. No private infrastructure or receipts in Community.
+
+F-3.1: hashes bind bytes, not caller authorization; trusted launcher/runtime/configuration and enforceable permissions remain gates. [Review](F31-TRUST-BOUNDARY.md). Advanced disabled.
