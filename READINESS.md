@@ -78,3 +78,5 @@ Upstream 18 bounded fixture controls reported; not independent Community tests. 
 F-3.2: 14 upstream fixture controls passed; no independent Community runtime execution. Advanced disabled. [Scope](F32-GIT-RECOVERY.md).
 
 F-3.3.b/c: native synthetic permissions and App Server profile provenance verified upstream, no independent Community execution. Advanced remains disabled. [Scope](F33-TRUST-PROVENANCE.md).
+
+F-3.3.d/e upstream RPC and Job Object fixture evidence PASS, no independent Community runtime proof. Advanced disabled. [Scope](F33-NATIVE-LIMITS.md).

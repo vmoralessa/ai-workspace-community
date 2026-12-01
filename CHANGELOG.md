@@ -75,3 +75,6 @@ Documented upstream local Git/worktree recovery tests and remaining trust gates;
 
 ## Unreleased — F-3.3.b/c documentary alignment
 Recorded upstream native synthetic permission and exact startup provenance checks; no package or source adapter changes.
+
+## Unreleased — F-3.3.d/e documentary alignment
+Recorded upstream native RPC negative checks and isolated Windows process-group termination; no source, package or release changes.

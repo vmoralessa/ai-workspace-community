@@ -170,3 +170,6 @@ The [16 planned controls](DESIGN-0.4.0.md#acceptance-matrix--planned-not-execute
 
 ## F-3.3.b/c upstream evidence
 [Native permission and startup provenance](F33-TRUST-PROVENANCE.md): bounded fixture checks, zero model turns, no independent Community execution.
+
+## F-3.3.d/e upstream evidence
+[Five RPC checks and bounded process termination](F33-NATIVE-LIMITS.md). No model turns or independent Community execution.

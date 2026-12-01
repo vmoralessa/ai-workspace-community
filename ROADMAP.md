@@ -48,3 +48,5 @@ F-3.1: upstream bounded fixture PASS, portable contract/documentation aligned; p
 F-3.2: bounded upstream implementation/tests PASS; documentary alignment only. F-3.3 production trust gate remains HOLD. [Evidence](F32-GIT-RECOVERY.md).
 
 F-3.3.b/c bounded upstream checks PASS; production trust HOLD; F-3.3.d isolated negative controls next. [Evidence](F33-TRUST-PROVENANCE.md).
+
+F-3.3.d/e: upstream bounded fixture PASS; next F-3.3.f integration and effective authority. [Evidence](F33-NATIVE-LIMITS.md).

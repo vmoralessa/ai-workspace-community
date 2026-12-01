@@ -1,0 +1,17 @@
+# F-3.3.d/e — Native command boundary and bounded termination (candidate)
+
+2026-12-01. Documentation-only alignment of upstream fixture evidence. No independent Community runtime execution, release or production activation.
+
+## App Server command boundary
+Five native command/exec probes under the previously verified synthetic named permission profile: allowed request read and workspace write, denied excluded read and policy/approval receipt writes. Positive exit 0, negative exit 1 with access denied and no excluded marker, approval/config hashes unchanged, expected workspace output present, server and supervisor exit 0, zero model turns. This verifies standalone server command enforcement for those paths, not model tool invocation, child inheritance, network enforcement or arbitrary paths. No thread/shellCommand or legacy sandbox override.
+
+## Native Windows Job Object
+Natural process exit passed in initial synthetic test. Job created empty and configured with KILL_ON_JOB_CLOSE; parent assigned suspended before resume, child membership verified. Initial exact-two-member assertion failed; two directed diagnostics confirmed that additional real members included Windows console host processes. Revised acceptance was explicitly authorized as a separate gate; no retry of the original failing assertion. Do not select or terminate any process by image name alone.
+
+New exclusive unnamed Job Objects with no prior members and no breakaway flag. Parent/child identities, member list and system console host image paths verified using process handles and IsProcessInJob; outside control process confirmed non-member and alive. Two distinct synthetic trees, each four verified members (parent, child, two console auxiliaries). Wall-clock deadline initiated at 3.000 s, all four process handles signaled by 3.015 s, exits 124 and ActiveProcesses=0, empty member list. Separate last-handle-close test: all four known members signaled in 0.031 s; external control survived both, then only that owned synthetic control was cleaned up. Supervisor exit 0. No new model turns, services, installations or production permission changes.
+
+## Limits and next step
+The deadline is supervisor monotonic time with bounded polling in this experiment, not a Windows kernel hard wall-clock guarantee under arbitrary scheduler stalls. Last-handle-close checks known handles, not accounting after a closed handle. Actual authenticated App Server process tree, native sandbox compatibility inside a Job Object, supervisor-loss/handle inheritance, launcher integration, external authority, turn/token limits and production behavior remain unverified. No production dispatch. F-3.3.f: integrate the existing guards with independently authenticated scoped authorization and actual runtime preflight; preserve HOLD if a gate is absent. F-3.3.g only after prerequisites pass. Basic intact, Advanced disabled; no source or package change.
+
+## Español
+Cinco controles RPC sobre archivos ficticios y parada nativa de dos árboles sintéticos superados. El límite de 3 s se aplicó a 3,000 s y se drenó el grupo a 3,015 s; cierre de último handle en 31 ms, control externo intacto. Los auxiliares se aceptan por pertenencia efectiva e identidad verificada, nunca por nombre global. No equivale a garantía temporal universal ni a aislamiento integral del modelo. F-3.3.d/e PASS acotado; producción HOLD. No pruebas independientes de Community.

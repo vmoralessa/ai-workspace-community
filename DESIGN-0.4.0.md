@@ -53,3 +53,5 @@ See [F-3.1 review](F31-TRUST-BOUNDARY.md). Admission-only subset validated upstr
 F-3.2 bounded local-fixture Git recovery: upstream 14/14; [evidence and limits](F32-GIT-RECOVERY.md). Production integration remains HOLD.
 
 F-3.3.b/c: [native permission provenance and startup integrity](F33-TRUST-PROVENANCE.md). Bounded upstream evidence PASS; independent production authorization and runtime gates HOLD.
+
+F-3.3.d/e: [bounded command and process termination evidence](F33-NATIVE-LIMITS.md). Production integration remains HOLD.

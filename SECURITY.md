@@ -19,3 +19,5 @@ F-3.1: hashes bind bytes, not caller authorization; trusted launcher/runtime/con
 F-3.2 local Git recovery candidate does not grant authorization or prove filesystem isolation. [Trust limits](F32-GIT-RECOVERY.md).
 
 F-3.3.b/c: named profile provenance and fixture authorization integrity do not prove independent production authority or complete sandbox enforcement. [Review](F33-TRUST-PROVENANCE.md).
+
+F-3.3.d/e: [native command boundary and exclusive Job Object](F33-NATIVE-LIMITS.md). Do not terminate globally by process name or infer universal timeout/authority guarantees.
