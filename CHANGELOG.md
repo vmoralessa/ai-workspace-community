@@ -1,5 +1,8 @@
 # Changelog / Historial de versiones
 
+## 0.4.0 — maintenance documentation (2026-12-02)
+Clarified the historical 0.1.3 baseline versus the current reviewed portable 0.4.0 core and its pinned release source. No runtime, manifest, archive, permissions or acceptance-gate change. The same-account Basic exception, independent-account HOLD and Advanced restrictions remain unchanged.
+
 ## Downloadable 0.4.0 package — maintenance A (2026-12-02) / Paquete descargable
 [ZIP 0.4.0](downloads/ai-workspace-community-0.4.0.zip) · [SHA-256](downloads/ai-workspace-community-0.4.0.zip.sha256). Pinned source `55a3090aca1d9839135a3f19379b247a98781d72`, 9/9 exact Git source blobs, SHA-256 `d98a927c6cd7f7251cd504f5b4b333b7ae74d7f0e274982f750dff079f27e605`, 64773 bytes. All entry CRCs and content verified before publication; returned Git blob matches computed identity. The older 0.3.2 ZIP remains historical. PR #12 merged; same-account Basic evidence and independent-account exception unchanged; Advanced live and scheduled/event/permanent gates remain HOLD/deferred. Public source download is not public-directory approval or a fresh import test. No new private release. / No confundir descarga con instalación o aprobación del directorio.
 
