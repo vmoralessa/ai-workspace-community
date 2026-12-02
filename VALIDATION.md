@@ -1,5 +1,10 @@
 # Validation / Validación
 
+## Current acceptance delta — 2026-12-02
+The [0.4.0 publication record](https://github.com/vmoralessa/ai-workspace-community/pull/11#issuecomment-7328732873) reports native candidate bootstrap and protocol loading, Basic synthetic 3/3 in the current account; private publication accepted without an independent-account test. No new tests are claimed in this consolidation. Upstream fixtures and planned controls remain distinct from independent Community runtime evidence. Advanced live, native integral scheduling, correlated events and permanent operation remain HOLD/deferred. [READINESS](READINESS.md).
+
+> **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
+
 Current source preview: 0.1.3. Package integrity and private publication are verified; directed process/checkpoint recovery fixture passed in bounded scope; isolated fresh single-plugin behavior remains pending. See [READINESS.md](READINESS.md) for the authoritative current status. Historical 0.1.2 runtime evidence is retained below.
 
 ## Candidate acceptance plan / Plan de aceptación

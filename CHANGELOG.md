@@ -1,5 +1,12 @@
 # Changelog / Historial de versiones
 
+## 0.4.0 — private stable distribution (2026-12-02)
+- Integrated portable bounded continuity via PR #11, native candidate bootstrap and protocol, Basic same-account synthetic 3/3.
+- Private release authorized with different-account activation exception; Advanced independent remains HOLD; scheduling/events/permanent autonomy deferred.
+- Maintenance aligns the source manifest version and current documentation; no new package publication, public ZIP, permissions or runtime promotion. [Publication record](https://github.com/vmoralessa/ai-workspace-community/pull/11#issuecomment-7328732873).
+
+> **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
+
 ## Product presentation and end-to-end walkthrough (documentation only)
 
 - Separate English and Spanish landing pages, with a complete fictional training-platform case covering adaptive coordination, skill lifecycle, learning, recovery and acceptance.

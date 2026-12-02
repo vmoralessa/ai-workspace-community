@@ -1,5 +1,10 @@
 # Start here / Empieza aquí
 
+## Current entry / Entrada vigente — 2026-12-02
+0.4.0 private stable plugin is published in its eligible owner account. Public source is integrated, but the latest downloadable repository archive is [0.3.2](downloads/ai-workspace-community-0.3.2.zip) ([checksum](downloads/ai-workspace-community-0.3.2.zip.sha256)); the installation steps below apply to that historical archive, not a 0.4.0 ZIP. Check effective host and version before onboarding. Basic remains bounded; no live Advanced or directory approval. / No confundir el ZIP histórico con la release privada 0.4.0. [READINESS](READINESS.md).
+
+> **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
+
 **AI Workspace Community 0.1.3 - source preview.** No approved public plugin-directory listing yet. [Current technical readiness / Estado técnico actual](READINESS.md). Basic is accepted only in the bounded preview scope; Advanced live dispatch remains disabled.
 
 ## Español
@@ -14,7 +19,7 @@ Basic no requiere un repositorio propio, PC local ni Codex. Advanced es opcional
 
 ## English
 
-1. Download the [0.3.0 plugin ZIP](downloads/ai-workspace-community-0.3.2.zip) and [SHA-256](downloads/ai-workspace-community-0.3.2.zip.sha256). No Python or extraction is needed for a host that supports ZIP upload.
+1. Download the [0.3.2 historical plugin ZIP](downloads/ai-workspace-community-0.3.2.zip) and [SHA-256](downloads/ai-workspace-community-0.3.2.zip.sha256). No Python or extraction is needed for a host that supports ZIP upload.
 2. Install through an eligible route: workspace ZIP upload, private creation with Plugin Creator if available, or the bundled Desktop/Codex repo marketplace. See [installation](docs/en/INSTALLATION.md).
 3. Run native setup if offered, or explicitly select AI Workspace Community and ask:
 
