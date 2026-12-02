@@ -1,7 +1,12 @@
 # AI Workspace Community
 
+## Downloadable 0.4.0 package — maintenance A (2026-12-02) / Paquete descargable
+[ZIP 0.4.0](downloads/ai-workspace-community-0.4.0.zip) · [SHA-256](downloads/ai-workspace-community-0.4.0.zip.sha256). Pinned source `55a3090aca1d9839135a3f19379b247a98781d72`, 9/9 exact Git source blobs, SHA-256 `d98a927c6cd7f7251cd504f5b4b333b7ae74d7f0e274982f750dff079f27e605`, 64773 bytes. All entry CRCs and content verified before publication; returned Git blob matches computed identity. The older 0.3.2 ZIP remains historical. PR #12 merged; same-account Basic evidence and independent-account exception unchanged; Advanced live and scheduled/event/permanent gates remain HOLD/deferred. Public source download is not public-directory approval or a fresh import test. No new private release. / No confundir descarga con instalación o aprobación del directorio.
+
+> This closure note supersedes earlier statements about the absent 0.4.0 ZIP and pending merge; all other restrictions remain.
+
 ## Current version — 0.4.0 (2026-12-02)
-Public source integrated; private stable plugin published. Basic candidate load and 3/3 synthetic checks in the current account; independent-account activation not verified (owner accepted private release exception). No public directory approval or live Advanced execution. [Current readiness](READINESS.md) · [Quick start](START-HERE.md) · [Latest repository ZIP — historical 0.3.2](downloads/ai-workspace-community-0.3.2.zip). A downloadable 0.4.0 ZIP is not available in the repository. [Publication record](https://github.com/vmoralessa/ai-workspace-community/pull/11#issuecomment-7328732873).
+Public source integrated; private stable plugin published. Basic candidate load and 3/3 synthetic checks in the current account; independent-account activation not verified (owner accepted private release exception). No public directory approval or live Advanced execution. [Current readiness](READINESS.md) · [Quick start](START-HERE.md) · [Latest repository ZIP — historical 0.3.2](downloads/ai-workspace-community-0.3.2.zip). The 0.4.0 ZIP is now downloadable from the repository. [Publication record](https://github.com/vmoralessa/ai-workspace-community/pull/11#issuecomment-7328732873).
 
 > **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
 

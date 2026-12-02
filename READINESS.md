@@ -1,5 +1,10 @@
 # Technical readiness / Estado técnico
 
+## Downloadable 0.4.0 package — maintenance A (2026-12-02) / Paquete descargable
+[ZIP 0.4.0](downloads/ai-workspace-community-0.4.0.zip) · [SHA-256](downloads/ai-workspace-community-0.4.0.zip.sha256). Pinned source `55a3090aca1d9839135a3f19379b247a98781d72`, 9/9 exact Git source blobs, SHA-256 `d98a927c6cd7f7251cd504f5b4b333b7ae74d7f0e274982f750dff079f27e605`, 64773 bytes. All entry CRCs and content verified before publication; returned Git blob matches computed identity. The older 0.3.2 ZIP remains historical. PR #12 merged; same-account Basic evidence and independent-account exception unchanged; Advanced live and scheduled/event/permanent gates remain HOLD/deferred. Public source download is not public-directory approval or a fresh import test. No new private release. / No confundir descarga con instalación o aprobación del directorio.
+
+> This closure note supersedes earlier statements about the absent 0.4.0 ZIP and pending merge; all other restrictions remain.
+
 ## Current technical readiness — 2026-12-02 / Estado vigente
 
 **Community 0.4.0 source integrated and private stable plugin published.** The source continuity changes were merged through [PR #11](https://github.com/vmoralessa/ai-workspace-community/pull/11) into `ab3ff33aa404e5543e28ab8f2bde54b2186564d5`. The [publication record](https://github.com/vmoralessa/ai-workspace-community/pull/11#issuecomment-7328732873) documents native candidate bootstrap and bundled protocol loading plus Basic synthetic 3/3 in the same account. The owner expressly accepted private publication without a different-account test. This is not independent-account compatibility, directory approval, a security audit or live Advanced validation.
@@ -11,13 +16,13 @@
 | Continuity | Portable bounded contract; verified terminal → NO_WORK, uncertain lineage → HOLD without redispatch. Shared upstream evidence is not independent Community runtime execution. |
 | Advanced | HOLD for live dispatch; keep disabled until independent authenticated runtime/profile, permissions, receipt, isolation and negative tests meet the applicable gate. Do not bypass RUN_NOT_VALIDATED. |
 | Scheduled / event / permanent operation | Deferred; native integrated scheduled selection, event correlation/terminal receipt and permanent autonomy not established. Pinned documentary fallback remains bounded, not native scheduled loading. |
-| Public download | Latest checked-in downloadable ZIP remains [0.3.2](downloads/ai-workspace-community-0.3.2.zip) ([SHA-256](downloads/ai-workspace-community-0.3.2.zip.sha256)). No 0.4.0 public ZIP or new directory listing is asserted. |
+| Public download | Latest downloadable ZIP is [0.4.0](downloads/ai-workspace-community-0.4.0.zip) ([SHA-256](downloads/ai-workspace-community-0.4.0.zip.sha256)); 0.3.2 remains historical. No directory listing is asserted. |
 | Distribution | Private 0.4.0 stable and isolated private candidate exist; no deletion, sharing or directory submission in this maintenance. Public source does not depend on private plugins, identity, repositories or infrastructure. |
 | Public directory | HOLD: publisher/support/privacy/terms and applicable review/independent consumer gates are separate; see [PUBLICATION](PUBLICATION.md). |
 
 Upstream bounded F-3.1/F-3.2/F-3.3 fixture/native checks are documented in [trust boundary](F31-TRUST-BOUNDARY.md), [Git recovery](F32-GIT-RECOVERY.md), [trust provenance](F33-TRUST-PROVENANCE.md) and [native limits](F33-NATIVE-LIMITS.md). They do not enable production dispatch. [Validation](VALIDATION.md) · [Roadmap](ROADMAP.md) · [Design](DESIGN-0.4.0.md).
 
-**Resumen:** fuente 0.4.0 integrada y complemento privado estable publicado. Basic sintético 3/3 y carga candidata en la cuenta actual; ensayo en otra cuenta no realizado por excepción autorizada. Advanced real, aislamiento técnico independiente, ejecución programada integral, eventos y autonomía permanente siguen sin acreditar. El ZIP descargable del repositorio sigue siendo 0.3.2. No es aprobación del directorio público. No se repiten pruebas ni se promueven capacidades mediante esta consolidación.
+**Resumen:** fuente 0.4.0 integrada y complemento privado estable publicado. Basic sintético 3/3 y carga candidata en la cuenta actual; ensayo en otra cuenta no realizado por excepción autorizada. Advanced real, aislamiento técnico independiente, ejecución programada integral, eventos y autonomía permanente siguen sin acreditar. El ZIP descargable vigente es 0.4.0; 0.3.2 queda como histórico. No es aprobación del directorio público. No se repiten pruebas ni se promueven capacidades mediante esta consolidación.
 
 
 ## Immutable history / Histórico inmutable

@@ -1,5 +1,10 @@
 # Roadmap / Hoja de ruta
 
+## Downloadable 0.4.0 package — maintenance A (2026-12-02) / Paquete descargable
+[ZIP 0.4.0](downloads/ai-workspace-community-0.4.0.zip) · [SHA-256](downloads/ai-workspace-community-0.4.0.zip.sha256). Pinned source `55a3090aca1d9839135a3f19379b247a98781d72`, 9/9 exact Git source blobs, SHA-256 `d98a927c6cd7f7251cd504f5b4b333b7ae74d7f0e274982f750dff079f27e605`, 64773 bytes. All entry CRCs and content verified before publication; returned Git blob matches computed identity. The older 0.3.2 ZIP remains historical. PR #12 merged; same-account Basic evidence and independent-account exception unchanged; Advanced live and scheduled/event/permanent gates remain HOLD/deferred. Public source download is not public-directory approval or a fresh import test. No new private release. / No confundir descarga con instalación o aprobación del directorio.
+
+> This closure note supersedes earlier statements about the absent 0.4.0 ZIP and pending merge; all other restrictions remain.
+
 ## Current roadmap — 2026-12-02 / Hoja de ruta vigente
 
 [READINESS](READINESS.md) is authoritative for runtime claims; [MAINTENANCE](MAINTENANCE.md) governs shared-core changes. Native First, optional Advanced, independent project permissions and no mandatory infrastructure remain unchanged.
@@ -11,7 +16,7 @@
 | Advanced | HOLD; keep live dispatch disabled pending independently observed authorized native execution, trust/identity, receipts and negative scope tests. |
 | Scheduled/events/permanent | Deferred; no integral native scheduling, payload/terminal correlation or 24/7 claim. Reopen only on new verifiable capability. |
 | Maintenance A | Reconcile canonical status and source manifest, preserve historical records and review temporary private candidates. No new release or permission change. |
-| Public distribution | Historical ZIP 0.3.2 available; 0.4.0 public package not published in the repository. Directory/publisher gates remain separate. |
+| Public distribution | ZIP 0.4.0 published in the repository; 0.3.2 retained as historical. Directory/publisher gates remain separate. |
 | Next real consumers | Proposed bounded Basic/nontechnical and eligible technical pilot with explicit consumer preflight. No new infrastructure or mandatory agent profiles. |
 
 No public directory approval, no private-source dependency, no independent security audit. Future adaptation must follow evidence and maintain the portable shared core; do not promote fixture-only gates or repeat terminal tests. / No ampliar alcance ni permisos por actualizar documentación.

@@ -1,7 +1,12 @@
 # Start here / Empieza aquí
 
+## Downloadable 0.4.0 package — maintenance A (2026-12-02) / Paquete descargable
+[ZIP 0.4.0](downloads/ai-workspace-community-0.4.0.zip) · [SHA-256](downloads/ai-workspace-community-0.4.0.zip.sha256). Pinned source `55a3090aca1d9839135a3f19379b247a98781d72`, 9/9 exact Git source blobs, SHA-256 `d98a927c6cd7f7251cd504f5b4b333b7ae74d7f0e274982f750dff079f27e605`, 64773 bytes. All entry CRCs and content verified before publication; returned Git blob matches computed identity. The older 0.3.2 ZIP remains historical. PR #12 merged; same-account Basic evidence and independent-account exception unchanged; Advanced live and scheduled/event/permanent gates remain HOLD/deferred. Public source download is not public-directory approval or a fresh import test. No new private release. / No confundir descarga con instalación o aprobación del directorio.
+
+> This closure note supersedes earlier statements about the absent 0.4.0 ZIP and pending merge; all other restrictions remain.
+
 ## Current entry / Entrada vigente — 2026-12-02
-0.4.0 private stable plugin is published in its eligible owner account. Public source is integrated, but the latest downloadable repository archive is [0.3.2](downloads/ai-workspace-community-0.3.2.zip) ([checksum](downloads/ai-workspace-community-0.3.2.zip.sha256)); the installation steps below apply to that historical archive, not a 0.4.0 ZIP. Check effective host and version before onboarding. Basic remains bounded; no live Advanced or directory approval. / No confundir el ZIP histórico con la release privada 0.4.0. [READINESS](READINESS.md).
+0.4.0 private stable plugin is published in its eligible owner account. Public source is integrated, but the latest downloadable archive is [0.4.0](downloads/ai-workspace-community-0.4.0.zip) ([checksum](downloads/ai-workspace-community-0.4.0.zip.sha256)); historical installation instructions below apply to 0.3.2 and require host/version validation. Check effective host and version before onboarding. Basic remains bounded; no live Advanced or directory approval. / No confundir el ZIP histórico con la release privada 0.4.0. [READINESS](READINESS.md).
 
 > **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
 
