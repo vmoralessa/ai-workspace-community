@@ -1,5 +1,8 @@
 # AI Workspace Community
 
+## Validación operativa
+[Protocolo del bloque B](../../VALIDACION_OPERATIVA.md): incorporación adaptativa, autenticación privada, evaluación local, promoción gobernada de capacidades y reutilización sin heredar permisos. No acredita ejecución Advanced ni cambia 0.4.0.
+
 ## Downloadable 0.4.0 package — maintenance A (2026-12-02) / Paquete descargable
 [ZIP 0.4.0](../../downloads/ai-workspace-community-0.4.0.zip) · [SHA-256](../../downloads/ai-workspace-community-0.4.0.zip.sha256). Pinned source `55a3090aca1d9839135a3f19379b247a98781d72`, 9/9 exact Git source blobs, SHA-256 `d98a927c6cd7f7251cd504f5b4b333b7ae74d7f0e274982f750dff079f27e605`, 64773 bytes. All entry CRCs and content verified before publication; returned Git blob matches computed identity. The older 0.3.2 ZIP remains historical. PR #12 merged; same-account Basic evidence and independent-account exception unchanged; Advanced live and scheduled/event/permanent gates remain HOLD/deferred. Public source download is not public-directory approval or a fresh import test. No new private release. / No confundir descarga con instalación o aprobación del directorio.
 

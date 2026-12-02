@@ -1,5 +1,8 @@
 # Roadmap / Hoja de ruta
 
+## Block B — real use and portable learning (2026-12-02)
+[Operational validation](VALIDACION_OPERATIVA.md): real technical and nontechnical results, local metrics, native-first onboarding, governed skill lifecycle, safe cross-environment reuse and negative controls. Contract proposed; functional evidence and independent-account/live Advanced gates remain outstanding. C follows demonstrated gaps; deferred scheduling/event/permanent gates stay unchanged.
+
 ## Maintenance A receipt — 2026-12-02
 **PASS_INTEGRATION / PASS_ZIP_REMOTE_READBACK / PASS_CANDIDATE_NOT_INSTALLED / HOLD_CANDIDATE_OBJECT_RETIREMENT.** PR #12 merged at the approved head with zero tree delta. Portable ZIP 0.4.0 published; readback through versioned GitHub Contents base64, recomputed SHA-256, CRC 9/9 and manifest version verified. The direct binary blob readback was unavailable through the text-only surface; versioned path readback resolved this. The authorized private candidate uninstall returned not_installed; the owned candidate object still exists and no native deletion/archive action is exposed in the current management surface. Stable private 0.4.0 release unchanged. Do not retry blindly or claim deletion. This does not block stable use but leaves administrative cleanup incomplete. Independent-account activation, live Advanced, native integral scheduling, correlated events, permanent autonomy and directory approval remain unverified. No new runtime or private plugin release. / Integración y ZIP verificados, candidata no instalada; retirada del objeto privado pendiente de una acción nativa del propietario.
 

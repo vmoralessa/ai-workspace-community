@@ -1,5 +1,8 @@
 # Technical readiness / Estado técnico
 
+## Block B — contract formalization (2026-12-02)
+[Operational validation](VALIDACION_OPERATIVA.md) defines portable capabilities, private environment bindings, scoped authentication, governed promotion and reuse. No new runtime tests, independent account activation, live Advanced, registry, distribution or promotion have been validated by this documentation change. All existing HOLD/deferred gates remain.
+
 ## Maintenance A receipt — 2026-12-02
 **PASS_INTEGRATION / PASS_ZIP_REMOTE_READBACK / PASS_CANDIDATE_NOT_INSTALLED / HOLD_CANDIDATE_OBJECT_RETIREMENT.** PR #12 merged at the approved head with zero tree delta. Portable ZIP 0.4.0 published; readback through versioned GitHub Contents base64, recomputed SHA-256, CRC 9/9 and manifest version verified. The direct binary blob readback was unavailable through the text-only surface; versioned path readback resolved this. The authorized private candidate uninstall returned not_installed; the owned candidate object still exists and no native deletion/archive action is exposed in the current management surface. Stable private 0.4.0 release unchanged. Do not retry blindly or claim deletion. This does not block stable use but leaves administrative cleanup incomplete. Independent-account activation, live Advanced, native integral scheduling, correlated events, permanent autonomy and directory approval remain unverified. No new runtime or private plugin release. / Integración y ZIP verificados, candidata no instalada; retirada del objeto privado pendiente de una acción nativa del propietario.
 

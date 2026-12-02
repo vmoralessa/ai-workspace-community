@@ -1,5 +1,8 @@
 # Changelog / Historial de versiones
 
+## 0.4.0 — Block B documentary contract (2026-12-02)
+Formalized [operational validation](VALIDACION_OPERATIVA.md), native-first onboarding, private bindings, sanitized capability promotion/reuse and acceptance criteria. No package or runtime change; no new functional PASS.
+
 ## 0.4.0 — maintenance documentation (2026-12-02)
 Clarified the historical 0.1.3 baseline versus the current reviewed portable 0.4.0 core and its pinned release source. No runtime, manifest, archive, permissions or acceptance-gate change. The same-account Basic exception, independent-account HOLD and Advanced restrictions remain unchanged.
 
