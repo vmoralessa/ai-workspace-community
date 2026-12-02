@@ -1,5 +1,8 @@
 # Shared core maintenance / Mantenimiento del núcleo común
 
+## Operational learning and portability
+[VALIDACION_OPERATIVA.md](VALIDACION_OPERATIVA.md) specifies the Block B lifecycle: native-first discovery, environment-specific onboarding, private secret references, sanitized shared candidates, authorized promotion and independently observed reuse. Apply the mandatory change/release gate below. No automatic promotion or consumer access is conferred.
+
 Normative maintenance procedure, effective 2026-11-30. This is a source-maintenance contract, not a new runtime protocol or an installation prerequisite.
 
 ## Source of truth
