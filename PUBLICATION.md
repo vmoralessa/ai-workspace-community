@@ -1,5 +1,10 @@
 # Publication preparation / Preparación de publicación
 
+## Distribution status — 2026-12-02
+Community 0.4.0 is privately published; owner accepted the Basic same-account 3/3 result without another-account trial. The private candidate remains for traceability. The public source is integrated; the latest repository ZIP is 0.3.2, not 0.4.0. No new directory submission or approval, independent-account compatibility or Advanced runtime proof. Preserve publisher/support/privacy/terms and reviewer gates below. [READINESS](READINESS.md) · [Publication record](https://github.com/vmoralessa/ai-workspace-community/pull/11#issuecomment-7328732873).
+
+> **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
+
 **Current source preview 0.1.3; private plugin updated. Not ready for plugin-directory submission.** [Consolidated technical readiness](READINESS.md): Basic preview accepted in bounded scope, Advanced and stable release still on HOLD.
 
 ## Prepared and verified

@@ -1,5 +1,10 @@
 # Advanced adapters — optional source, not a deployment
 
+## Current gate — 2026-12-02
+Community 0.4.0 privately published, Basic synthetic same-account acceptance only. Independent Advanced live execution and production trust remain HOLD. Do not bypass RUN_NOT_VALIDATED or install services as a prerequisite to Basic. [READINESS](../../READINESS.md).
+
+> **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](../../READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
+
 This folder is separate from the plugin ZIP. The plugin does not execute, register or install any of these scripts.
 
 ## Reused components

@@ -1,5 +1,10 @@
 # AI Workspace Community
 
+## Current version — 0.4.0 (2026-12-02)
+Public source integrated; private stable plugin published. Basic candidate load and 3/3 synthetic checks in the current account; independent-account activation not verified (owner accepted private release exception). No public directory approval or live Advanced execution. [Current readiness](READINESS.md) · [Quick start](START-HERE.md) · [Latest repository ZIP — historical 0.3.2](downloads/ai-workspace-community-0.3.2.zip). A downloadable 0.4.0 ZIP is not available in the repository. [Publication record](https://github.com/vmoralessa/ai-workspace-community/pull/11#issuecomment-7328732873).
+
+> **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
+
 ![AI Workspace Community](docs/publication/assets/icon.png)
 
 **Intelligent project coordination, adaptive autonomy and continuous improvement.**
@@ -12,7 +17,7 @@ Starting from the desired outcome, the coordinator assesses project needs, ident
 
 **Version 0.3.0 · Apache-2.0 · Source preview**
 
-[Download ZIP](downloads/ai-workspace-community-0.3.0.zip) · [SHA-256](downloads/ai-workspace-community-0.3.0.zip.sha256) · [Quick start](START-HERE.md) · [Technical status](READINESS.md)
+[Historical ZIP 0.3.2](downloads/ai-workspace-community-0.3.2.zip) · [SHA-256](downloads/ai-workspace-community-0.3.2.zip.sha256) · [Quick start](START-HERE.md) · [Technical status](READINESS.md)
 
 ## Five complementary capabilities
 

@@ -1,5 +1,10 @@
 # AI Workspace Community
 
+## Versión vigente — 0.4.0 (02/12/2026)
+Fuente pública integrada y complemento privado estable publicado. Carga candidata nativa y Basic sintético 3/3 en la cuenta actual; ensayo en otra cuenta no realizado por excepción autorizada. Advanced real y directorio público siguen pendientes. El [ZIP descargable más reciente del repositorio es el histórico 0.3.2](../../downloads/ai-workspace-community-0.3.2.zip), no 0.4.0. [Estado técnico](../../READINESS.md) · [Inicio rápido](../../START-HERE.md).
+
+> **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](../../READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
+
 ![AI Workspace Community](../../docs/publication/assets/icon.png)
 
 **Coordinación inteligente de proyectos, autonomía adaptativa y mejora continua.**
@@ -12,7 +17,7 @@ A partir de un objetivo, el coordinador analiza las necesidades del proyecto, id
 
 **Versión 0.3.0 · Apache-2.0 · Código fuente preliminar**
 
-[Descargar ZIP](../../downloads/ai-workspace-community-0.3.0.zip) · [SHA-256](../../downloads/ai-workspace-community-0.3.0.zip.sha256) · [Inicio rápido](../../START-HERE.md) · [Estado técnico](../../READINESS.md)
+[ZIP histórico 0.3.2](../../downloads/ai-workspace-community-0.3.2.zip) · [SHA-256](../../downloads/ai-workspace-community-0.3.2.zip.sha256) · [Inicio rápido](../../START-HERE.md) · [Estado técnico](../../READINESS.md)
 
 ## Cinco capacidades complementarias
 

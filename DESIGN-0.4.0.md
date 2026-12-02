@@ -1,5 +1,10 @@
 # 0.4.0 — Bounded block continuity design / Diseño de continuidad por bloques
 
+## Integration status — 2026-12-02
+Portable 0.4.0 continuity source is integrated and private stable plugin published. This design and its planned acceptance matrix do not establish all runtime gates; only the bounded Basic same-account activation/3 checks are reported for the candidate. Keep Advanced disabled and do not infer always-on, failover or independent-account support. [READINESS](READINESS.md).
+
+> **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
+
 Status: DESIGN CANDIDATE, 2026-12-01. Documentation only, not a released package, running executor or new authorization.
 
 ## Problem and scope

@@ -1,5 +1,10 @@
 # Architecture and features / Arquitectura y características
 
+## Current scope — 2026-12-02
+Private 0.4.0 stable published with bounded Basic same-account evidence. Features below are capability descriptions, not guaranteed runtime availability. Advanced live dispatch, independent-account support and permanent autonomous operation are not validated. [READINESS](READINESS.md).
+
+> **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
+
 User goal -> explicit scope gate -> capability discovery -> minimum team and tools -> execution within permission -> validation -> evidence and recovery.
 
 The plugin packages two skills. Its bundled protocol and catalogue are sufficient for Basic planning. It does not create permanent agents or grant access. Actual independent workers, connectors, local execution and automation belong to the consumer's eligible host.

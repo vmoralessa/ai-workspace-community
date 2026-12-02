@@ -1,5 +1,10 @@
 # Security / Seguridad
 
+## Current boundary — 2026-12-02
+Private 0.4.0 publication does not expand permissions, confer isolation or provide an independent security audit. Advanced remains gated and disabled for live dispatch. All existing least-privilege, isolation and native authorization rules remain in force. [READINESS](READINESS.md).
+
+> **Version/status note (2026-12-02) / Nota de vigencia:** earlier version, publication and readiness statements below are historical records of their date; [READINESS](READINESS.md) is authoritative. Existing security rules and test criteria remain applicable unless explicitly superseded. No historical next step is authorization.
+
 Public source preview. Do not publish private receipts, credentials, personal identifiers, protected project data, or operational logs.
 
 - Basic mode requires no new server or external repository. Advanced mode requires an independently approved target policy and validation. Live review dispatch remains disabled in this candidate.
